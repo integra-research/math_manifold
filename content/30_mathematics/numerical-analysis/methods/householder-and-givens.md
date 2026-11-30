@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-07-13
-updated: 2026-07-27
+updated: 2026-11-30
 ---
 
 # Отражения Хаусхолдера и вращения Гивенса
@@ -117,7 +117,9 @@ $$
 
 ## Визуализация
 
-![Хаусхолдер и Гивенс: глобальное зеркало и локальный поворот, зануление координат и выбор метода для плотных и потоковых данных](80_assets/numerical-analysis/gpt-image-v1/nla-module-08-insight.webp)
+![Отражение через прямую делит соединительную хорду пополам под прямым углом. Вращение Гивенса зануляет вторую координату того же вектора.](80_assets/sunburst-2026-11-30/webp/sunburst-01-householder-exact.webp)
+
+[Открыть точный каркас в SVG](80_assets/sunburst-2026-11-30/sunburst-householder-exact.svg) · [Предыдущая схема](80_assets/numerical-analysis/gpt-image-v1/nla-module-08-insight.webp)
 
 ## Самопроверка
 

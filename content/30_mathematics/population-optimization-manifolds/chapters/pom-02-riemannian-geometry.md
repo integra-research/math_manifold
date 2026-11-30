@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-11-30
 ---
 
 # 02. Риманова геометрия для локального поиска
@@ -142,11 +142,11 @@ $$
 $$
 Формула следует из того, что геодезическая с начальной скоростью $v$ идёт по большому кругу и имеет ускорение, нормальное к сфере. Для $y\ne -x$ и $y\ne x$ обратная формула равна $\operatorname{Log}_x(y)=\frac{\theta}{\sin\theta}(y-\cos\theta\,x)$, где $\theta=\arccos(x^\top y)$. При $y=x$ логарифм равен нулю. У антипода $-x$ все направления длины $\pi$ дают одну точку. Формула не выбирает единственного направления в этом пределе.
 
-![Два луча в касательном диске переходят в разные меридианы с общим антиподом](80_assets/population-optimization-manifolds/gpt-image-static-v2/pom-02-normal-chart.png)
+![Два ортогональных касательных направления выходят в разные точки экватора и сходятся в общем антиподе по дугам больших кругов.](80_assets/sunburst-2026-11-30/webp/sunburst-03-sphere-geodesics-exact.webp)
 
 На расстоянии π/2 два выбранных направления дают разные точки экватора. На расстоянии π оба меридиана приходят в один антипод, куда отображается вся граница касательного диска.
 
-[Открыть схему полностью](80_assets/population-optimization-manifolds/gpt-image-static-v2/pom-02-normal-chart.png) · [Исходный рисунок](80_assets/population-optimization-manifolds/pca-geometry-v1/pom-02-normal-chart.png)
+[Открыть точный каркас в SVG](80_assets/sunburst-2026-11-30/sunburst-sphere-geodesics-exact.svg) · [Предыдущая схема](80_assets/population-optimization-manifolds/gpt-image-static-v2/pom-02-normal-chart.png) · [Исходный рисунок](80_assets/population-optimization-manifolds/pca-geometry-v1/pom-02-normal-chart.png)
 
 Два разных единичных касательных направления у $x$ ведут к антиподу при длине $\pi$. Выделенные промежуточные точки различаются. Это показывает, где пропадает однозначность логарифма, хотя движение по каждой заранее выбранной дуге определено.
 

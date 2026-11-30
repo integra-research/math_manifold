@@ -1645,7 +1645,7 @@
     {
       "id": "householder-and-givens",
       "path": "30_mathematics/numerical-analysis/methods/householder-and-givens.md",
-      "sha256": "cf67f77bcecb31ca8d888d6b6b0ead319d71a5648fe30afed37101561d7de6b2"
+      "sha256": "7776b5634bf63e29d4a12d2c37888137cb1586fd0252b6453ce4f5ce3ccb9261"
     },
     {
       "id": "ig-01-statistical-manifolds",
@@ -2835,7 +2835,7 @@
     {
       "id": "pom-02-riemannian-geometry",
       "path": "30_mathematics/population-optimization-manifolds/chapters/pom-02-riemannian-geometry.md",
-      "sha256": "f217c89fe32be26f0b048d1087604d80b6ede2b0c801a63ba0071ebdc7492c29"
+      "sha256": "f94f79633911e1b669ff23c3fbf7f4be8564d832aa0277720f6e59bdc2ae3324"
     },
     {
       "id": "pom-03-information-geometry",
@@ -3635,7 +3635,7 @@
     {
       "id": "static-figures",
       "path": "static-figures.md",
-      "sha256": "ae097f1ef6b08c02a13f8cd4830639122e2c99c3103e0dea929b130e4404b4f6"
+      "sha256": "5b04f2cb9cccb04296340671fda17297d6d060779a7d739517ec8a2476e567e5"
     },
     {
       "id": "steele-inequalities-source-map",
@@ -8232,6 +8232,3574 @@
       "sha256": "17a4057de7e03c910814d70bf149bf3a67070b263b8326257ff4314ab1cb9a94"
     },
     {
+      "path": "80_assets/sunburst-2026-11-30/sunburst-gallery.html",
+      "sha256": "679d78a42f98b3f2756d67c1412212f2e36c92f38facb1481b3fbe7b5b35fb6b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/sunburst-householder-exact.svg",
+      "sha256": "f4d203eb614ad74c9d6c84dd80cdd8b89ff240ac5f1c411f3343723bb2c87ff8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/sunburst-sphere-geodesics-exact.svg",
+      "sha256": "7d85b5f2f4fbdeb932b8ac7386da83d5ff7893025512651b010bbbf2085c29eb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-01-householder-exact.webp",
+      "sha256": "b9625cfef6090550ce03c5dd39e0cfb96af95904ae29b52034b56d62ba4f974f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-03-sphere-geodesics-exact.webp",
+      "sha256": "122b6025656115983ed21c36ee3e187fceb5b2c773d7ad9361dc73ddd4766324"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-apm-ch01-field-theory-insight-3a07e6a0c9-v2.webp",
+      "sha256": "f41fd884b35cf59fdec9edb6bf7f28fbfd61d7dd2c6994018629424affa41760"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-apm-ch01-field-theory-insight-3a07e6a0c9.webp",
+      "sha256": "eb13076a7c2a915dd5d8683aae7ff942dfe125de3b65f0a47eb75a020c5967dd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-apm-ch02-complex-analysis-insight-084901fe3e.webp",
+      "sha256": "d6d6b7faefa923bf3f14b3482000004b61b8e68ff201519120226b77110a0a06"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-apm-ch03-operational-calculus-insight-ba05ea2c9d.webp",
+      "sha256": "7b11dd0de2bf5c7744012c746eaba7cdcca6e1da37a8497abecf27c685f3dab2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-arzela-ascoli-grid-v4-e5c7127561.webp",
+      "sha256": "dc68dd928ffb515116171978478930fa551d57c1e5fcc1e489594e7ce769fadf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-averaging-slow-envelope-v1-ff6a2ccac7.webp",
+      "sha256": "2a8d6d3cd0ffa05f95b62902f98caf3d9538a154f0a6712e66d635ac292884f0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-azuma-hoeffding-martingale-v4-57649e00a2.webp",
+      "sha256": "a6dc96990db39af6d5e9c0ffa210483c2b98f1dd9721d4aa90aa443e31ad4b72"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-baire-category-nowhere-dense-v3-0f14949d00.webp",
+      "sha256": "149ab762a3b3db39120feaa34c12baf633e01e93ba4a7b06f457c5db1d7a9832"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-banach-alaoglu-probes-v4-33fb453bec.webp",
+      "sha256": "64e57cb819707a3c92ba88dfaf5535117816dbcf3d9f1584fab5d48da496015c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-banach-contraction-metric-geometry-v8-269dad58dc.webp",
+      "sha256": "580ebecb4463bb607f17b0893386dcdc5f8c015c734b8da9d83a6bffa7ff5eab"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-banded-inverse-decay-insight-5015dab74f.webp",
+      "sha256": "ec2471a1284d3df20a9958100c464bc291af27412cb8e190e2dec5615cc4afe0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-banded-inverse-quasiseparable-v8-df518052bc.webp",
+      "sha256": "fcec2f7447f75a75f355113c39017d768ebbfdc6ab5b38095fb15e10c7ff599c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-batch-information-v1-c704e789b9-v2.webp",
+      "sha256": "e50e0fae268f98bfa575cb58fbd5069661f43d9c6e1c74d5b91afac21325ab94"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-batch-information-v1-c704e789b9.webp",
+      "sha256": "43ee6e755f8f96fdbb940e99b5749e39ce922bf951626c18a9a989ff71bcc648"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-01-gram-conditioning-0387dae772.webp",
+      "sha256": "bc83a8a6f1a56f47ff94079f244c679821ccfad957ee94a82cae12a068e52754"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-01-svd-gram-insight-v1-5dfe199eac.webp",
+      "sha256": "5a79e878fd1af3adba1525de3085b52f706ea6272967d049f7a96a2e0be408d8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-02-pseudoinverse-ridge-insight-v1-a345cc6121.webp",
+      "sha256": "ceb460a6484367711a9a29ceed21d58cb77e8fee8073fee3dc1cb4c8d5f2cdf8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-02-spectral-filters-3b51b26399.webp",
+      "sha256": "8058fa672047b92488a35cc0761c09cd63793695675a8c9857ad42c9c2b49d5b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-03-randomized-svd-error-d3f1cbb30f-v2.webp",
+      "sha256": "73cf731f556544a56080f2226e6357252cb853530607391b697794ea67d3d905"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-03-randomized-svd-error-d3f1cbb30f.webp",
+      "sha256": "29348a513fe2995b6f26283328a1c7941ad32a64cacdb44e48032415f53d2ed9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-03-randomized-svd-insight-v1-85d1156d50.webp",
+      "sha256": "55a3bc355dda1d49c18fd593ad8dc74ee726715e49bb9d14b126ec489369e25a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-04-streaming-least-squares-ce57a8916b.webp",
+      "sha256": "523b39e905838b0624a6e7df243397d191e82e817a59d6ddf9e7c736e49ec9e4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-05-matrix-completion-4b4dece701.webp",
+      "sha256": "66bcde66ead5b459acc69cc4c335238af9724c80f0797f015d1b50a790638a9b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-06-nmf-mechanisms-f7ca787132.webp",
+      "sha256": "01b98d02d50058a1010f259b78f8782e84364904aa2faa3925140abfbde7b7f7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-06-nmf-semantic-ambiguity-62745da89d.webp",
+      "sha256": "d78e990df1622c6bbbe89d0b76fd66a7a68cf98f696466fa40967bb660c6d215"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-nmf-additive-cone-v1-3b9e79ff0c.webp",
+      "sha256": "db9ba5e745d3f15f86e188e347d612f98a93dd865db614d6d1c9921d44a3faf5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bda-nmf-nnls-geometry-v1-b01b2661eb.webp",
+      "sha256": "b348c243ddd516a64c46122da50e52758d0045bfd0e5b14ee50be451f4b2fcac"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bernstein-ellipse-insight-fb905e3070.webp",
+      "sha256": "8cf20908e4f5b7b77725b4da1d4f6f927de8ce5b7409f60f0155b18451ccbfbe"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bernstein-inequality-insight-v1-1e2b3917f2.webp",
+      "sha256": "10429a95222a4cc1808216856862c90e9bcc24af8cf366a9fe8ec3dc27179643"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-analytic-continuation-inverse-problems-06481770bf.webp",
+      "sha256": "01e4acc41487d30d9901bc71f064822744b206f9eee5fffb230f6070c8dc3fc4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-complexity-information-generalization-v1-235f5eb94d.webp",
+      "sha256": "0abccb6713e78119e68c168d405107b6e8ae842985a13071d114c7998913eb4b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-conditioning-optimization-insight-4738d7944c.webp",
+      "sha256": "0738ddc9c98e18923ec2a7b3171e0ddd6424567fe4952eb2a6c9f5cac6fcde5b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-conformal-regularization-complex-representa-a46a95af6a.webp",
+      "sha256": "7e1c7abd01149c3d5992173032f54d5d11b81373d039f4beef906a0f5015118e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-galerkin-neural-operators-v7-ca98d8fa79.webp",
+      "sha256": "a52724fa7b628df1c368f6d8070e466356abab8def2c3b2ca5df3589722f385d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-harmonic-localization-ai-v1-04a8e7bb59.webp",
+      "sha256": "8ae480eda22e8118333817c8d63149ebbfb655e5ae109ef0ad5f89a16d6d85e7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-hierarchical-kernel-attention-v7-3ac2c6eb8d.webp",
+      "sha256": "58add6451cbc5565d3add9c1c724a3e23038d31f017129d204cd35a59e2f2a30"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-information-geometry-optimization-inference-196736bfa5.webp",
+      "sha256": "9b4641c0ea324937527e8338aaa6ec2e02a7ef011d2c931d5d74e666ff5901c5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-krylov-gaussian-processes-v7-33d152f71e.webp",
+      "sha256": "7a13735d8364b11151d014b2506a395a5bdd262540ac6cc4c0d20264b111f102"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-lie-symmetry-geometry-ai-v1-885db611e1.webp",
+      "sha256": "4d405f1dc5f70e62edb1b598b7859370c4d93bccfc6a05da3f47ac0540933c23"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-mixed-precision-insight-8267551e51.webp",
+      "sha256": "93f6ebed3073d977349d98520a96e177670660c6df70ebf490c6460afafad882"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-mobius-hyperbolic-representations-58a0dfbe22.webp",
+      "sha256": "ad2597725df8e08b18db6b3dada78618cc0245f713f66a7116b040fc940d102b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-multigrid-multiscale-learning-v7-07667e1a4e.webp",
+      "sha256": "0f2f1831608af632096858b9a67899551fed877591c6d33b0cd8e3f73d327a61"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-newton-implicit-equilibrium-v7-220a258611.webp",
+      "sha256": "1013b232abae65715126387161d64158fd4efba73eea1261c3d07499d9b4247f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-pde-inverse-neural-operators-v1-3b945253f2.webp",
+      "sha256": "355feb0a0d884374820b530ba2fbacc30b4366cef584cf9b6be7527b1fe6e44e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-preconditioning-optimization-v7-7c8f3c7d08.webp",
+      "sha256": "25995116c58092a48b1465f27d598673177f3b13c2efbf0eac23d481197795ee"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-principal-angles-drift-insight-74a6290ae2.webp",
+      "sha256": "59ee940039fe1b4cef1b46a597692a2a11304dffaf2b53c4f99bb379fadad18f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-qr-subspace-insight-3db9817947.webp",
+      "sha256": "70cdee940bdb1f25adadee856b1c24d463b4878f677e36c1720d4df3a4d62610"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-sde-diffusion-state-space-v1-64ac6d728d.webp",
+      "sha256": "6f0c9dc932b45a0a3c74e5b45290205e82454ea7096442efd059a7b644981ecd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-shifted-qr-diagnostics-insight-4a0e3347f7.webp",
+      "sha256": "5e6c64092955280fc5d6a9fff3a56f88f1473730f43584e7dc3f0455b28dfdd4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-spectral-perturbation-rmt-insight-08b72fd417.webp",
+      "sha256": "2e9719d8123e5bac72c96e32d340d26c73177101208588c3287803514f46f239"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-svd-pca-lora-insight-7603ada0b6.webp",
+      "sha256": "b176273d9d0b895d6160b831030c99a73b38bdbcf8bb7ddfd7e470028eaad6e7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-symmetry-to-geometric-architecture-v1-774be6c78f.webp",
+      "sha256": "74ba97d02b245e33e4b93c24bc57a270f8049f4b07acae9a470e253bb984a201"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-tensor-low-rank-ai-v1-ea3f6b89c0.webp",
+      "sha256": "d4076abc8df4225772cd4c214ff6b026c2a9a521f0f2034cecc873d32d4c7a66"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-bridge-topology-representation-diagnostics-v1-cc86476897.webp",
+      "sha256": "0566f83898ebb42b974deaccdf0106082f4a8fbf81b26158ad4069481aded2b4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-calculus-of-variations-module-insight-v1-1f15bdf0ba.webp",
+      "sha256": "46a4e4d427f7dff957c4db6af220834703fd133d7790d82447b9f5a352b62119"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-01-insight-a1a04bc846-v2.webp",
+      "sha256": "ccf2e0e55f83f19859e3294076a8056c0b77c7c3bca9e33bcf6fe3c9bc5f84ea"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-01-insight-a1a04bc846.webp",
+      "sha256": "cf89ef24164cf7c7481dbe774909ecd1f092c78832f7ddcea420be68f09753d1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-01-row-selection-9497fd3ab7.webp",
+      "sha256": "0d97a6aeb09664c4c68bf06a96ca2affff7bb64736a2f8f55c271d88c39275b9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-01-volume-conditioning-387dc5390a.webp",
+      "sha256": "8a8f2ee9b64ba3010526de00e17a3e39eb30b86a7bae3ff892fe2249ac970a8f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-02-local-failure-4634e0dba8.webp",
+      "sha256": "f7590f81aa37d624d998ea01a8aef572dc5e12e6b136927f3678b132262f2b36"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-02-schur-residual-21039c2417.webp",
+      "sha256": "99b73ada521283501069b8f64e52ddb6c50423e9138addf1de33bb30bdccb9df"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-03-cardinal-lebesgue-1d888a5c06.webp",
+      "sha256": "5166d769d305b8bb8ff12d7752d1d75adcb82aec50941a4b9ceb9c1b9d32e7db"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-03-insight-10236154d0.webp",
+      "sha256": "94851a68d81b8a3609c419fa7c5d573973f9a56381e354c6220a452cf700e2d5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-03-mesh-failure-44402ac95e.webp",
+      "sha256": "ae43d7074bb9b1cf30ee56f826401345c7ec9236bd89524dc31e6e894268a225"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-03-node-comparison-70a1406d1c.webp",
+      "sha256": "ece6290e4ba0b51980fbdf9ded10868b16748b65fd9d8b64a3e98f2312b3ba5a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-05-confidence-geometry-0bec3b6738.webp",
+      "sha256": "806b133a0addcc4af8541d809c110b2e3da66d55243707d212c2263038e27743"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-05-confidence-geometry-0ee5fc0d5e.webp",
+      "sha256": "91ba13267836f2edc6d67688dad5ade210458e5ac8b8f7ce3a4ac1fd85ce70fc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-05-confidence-geometry-3f32364605.webp",
+      "sha256": "7c811b20aebc99826370734a2cccde99ca9b680f9356bcaf398fe272abf32e5a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-05-noise-weights-b8bc6128fe.webp",
+      "sha256": "20d03d30289938fe750764efb3b641906fde197a9449fe771c318ce0ecb71f36"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-06-amplification-5c23c75f41.webp",
+      "sha256": "276e880b6871a66d06057fa1bcf403b82c6b55e31e0c0b77962bfb319848348c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-06-oblique-geometry-19ff541d2f.webp",
+      "sha256": "3e9d0185045207b6da7d11025bdf529725feb6f117051bd0c5919212f81e652e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-06-oblique-geometry-1f85e6fb42.webp",
+      "sha256": "c755df92d9a02bb48a4495f269e9c791dfb5a4be03719708be9a2835f2d7ca87"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-06-oblique-geometry-d5b3c4cd7b.webp",
+      "sha256": "743603c0d4ec0c5837c286b2e6a6e44eda1784eecc19ad8d996e8c5ddc0e1bc1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-07-subset-distribution-6216784cd2.webp",
+      "sha256": "788de17a3f0526977097489ef47ac8efe38b6986363fbe9fa12902d22403d797"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-07-unbiased-geometry-c57ecb8fb8.webp",
+      "sha256": "577cb1e128e9b92fa4e371484d6264f766d517a393b87b8933e4e38d77cd8c80"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-a04-kahan-4259b0a597.webp",
+      "sha256": "9da46ffb2d429a5b20be934c368c1b70678d3264ee8f564a5c8783564fb4d9de"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-a04-orthogonality-4fb7773dc0.webp",
+      "sha256": "108a0066431d8076913e91eadc39e1125d6c0f6ab8bff9d8fd6792b8d074579d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-a04-qr-insight-7a7bdf2583.webp",
+      "sha256": "9017d1438c54ddb4e2550cfb914d3dfb6174f81866e75d488888bf95e2f1ba18"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-a04-rank-threshold-v2-51e8f74647.webp",
+      "sha256": "1141f739b286b1404d8e6fd17ac3487a60e256eb92916233cab808aece021303"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-bridge-model-error-e30b37f4a5.webp",
+      "sha256": "7dfc6a2d49d64215bc689c8aca1e6915a0c520c5a41cc13809e482731f6715ed"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g01-gauge-e25bd91a39.webp",
+      "sha256": "bd6e87fcff40d1bfade4d869996b5b21c6c60ca784b10f9399b1c23b31b1697b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g01-gauge-step-eacad3676a.webp",
+      "sha256": "0c90e8b4977b59c5d256232934c807ef63bc396f57507a0ecc3a3a79f0eeb351"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g01-rank-cone-566ed4d214.webp",
+      "sha256": "eb88caef9bf7bcd762dca1b233b7abaed11fdd4392ccdd3802768cb1c9a4f009"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g01-rank-cone-8a118f96f1.webp",
+      "sha256": "14a2f96aa4b11729389a7b7eac4145ebe3aa00474ae1747d35adcf4fa0108f68"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g01-rank-cone-e4e32e3fe6.webp",
+      "sha256": "22d6e39cc2c9aca82b79953e3be9beb8156c192dde4253b4f1b60480c9e0d9a7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g01-retraction-order-5af6b4fb27.webp",
+      "sha256": "b29f0f761379c6fc81864eea5e56b59d050a3f9759d8817d84d626d5f70d3033"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g01-tangent-f87144a711.webp",
+      "sha256": "0d47770176f300a59b33bec8929549d0384bfb1395d68c955105b85deffc0c0a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g02-loi-capture-c57fe1f707.webp",
+      "sha256": "d498ee36012660f37860fa8bd47ab0488c8b29b15ddfbf87355ea4555e67b0b0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g02-loi-insight-ac0c728220.webp",
+      "sha256": "70cda071496d82e47d5559784411f59dc5cb8d2d74c1dc21ad2bfd12c47f1b43"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g02-polar-projection-a1cac378f3.webp",
+      "sha256": "8c1d5e325cda7141384a3c0a46a0ca2e1dd70e983f272becf945380eb0c8becf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g02-riemannion-insight-92d2d0dc22-v2.webp",
+      "sha256": "97652a83fb85d1831b0ea0074b6cebd13a1c65ff4198c301c16d7fcb83bad06a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g02-riemannion-insight-92d2d0dc22.webp",
+      "sha256": "de6b42c7a625cb4ec47e4255205bf5397e7cc4a8ea07163c32384c7cc4cd555a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-g02-toy-invariance-7d2ac9efe4.webp",
+      "sha256": "b95cc703cdf0b69f18a6c19f773dea0fe39da0fc4c6b98b8078e962a0b0286e7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-malyhin-gram-density-8db9239221.webp",
+      "sha256": "178adc7e0dbc422c2030d0046c3ec1795c02d3a1d3e2e08228647defc4a349d9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-malyhin-insight-fd2ade48d5.webp",
+      "sha256": "c29c6d7c76864f7b4cc85b56d462168bf04aef12cf05d31ce7e1f84ba8e9eff4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cap-qr-small-core-ed66518f29.webp",
+      "sha256": "2d2d12bbbbfd37d1920724ac4940e59c24e098a0bdc07e1426494f37e0f7d83f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cauchy-integral-formula-insight-e16c63a728.webp",
+      "sha256": "e1fafc78f028193b5d8737b869807439bf7783c80cbc02c1369dda85301e7a41"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cauchy-riemann-conformality-insight-85f2146d7e.webp",
+      "sha256": "f6997f0cbeb56ca32875ae7eaeb43db47f123af9308222e2486a91e7290fae81"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cauchy-schwarz-v1-0863c91817.webp",
+      "sha256": "6048ab262ae22f77304b095cf917e3005343a94a3a61146488f83303f4aa1892"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cauchy-spectral-tail-cd761f1869.webp",
+      "sha256": "dade2d36130a79705363883785398e06d45883e0429f3e4d69e7c8f624505e24"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cayley-hamilton-recurrence-insight-v3-295c26734d.webp",
+      "sha256": "898e4c8d6a588f8c2df8f03a138fdf02cd9d48dbf7a27aa73f925cc35a396d61"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cg-a-norm-optimality-v6-357343c1ee.webp",
+      "sha256": "eb006a37458967f1d4cc7f273035f7a6266ba932961f81e9770dfa0695c36e17"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cg-chebyshev-convergence-v6-83cd539ab8.webp",
+      "sha256": "272198a38460056ba42e6bf032b0d8d88f890b0a9a8b05b977ec4f9f5956abc2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-chart-transitions-d44b7af556.webp",
+      "sha256": "e4bd750e730ad5e5a7e92c97d691a46c34ba1b6fa5f7715b57cc56d1d3d03011"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-chebyshev-alternation-insight-cc35880b3a.webp",
+      "sha256": "2eff0d89bf146cfd684c4da7d2a942a019ce373968738d28cb05d6e6b9997cbe"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cherry-gradient-f620781474.webp",
+      "sha256": "2cbc7ab0539605ea135718f91e8e0dd9c7deba3a92888e739d4ad68d21272c26"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cherry-unseen-1611cab2ad.webp",
+      "sha256": "22d00304ceab07f1bf55f2b550be025678bae6233615e751818e4b991259e87d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cherry-unseen-6fdbf8ca9b.webp",
+      "sha256": "2ddad73e000512045dbfb3f2d4f2083b7cd676533df346c51b36115aacca2074"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cherry-unseen-85aa3caf30.webp",
+      "sha256": "b5b2afa82c08f7685196c6ed8cf5b7aeaea7b03f605a5ce621f8dd4267dc89c7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cholesky-factorization-insight-4320599fdf.webp",
+      "sha256": "6db3ff831c4d4c72f4fbf98b3fcd0f3b24145df75c5884a18d1921e4a1785a09"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-circulant-fourier-modes-v8-2bf3868ab3.webp",
+      "sha256": "4ef64094e39497d7486a3ea243505d2bf710848ac04d67efab6ee4fc695b7a1c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-classification-margin-42fd2ca330.webp",
+      "sha256": "61bfe4bc80bffad12dbae91b9fa4447568708fdcfee09f9ece2ebf59f842ad5d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-classification-margin-8b189b7913.webp",
+      "sha256": "1371c70ecb9243a348b8e693153664a9c54e32a46a75ecdeed4521914afa0e17"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-classification-margin-ab4efb72d2.webp",
+      "sha256": "8e886295a70af60a9bc1bbc775290f05c5a8acf8d491209d232f93e975c2e590"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-clique-representer-sparse-expansion-v4-05b2a696c8.webp",
+      "sha256": "44c9a24eb47736c48457725918bd036a94caa0f95669c82fd55d7fd5e1d193df"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-closed-graph-product-geometry-v3-3296b3e05a.webp",
+      "sha256": "822724e31173a045321083e24b76b9f9430b75b705ac084a7012012efdb9fb16"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-coala-context-b28112db06.webp",
+      "sha256": "450afcfa314b876003c74955818f93deac8b89c71d430d6edd7fc30983296717"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-coala-errors-f06d23e705.webp",
+      "sha256": "0ba8d202ef6fbb9b4a4c6a6d93bbd590fbb12de34ff06b6226acd3ed568a6b32"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-coala-geometry-5632baede6.webp",
+      "sha256": "0d327ad292a21cdb6254a2023f9cf2191eb7dace4ab3ba747502b37d696c7103"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-coala-tsqr-3488b34a9c.webp",
+      "sha256": "42a911d2525bb33b57aa54daf366d258fe67c377a276d3e9c06359283925326f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-coercive-form-existence-v6-aab46468f9.webp",
+      "sha256": "cf6a85cee25464f3605109ada8402a9b4ed79950d7291467d09c02dd9d95e39e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-complementary-slackness-insight-84e952470d.webp",
+      "sha256": "9cd9a697b61177678019c5384e322868612e300b74edd103aa6dbb3dda3c58eb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-complex-analysis-spectral-learning-insight-829b575402.webp",
+      "sha256": "0744b45537683289ba8d4b562074a52ffddf34c2ec7ced8a0b4360c98985a5aa"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-concentrated-data-universality-insight-v3-a7b96169f3.webp",
+      "sha256": "fcaf9f7e52872eeb8515c031fd43e5ed7534c56eaecba67ccf91b27a830c3a8f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-concentration-generalization-auditing-insight-v1-e7cc75ca0c.webp",
+      "sha256": "7a0bef003ed83fb2e450452aac0ee289bc0e0b7caf20d22534b9aef9310c2f66"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-conditional-exponential-rkhs-model-v3-a506c4b044.webp",
+      "sha256": "1d68abc130b6c416c240890f399dd377253e9ce33891048dc2dae57af6262e6f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-conditional-rkhs-9d02711914.webp",
+      "sha256": "5fea009156c46f30658fa6a8cdbc48082606a24f8fecd480c11e1aeda05f8cca"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-conjugate-gradient-energy-geometry-v6-45b4de44f4.webp",
+      "sha256": "fa8cfb309c7972962bc8ad28a0d891ec0b7be72e000ec797b6eba9003d1a64eb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-constraint-generation-epsilon-guarantee-v3-2f8788665f.webp",
+      "sha256": "cc9189220371b1956728787619aa0c5b1e290b60b47e93f1834486f44c80839a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-convolution-fourier-laplace-insight-2f767dde89.webp",
+      "sha256": "4d4cde2e9e965ae95d291aab8daee456fe5288556cffbc9c2d305e6afc3a526a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-coordinate-invariants-embeddings-insight-v3-a526d42912.webp",
+      "sha256": "a86f9014a018a45c9c0d8062d8bc62093331af2ac8aa5af01423791ceb0b27c5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-covariance-distance-correction-insight-v3-02e642ce08.webp",
+      "sha256": "d56c03d4fb615949d6fa7f07b2f2d016900452f9549589dff9a64f4c95d2c9e8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-covariance-misspecification-761092b28b.webp",
+      "sha256": "b0dc65dc4eb94e2fb7a0fa9984e514a0d225a43561e3b4259f618eb7b4d53822"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-covariance-rearrangement-5a512fd8a7.webp",
+      "sha256": "563a2f81164b356ff8d400dfef8ffec647b40b22a48e20fac0f11320b33a9268"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-covariant-derivative-tensoriality-insight-f9d9343c8d.webp",
+      "sha256": "797fd20d25791757888d5f10109f55915ad08ef1b32b0bf70556fc6a982dc740"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-covering-space-classification-v1-25522912cc.webp",
+      "sha256": "c3318ff8618de91f2b6e726dea3fb4ee20b6abe3880f30e474ebe357b6a3a7a9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cp-limit-and-growing-weights-v1-7f288c51e6.webp",
+      "sha256": "077bc08de7d5a7be8fbaaa8def11a8017a7837903e988cbee57d4490685e56a6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cross-approximation-max-volume-v8-2781628cab.webp",
+      "sha256": "4c2b69dd3a8d00e9800cd691d05f7e2f32719c84124ac3e69a3eaa58bca56a18"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-cs-decomposition-insight-4f19dbf79c.webp",
+      "sha256": "6952941c4e988d3c7138b45c2710cca3cc655ad18f5754a4e67fa67223ec6430"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-deeponet-sensor-collision-66e4b58c6b.webp",
+      "sha256": "1896105734059f46c6426f9f5803e677aacfa1f0e027ee184963105580ab72a8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-degenerate-kernel-reduction-v1-b5d771d416.webp",
+      "sha256": "825a7010205a35380d4089abb1669ae21298c8f6bc4266f2359e2c59ac367326"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dense-sbm-spectral-transition-insight-v3-1638552470.webp",
+      "sha256": "cb66038da00b242faffb23cea3af446b4791a308fdf14c13c994bfcfa613f4f3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-descent-lemma-v1-0eb85470bc.webp",
+      "sha256": "3b7c92d678f5c5860290058235089590be4dadedad1ab44a314faaf3d730209b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-deterministic-equivalent-resolvent-insight-v3-d34ad32a31.webp",
+      "sha256": "ba5ae2a8ec31a16fa699d511483eca92b1764da28aaf15468fc1c2211802a24c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-distributions-convolution-equivariance-v3-bed21ff258.webp",
+      "sha256": "cb6471162fb28a411ae782bcc43cd1f2661495560b8bd9423b86832424f9d037"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dominated-convergence-envelope-v3-a3ebdbf91d.webp",
+      "sha256": "a7b0d005b43a1f62a713f60896225d4601d7460fbdc226bb77b73d752a8bf1ce"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dudley-integral-inequality-insight-v3-0537648ca4.webp",
+      "sha256": "edb6b1481c633e550dc828d37135ceae9b7e2a9b0cf0462a69560c9eed26bef2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-01-dyn-01-flows-existence-v1-fa1cde2496.webp",
+      "sha256": "9df545e8ed21ab086cdb9ab90ddaa677074e0d23a5c5d5b535f5beedefaf1a35"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-02-dyn-02-stability-lyapunov-v1-0414c0c22a.webp",
+      "sha256": "367d9f67f7ce59b7d9cba7a1ddfd81f4f3790b8f6688647638d1c81b6fe366dc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-03-dyn-03-brownian-motion-sde-v1-fd39f42a8f.webp",
+      "sha256": "932f8e52eecd0e57f954bc6efb4c7d0373ccc925e212f537ab4fc22240a02df9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-04-dyn-04-ito-formula-v1-de3d92f3f6.webp",
+      "sha256": "5410fce8d11c3f7af1e29b2e9acac7e2ff63237ca0d1d959bc5f8b3b875b2506"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-05-dyn-05-generator-fokker-planck-v1-1ee0e0537c.webp",
+      "sha256": "784bce09f2c048b1b268cd44bc5545113f226697bc37ab44477189bfa3eb372b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-06-dyn-06-numerical-sde-v1-53fa4e367b.webp",
+      "sha256": "845b793b420236a706ffbd3dc7cf6f643a828cb081eb857387412600353c47e2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-07-dyn-07-reverse-sde-diffusion-v1-7e2e85e8bc.webp",
+      "sha256": "d890a3e0a05f4b10602d8c727de08a2339a8e3d24854b7df2dc14eec5e63bcc0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dyn-08-dyn-08-filtering-control-learning-v1-e2ee2c0e94.webp",
+      "sha256": "815af822ddc5781eb99ca48472a560926d7e8fab7ab7005efdf5ffc9e1fd4e87"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dynamical-systems-ai-bridge-v1-727aa78eae.webp",
+      "sha256": "ea1100575ed13c07ce3bef6e4b80fbb9e018c7530b57a7873e07012efe904d7d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-dynamical-systems-module-insight-v1-c32b944890.webp",
+      "sha256": "03620ffe54c755ae108ae16b72a6691cb372784e1ab4bcbfb6b338e94f743545"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-eckart-young-insight-c35094255b.webp",
+      "sha256": "9e73c264bcefd6364b77ea1d00a665706212e92290f8f65d2dccbd77f3c9b133"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-empirical-processes-adaptive-generalization-insigh-dc766de1c6.webp",
+      "sha256": "2d53d8c5dd8c16e3b8c9e56405e42e67d4df1765feb2c4b1ed47450081d20570"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-empirical-spectral-distribution-v5-91df2aa74c.webp",
+      "sha256": "2603506ff8885ae31eacd21d0e6bc1d876451350d986076901dc07337c0250ac"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-entrywise-optimum-fba83cddcf.webp",
+      "sha256": "bc4e91c983db0df24f9a1626a4014cefa91b6788404679064e19c46d30c28ca7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-epsilon-insensitive-regression-v1-702dd14fc7.webp",
+      "sha256": "fc6d694eb5d469ca71affeb5a221a4c9a9fcca59ec6336b8e0e3569d9a529818"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-euler-lagrange-local-balance-v1-951bfef0fe.webp",
+      "sha256": "86cebeca372bdb9e9b5dd12df25c6c34a689d78b729e53c088488ae283c83ecb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-exponential-rkhs-density-universality-v3-1d952f396f.webp",
+      "sha256": "53c8edfed787cc0c234129b5efc9e28449c9acb654e680f3a2b988157905d7d6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-exponential-rkhs-statistical-models-module-v3-74b1d31ea6.webp",
+      "sha256": "79e209a55e5df9d372caed8557adaae952289ead744772410a74f8d2df9e769e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-faber-bernstein-insight-12a9be2bd1.webp",
+      "sha256": "b97a5d3ef41bb23b5b7af10ad1fc509f06d5bd83924aa9be6ec772235437a082"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-field-invariants-ai-insight-9ca33bd17d.webp",
+      "sha256": "56e357d39ee7624fac784d7a3dece462ea0d9f0ef29b78554d80c4b0ee9af9e4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-fisher-bernoulli-1fdb6058ae.webp",
+      "sha256": "61870317a9723f23fffe2cdf33d6c5a3f9f68fb9958350e33770253db8a66c76"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-fixed-features-v1-eefbaae1e2.webp",
+      "sha256": "9c05f1656d66c01247fc5b73f867800126a6719a3ba91307cbbc931cd3a0e4ed"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-floquet-cycle-multipliers-v1-15db70e7e8.webp",
+      "sha256": "ac33431c079c4f2a4a7c648f5a34b379053c1275377179ed81174edf4dd55f82"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-frechet-fixed-points-equilibrium-v3-2f67da222e.webp",
+      "sha256": "038ab71fa4981ae9f293e49d5ab65ce88f0c0f3a70abad5dc837b1df8f4736f2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-fredholm-solvability-geometry-v8-f8f9972276.webp",
+      "sha256": "44fd998020a9a2cd73cb290b4f40ecbf0c83a9fbb8bdd1711a0c33c0eb3812ea"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-fubini-slicing-v4-42ce1c941b.webp",
+      "sha256": "d8dcf27a26e278065f4421056625104763149a9380e6750d54dc7a22356a310e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-galerkin-finite-elements-residual-v6-1689022133.webp",
+      "sha256": "c2c5d4245ac7a1ef29faf77e37a56f98074bab19b256d9e8c4cb2da995747aef"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-galerkin-projection-stability-v6-ee43b4f7e9.webp",
+      "sha256": "78f7d29565c87075e40484fce2750f24ca320c9c3cf7e0c77fe3ce7a498727a6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gauss-ostrogradsky-insight-571ccea179.webp",
+      "sha256": "49f85b2bd3276f81ac32ede4cce26b3b321f73e0ec49a4dadd254628fec7f4a1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gaussian-covariance-bound-v1-f829c98a9d.webp",
+      "sha256": "76c05bf35fe8803428e29a3eaf512cbda78b88902401fe98918d93cea9ec1d8a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gaussian-errors-cc347f9b09.webp",
+      "sha256": "fdf15479afd3a5e78de159c1694c65f59b5c817725f0d889c9d907bd0793065a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gaussian-width-sample-complexity-insight-v3-42f1091e8e.webp",
+      "sha256": "32785c112f9c3ea5591953a44f22bea6f04aafc7e469a2addf1d982204b2f99b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-01-gdl-01-high-dimensional-priors-v1-729589d572.webp",
+      "sha256": "1546393a3ee5434316fa9c91314f03e6dde6fba8a61ef68ee2e3cef91abea53b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-02-gdl-02-groups-actions-symmetry-v1-5340818e46.webp",
+      "sha256": "33101dfcfce325b00d845a7fd003e792e0df9afabb90e56d8fe4d4bc891dd357"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-03-gdl-03-orbits-stabilizers-quotients-v1-1887580600.webp",
+      "sha256": "65a1aa04d431e35d430b70c3a5b53b702e5919d2bcd94419dfe6871f46c75086"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-04-gdl-04-representations-invariance-equivaria-5f9d4243bb.webp",
+      "sha256": "01d0a18056a95728b45471a450c4c711d4a805cb273e9ad01f5868bd313b7a7d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-05-gdl-05-equivariant-operators-convolution-v1-1477d5999c.webp",
+      "sha256": "2966dcf338dfbddc47fddfc2686765399e8a49663b0a3e42466b5c1c5fe2875f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-06-gdl-06-smooth-manifolds-tangent-bundles-v1-e34408edb8.webp",
+      "sha256": "8c72516924091c99c3315ea805b691328ef91dace1b6405f986716e0b29b41f4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-07-gdl-07-riemannian-metric-geodesics-v1-c60805001c.webp",
+      "sha256": "a3a3d96dd0007ef3a8a910810665c7a6d89bec1fa7cbef7ad2572cf46206e33a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-08-gdl-08-connections-gauges-v1-e47e6c97ad.webp",
+      "sha256": "7d377b8d85815b2158c521cf8cd51ceec0620a7e68f4f8b41bc7a049dc7422f3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-09-gdl-09-graphs-laplacian-spectra-v1-4f3b18119b.webp",
+      "sha256": "6301bf1ded8b7eeaa67691f81f6c5ff9b3eb0a51b5baeb62b09b9c6b86f0fc65"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-10-gdl-10-message-passing-expressivity-v1-e4d1d5b3d5.webp",
+      "sha256": "3e325615262811dee7d48ef3f0a9052f8bb98d8fec442cd1af179b14cbe6fb27"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-11-gdl-11-grids-cnn-equivariance-v1-8941017402.webp",
+      "sha256": "b823519839a4426027320ea2921dd36f27fb5ee82710696d9fe720181b68fb51"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-12-gdl-12-homogeneous-spaces-geometric-graphs--b258645a8d.webp",
+      "sha256": "318629de1c15317e40c0c90c43976d2857b373631ee438cd3888209ee2fc4e6b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gdl-13-gdl-13-architecture-design-protocol-v1-cd7f6c0ccf.webp",
+      "sha256": "d82fb9e1a41e2d2bd85ef7a7b90d684acd632fa924877f58980e657ccbad65a5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-generalization-complexity-ai-v2-6866d45d7a.webp",
+      "sha256": "55f8bc7fa2e762d7efa2a10fd26fe8f1ff36fb0a361acca8a2516d178bf83ca4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gershgorin-circles-insight-89a127bd7b.webp",
+      "sha256": "e0a82d38e7711744f98002b4c7bba0ccebd81f2f07a4f98442d392ed9a395828"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-global-line-search-descent-v8-9a9c852b81.webp",
+      "sha256": "91391a5dc9e5951abd16f8fdd99258d6e89fd058c7c996ecf5420fd6fe092036"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gmres-minimal-residual-projection-v6-7f3cffd380.webp",
+      "sha256": "e5ae834e5338018e6c6ace15205b503fd5c70ccdfaa831c19a0c2d553cc57747"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gmres-residual-polynomial-v8-5ca780f831.webp",
+      "sha256": "55dbb2b6cf29e745403c536917f1b65dc770eb55065ee37eda15440ce9f7cb6a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-gordan-alternative-certificate-insight-v3-262e1d176f.webp",
+      "sha256": "e1b48954a5834f4d0d9e97c2cf1013dcb7f6a87f6c49b4aea680673ec8f24f2e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-graph-compatible-kernel-decomposition-v4-d5665a93ff.webp",
+      "sha256": "9fb7149679e18442fcae03327ea42f47658e9b35c6c1038d4b3a1bd793f20712"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-graph-rank-one-v1-371fe7267b.webp",
+      "sha256": "3af642503d8894659fba62335a5af9db356c0fd639b1fe7be6424031b12fc745"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-graphical-kernel-probabilistic-inference-v4-675a4d1ad3.webp",
+      "sha256": "29f4bc9a6c27b372be132507f7d65f1a2d0e1e0f3638af71d4f058fab40c5f61"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-graphical-kernels-structured-inference-bridge-v4-f9914f21b8.webp",
+      "sha256": "6c6a6a5b04a9b214147c2c9c8f8cb695e493b0d387a23c76b371a705f60554fa"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-01-harmonic-viewpoint-characters-v1-3f53cf21af.webp",
+      "sha256": "b69022880e5b741e5c801d34d0fa23af1b012c3d8dd2d38829848d109e4d2fe8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-02-fourier-schwartz-inversion-v1-0bbb5b2cc5.webp",
+      "sha256": "c45388c2b02da097ce500ccf10f17bc6cf34abca2671bf6bffd6c1c9789ba7db"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-03-convolution-approximate-identities-v1-6667f51be4.webp",
+      "sha256": "af85c1b4dfed066b1200de9f01e0bdcc443a36f4c226fc4d415834dcd9107236"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-04-energy-decay-interpolation-v1-aa9254fcaa.webp",
+      "sha256": "573d44f78628bbdd14f0a5fe8756092309b11e77707531e7e315eaa5d3c98d44"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-05-uncertainty-time-frequency-v1-9f87e20f78.webp",
+      "sha256": "c96730fb6d6e57ce29fe20deca165cb09967ce3fd1ac618448b9403857bb7ddd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-06-sampling-dft-fft-aliasing-v1-4b4eab26f1.webp",
+      "sha256": "44d1fffe84c216eecd8da4dd9294cc3e6460002825432edd6426ef21cd7e4595"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-07-dyadic-littlewood-paley-v1-fda69d6283.webp",
+      "sha256": "10bb34eeafff3257de7490949735b476e5837e8e9a3ec57801ef91e8c112ce57"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-08-continuous-wavelets-admissibility-v1-e069108a45.webp",
+      "sha256": "f4c92e6df8a487c34bed16f1d8a1e07fb50f8b560519333df5292001482cf3b8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-09-multiresolution-haar-v1-85a173a772.webp",
+      "sha256": "80a7b9f89c5523689df536aea296e999281cd1cfbc9967daf9810038c9b4a993"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-10-filter-banks-perfect-reconstruction-v1-ff5c76076b.webp",
+      "sha256": "cbd13520e580bd982559bac93f4563c16698e147534e96e63c8e8f1fbfb463b5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-11-compact-wavelets-sparsity-v1-3004bccd4d.webp",
+      "sha256": "21117de4df567708db8500a68f0410b4d859be313886e0d1e1d08fd4010663ae"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-12-scattering-ai-protocol-v1-cf4ffe7b72.webp",
+      "sha256": "369a1f82ec50cffdec5b3227af91985e3103e70ac2afc09c7532230c73ff4d23"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ha-exact-alias-haar-74644c9909.webp",
+      "sha256": "e905f3df61c3b8f1a4923bf4afc2fa14703b59b0b3c4f7c22caab6569163b40a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hahn-banach-extension-separation-v3-aa2a530285.webp",
+      "sha256": "c44862db1e2d64f7d859c2808080203d2856933397c92883444efd446d2ffeec"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hammersley-clifford-factorization-v4-5f676bb119.webp",
+      "sha256": "e9f6e442aa6d94b8acdf22d2e80a5ac51930f4c997beb12c411e6b001ecbf847"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hanson-wright-inequality-insight-v2-374716523d.webp",
+      "sha256": "9295379a468ee44098567e08b5c57924cf7c5f3ab47507fd0e5a788a56ecf378"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hardy-inequality-v1-6e723e74c5.webp",
+      "sha256": "6ae45e94dc527b8e407f4823b657565d36a13a5ea1a7e25fe619fe3ba172c46f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-harmonic-shifts-4925aad2ed.webp",
+      "sha256": "9897cfc1ef76b49d22f44e423a6e94edcc0f64b0b764b45bffb1e8c3c19e725b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-held-out-observations-v1-10c5e2f592.webp",
+      "sha256": "d7352442bd670509393f1bd51f50269c2128e11b486316200a5ace8cfaf247b3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hermitian-qr-cubic-insight-0fe14434fa.webp",
+      "sha256": "5fe4c549dee722c2b350265313dc230ed5b8eb50254c8c5ab6cbf9d2b4d96ac0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hierarchical-matrix-compressibility-v6-1db09a5679.webp",
+      "sha256": "a1252abe3c9ae05c1bbe1ebcb1df56759448ff4123b1ebd1a63cfc5c7de11332"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-high-dimensional-convex-classifier-insight-v3-50e8bab0d1.webp",
+      "sha256": "4eba974b17e04e3cadc7e0e90d3db16304d829782fd54293eccc1a68f8af941a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hilbert-rkhs-representer-v3-d031c75c5e.webp",
+      "sha256": "c9096a7274121e81d5a472286e8de2785bfba33152fc25be77f553ec3c8dc3e8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hoeffding-inequality-insight-v1-bd4e4c8665.webp",
+      "sha256": "ed124c82827a5acf8e4551ccc3ff9b5b8b02187c85ca3452be07ee9401ae455c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-holder-duality-v4-58339bdb0b.webp",
+      "sha256": "c0f8ad933fc54cdeee6c664bc066a5b06226519bc198a846fcec6c902f257546"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hosvd-hooi-feasible-candidate-v1-7c8f8f3743.webp",
+      "sha256": "1bbfcfd740bc2a1b4fd61c359dbc9ea21b39e2152964ac0eb15e4c0a5b2e3efe"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-hosvd-joint-projection-v1-d00f29893f.webp",
+      "sha256": "e6e4ae5115765b42159d843dc51c7a6b53e8903ead0bbd2f20c5acff3b15f006"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-01-ig-01-statistical-manifolds-v1-6133460e27.webp",
+      "sha256": "b88f8734dc7149f6d90dcd6631fa844502940ccf5292e05a3dbd3a53a2fb7848"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-02-ig-02-fisher-rao-metric-v1-b01c3f85ec.webp",
+      "sha256": "b4a7a32cb334dbea09774872bf27d0fee1254eea99d37a8d33216580cf930989"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-03-ig-03-affine-dual-connections-v1-161a468f7e.webp",
+      "sha256": "f2c80e57f928b51bd401a89de23ff6aaeb02af7b2cd1c006589936450850ac54"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-04-ig-04-divergences-local-geometry-v1-54bd895db0.webp",
+      "sha256": "48bb6b7cfc84327ce12acc69458a6a00853f64f874f17e4286faaf6d460c0ff9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-05-ig-05-dually-flat-bregman-v1-49c7fab0f9.webp",
+      "sha256": "659f347209cd075e741926be777fb098338338bad70d0354fc3ac4a5c962addc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-06-ig-06-exponential-mixture-families-v1-9b674aa0d7.webp",
+      "sha256": "8acd3381ade405970f5504ec6c0c809cd5cb37dbb669b7aee791cee7d5bfe132"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-07-ig-07-natural-gradient-v1-2250506f1a.webp",
+      "sha256": "c99489255f1c62689ed004cd423e15829dc74ec47f45b2efc4464ab9784f034a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ig-08-ig-08-projections-inference-clustering-v1-2dee03e130.webp",
+      "sha256": "84ced38026206278fdd254f4f67d64ef3508a7e9d972e47c8272b3782e338bbb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-implicit-manifold-v4-ca7adc2ef8.webp",
+      "sha256": "e5c42bd03339cdf5b94c53a6190e6011679645fdb887d4f92a7929239944e22b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-implicit-qr-uniqueness-insight-7e19a59893.webp",
+      "sha256": "8cab9ce3dd103da36912e2a98efb4a4c35bdcb31f3b21c82f2863247990ebe60"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-inequalities-module-01-cauchy-amgm-squares-v1-29ebc4ed6c.webp",
+      "sha256": "7cf7d268102637e0fd25ce8d804251217a9c5608d6e20626ea4e26632dfe11c6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-inequalities-module-02-order-convexity-power-means-1b2bbe7c13.webp",
+      "sha256": "b6f7ac8228fb7c9f4f76aa8f8a26faa6510875aca5a81d5e4f7017a8bc894cff"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-inequalities-module-03-holder-hilbert-hardy-v1-49482908c9.webp",
+      "sha256": "be571d2c5d31cbdfec418f70e01c67cfd689a5e5f528249cab3c6b35c92a928a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-inequalities-module-04-majorization-cancellation-v-e5a352092a.webp",
+      "sha256": "b1c1f93985ab72f7653a958ee59ad9e46522d936df94afbf148e41d5333939a4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-integral-equations-ai-bridge-v1-3175d9899d.webp",
+      "sha256": "3e3f3e3b9264626313eebcbe1276ea734d163fff363f4b1b5a2d26691cded34e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-integral-equations-module-insight-v1-7a1fa916e7.webp",
+      "sha256": "6dd2c1684004c5e00ce61b6b17aa932c60293cdc4aed9ed413355a6bbef51334"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-cg-preconditioning-c809a2468b.webp",
+      "sha256": "898fa728b7a34665c107d7f8e5b02bbec2e1faa3119e036c0060f52c69ad9b13"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-circulant-fourier-modes-5d3dc6970a.webp",
+      "sha256": "6638df80b947eae5f1a1510f5d00e7f2478719db2c8b23280a15854015519f9d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-compactness-6365a3a2af.webp",
+      "sha256": "4ef74f138c2ea8a5728487a52efbd1afbbf3c6a0c91ce9912fc8dccb5c424164"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-complex-jacobian-conformality-45568a59f7.webp",
+      "sha256": "fec8cee906944eb9653c9aaef9514b8382e61052f37ecf5514e05bb7ce46f446"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-complex-multiplication-euler-8e5cdb75cc.webp",
+      "sha256": "b67411be605659cc3792c82d618a30fa3e7669316c86de7999e0c0deabdd6858"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-convergence-e5cb3258c5.webp",
+      "sha256": "eafe34de87023e58cb8087242a16bb1fdbb1fee109995289f2c88e5c7eb9ce54"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-fixed-point-9a63315360.webp",
+      "sha256": "56ad55352c4db8914d207e830d429656f18bbac8f5952a93aa584dfe5faa4558"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-galerkin-weak-form-75d8eb3e0b.webp",
+      "sha256": "8f0ba22dd02d2489f8af81849a439d8083ebda77d982429947633f0c44b5a0bb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gauss-quadrature-98abd99ae5.webp",
+      "sha256": "47af879832511f36b626157b8e0cbcee7b1c81414d091fab2d53767a5b8917ec"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gdl-equivariance-524e9f7477.webp",
+      "sha256": "e4a6520e8728730c62e6928dfdea9a9e21de732d05b12828bf50eb0cba5e9010"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gdl-gauge-578e131d3d.webp",
+      "sha256": "2ebdda1459a92193f57cbf26a76490f6475eaadcdcc11277cd8d45ae29d11b89"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gdl-geodesics-7153ca07c4.webp",
+      "sha256": "b4f83a70b5ac98551a531c728258f2425463084e511beb4f2953e851f3799851"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gdl-group-convolution-f520ddb72e.webp",
+      "sha256": "b8b8a114ef1f1add50cf038fddb1482203d7a144a4d15125b964c0f6f234b1dd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gdl-message-passing-1c7819c46f.webp",
+      "sha256": "03afac39a5ff7ddd0c18a6b7dba256befb02cad156f94e1794a5189cc4d1981f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gdl-orbits-620ad2c051.webp",
+      "sha256": "28716a1fb5c79a0debe3d8c1fb0c39d210254c5cf890b6aff07b000e3648ebae"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-gmres-residual-4cd5bbe4d0.webp",
+      "sha256": "563ad3e789727eb84ef61ce3955572c11706a62b10771fe51951816d098bab68"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-hierarchical-compression-fd9db4b755.webp",
+      "sha256": "336affb7ed4dec331556e89c2f63c4bbb8ea79c7ff65525faf4a1db4c2f10ca2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-krylov-filter-a4110c3212.webp",
+      "sha256": "dc1d38e1fcd9805b7c2bd17c129ae6bd2c66b3a6f5e44c40846e8672eab6b752"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-line-search-0dca13f84f.webp",
+      "sha256": "d5ec4aa77271b1b34fc38ef81ef2d5569c5dcf2c50eb6669f09ab095dca76637"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-mobius-generalized-circles-5af1d02a43.webp",
+      "sha256": "b52f4e7ae8d7b009e7bbdf971ab2685bb49e1670e8968cf85ac66c10e6683bdb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-multigrid-error-modes-27a1f04f7f.webp",
+      "sha256": "3329ca7fd46e77ab2ae3f38f61d4f92cb13ede31a9f343c9d05fc08c6b5f14fe"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-newton-secant-1160929bdd.webp",
+      "sha256": "1aa2e63d6a225b75a015a92fab5a3da2ff8ac8fb0df5658ce11cead987a5e959"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-norms-9d48d4b20c.webp",
+      "sha256": "a7cea9242a97d3ea4255aa91a7986b8abf3ca94b05ca9b1b543f2ddb69663327"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-projection-f533004ade.webp",
+      "sha256": "c1edc53eb2ab595730b4f81bf94d2439319f51a1e8e7cb324949bc339416caa7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-remez-alternation-6cf3c4c792.webp",
+      "sha256": "f275a477fd2f5a1f5e105b7cce80ea91659b8822f8ab3171de253e620248a0bf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-rmt-bbp-transition-6732acd51b.webp",
+      "sha256": "bb374aa266108b6edcd1378a68038fb9827ccb683b953351dca281155505b9d3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-rmt-mp-spectrum-1fcdcdbfce.webp",
+      "sha256": "6c1e67ac3081f46d9a4cc3ac4edba1c8d54e79d85ce36a95083177f75cacbe52"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-runge-chebyshev-16f39676c2.webp",
+      "sha256": "88cbc8ae48f1a5b73d92a84ba6018ea89ca421ac68ba130c6a6949c61c4bec99"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-spectrum-b3b63cc4e9.webp",
+      "sha256": "237af0a06eab6afa77c500e2c2aac8d30c8f69d8794859d0144b2d6d30c0abd4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interactive-spline-boundaries-f277bc806c.webp",
+      "sha256": "ddcff12e0cbf67d10fef24f7ee7c000937e22458de53c6971562b6d9319b016a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-interpolation-chord-9d9e809e21.webp",
+      "sha256": "70f4910d9eebd03301f1387198a49c2606443fada35ba0d728d8e1c2cc28618d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-jordan-canonical-form-insight-719ce26977.webp",
+      "sha256": "aa21a606031d594e9a7d3d59644390448cbfbd9331d2dd746b0dbe1204a74448"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-jordan-curve-v1-173cfc49c8.webp",
+      "sha256": "aa68a0be5b1dd2c176c805f399519d2cd2da0acd92904232958459fb7750ee76"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-jordan-positive-parts-48e31bfa24.webp",
+      "sha256": "ec45fbeb272d3b80b570386b9fcdebc5b6db83c4f4e9afcc0e901b614f842a9f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-journal-01-kashin-coordinates-d813be619c.webp",
+      "sha256": "fa6b7658bee1fea9edb92bfdd5a2f95c34275e549e9d98f10c9bc65c810d9ddd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-journal-01-kashin-residual-454f032dd3.webp",
+      "sha256": "82a00aff5e4d96e7b10ee476ab91f26b881f8e65f329bb8ad4ed046f83b152bb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-journal-02-greedy-norm-budget-915bdca8dd.webp",
+      "sha256": "57570eb3e08ccedcc169a5197f3425efd0fcd17daa9b95c0f18a3d605e932fa3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-journal-02-greedy-scores-ac54bb3079.webp",
+      "sha256": "5cc0ce830b608001df889436115346b838a3475f1f6ded53d961c021d0166759"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-karamata-inequality-v1-253d7c34f3.webp",
+      "sha256": "cebdd72985e7fd37cb4c1b8136914df9810175e2bf111cdecc208b466c262a82"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kernel-canonical-correlation-v5-02618c8223.webp",
+      "sha256": "c6d951d2189edc2235f3bc23901f40d40182c8283477003d1c8e47be33d0d12c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kernel-closure-rules-v1-a2dd00c421.webp",
+      "sha256": "301e35afa5e519382440be98de5013b270da31dd21aa03c89916dc30b46ad15e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kernel-dependency-estimation-preimage-v5-de28d1261b.webp",
+      "sha256": "9d41f68baf3fa1383774244be4957a21329175d9abafbaccfc14432f7c065a3e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kernel-foundations-module-insight-v1-6cf928feb9.webp",
+      "sha256": "480f765b357a86fd1c7864c70f6954f635b996573714629f368ced1a42c91d96"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kernel-independence-representation-learning-bridge-96e200d797.webp",
+      "sha256": "fafb265fd9b56a38f2ee5e3b3139a12556c63db185c9acc90583eba4a24f00c9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kernel-mean-embedding-mmd-v5-a0edf5d2c1.webp",
+      "sha256": "84416a6c9dab342772fcfea1f36cf632a62375f87df4abbef877ad4d35de1d43"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kernel-pca-centered-gram-v5-d6a4cd080b.webp",
+      "sha256": "733d885ac0f42b9bb232b4e9dffde825845f0491dbc0657cc965f858b015c4f3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-kkt-conditions-v1-aadc37e77d.webp",
+      "sha256": "9b5cf5f57ecc6b839cb6b01c7dadf315434d744f2c21e5e79466455631589c40"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-krylov-information-near-optimality-v8-7d8ef48bc5.webp",
+      "sha256": "e240ce68bf95934aa7e9ecb070eb70fb3e55a51aa854c8157a7835da7e94095a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-krylov-residual-f5ce9cc336.webp",
+      "sha256": "c2672418fcbe0b3fd88a49099c7cbc708e07c50351957c7ab7762aa2339536fc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lab-bbp-spiked-transition-8e170b8f0b.webp",
+      "sha256": "36910cebb0d5c24af61bd189bdf817a77d85a070b51fdfd6f1c6ef152719d817"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lab-marchenko-pastur-finite-size-c06a46ea0c.webp",
+      "sha256": "939ce91e316ebd858ed34cc296654fd9a01db4ba6e9e32950cda78bbbef8ca37"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lab-random-features-double-descent-4c266ef6e1.webp",
+      "sha256": "2ea63d5b2fa495f6dd81a0c340c333b4608ef9d7c7f367d051c1f49f0e03d1f7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lab-resolvent-density-recovery-a1d8023410.webp",
+      "sha256": "2b294b58edd22f8c43adf99907084c60cf636eb1ef32b54a233cf2d9e7f04c3c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lab-sbm-dense-sparse-c190224122.webp",
+      "sha256": "6c0f9165b66bc140d0faeba9ce037837fb05831b03ef21f5d3aef76fa442777c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lagrange-remainder-insight-2b1c53e2b3.webp",
+      "sha256": "ee73e1f3d6f08ebe80853852d0465c11fd0fba36fa0c06f9919b5b859f784c56"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-laplace-state-space-learning-insight-f6612da4bc.webp",
+      "sha256": "c0257145cf753ac9dfa9190653556904c6de8f0861c9f9e0bba13c3c77b2dd87"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-laplace-transform-method-insight-317981ad13.webp",
+      "sha256": "74211def467b4eda70b8ac47f1d1281cd7aca6740e52e0df8e2242d4ea51fa98"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-01-smooth-manifolds-atlases-v1-e01673084f.webp",
+      "sha256": "5159646097a9a550f1009deb5bd5b7cd580f5a0ada265fe82f285fb639c8a8a0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-02-tangent-cotangent-differential-v1-718983491b.webp",
+      "sha256": "d01b71a2619f5cce4763f2afd2c861e056763e1dae5bcccf09a6ec4489df5854"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-03-vector-fields-flows-bracket-v1-d66dd446b6.webp",
+      "sha256": "b67182cfb9b3e6fef04db55c08e670d163d42fefae8a661fe15e2d96a7198a59"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-04-differential-forms-stokes-v1-f87b3a9b35.webp",
+      "sha256": "2e22c63cc2ac3d2bfb359d03c77e6dae9084a82a03951d9deb6fa52cdcf82079"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-05-riemannian-metrics-connections-v1-4bb85e7048.webp",
+      "sha256": "eb2bb5c2de6eac75a68141530597f1dface555f89e25bfec23b5dee9f0d8a14d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-06-geodesics-exponential-curvature-v1-4f56d44ee8.webp",
+      "sha256": "04ce6448db0ea917ce078c807d0cdc05a20ba84286a3e3b4cb77ba860bd2a936"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-07-lie-groups-algebras-v1-ba9d8ac58b.webp",
+      "sha256": "8c27d71b2fd5a4b00d1339b34e067bb4e45f1b6ce271b575d4352939940906d9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-08-exponential-adjoint-bch-v1-8e6151e7ef.webp",
+      "sha256": "467f8a015ac4716371c39df46574906d63b19db45a5f55da9202232fc7b62173"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-09-representations-schur-reducibility-v1-9182b447b2.webp",
+      "sha256": "bf1b049296ca13aa8267876ef16cce69468631521d12ca67eff6354c99605c04"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-10-haar-peter-weyl-v1-1a85a8c969.webp",
+      "sha256": "788d3880f1d01620ea618978ba972634e628ce5fa4369e9929a1476cf9cc18a4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-11-homogeneous-spaces-bundles-gauges-v1-f5c9c986ca.webp",
+      "sha256": "95b2915423e68f73f88b134ae43bd2efbc15d2c1896e41d7f73199d77e1ba1cd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lg-12-equivariant-architecture-protocol-v1-604cb9d244.webp",
+      "sha256": "701937bf891b87888e0a1f99c37e2968567aadee2796e14501c0318036f3734b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-linear-algebra-quadratic-canonical-insight-v2-6da74639d1.webp",
+      "sha256": "34f86152eef77c9efcf0ac7b68365a0d07ca0de2dcdfc9526092484a2e747230"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-linear-programming-duality-games-insight-2b68e5bc93.webp",
+      "sha256": "ad343ad1ac62a7fa58bc88ef5cb492601a1d70438548aa3d61abaa8cca216b0b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-linear-programming-structured-prediction-insight-4368a9a8b5.webp",
+      "sha256": "1b39e77ccb1fca2f019b20828edb90606f024c4a5deee7229d274027375db461"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-linear-recognition-probe-insight-v3-d5bc5c6e88.webp",
+      "sha256": "ceada6225e8081bfba2c52efad660d7930f525493254607db64a1e32bc8ba06c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-log-partition-kernels-energy-models-bridge-v3-82d3bdc258.webp",
+      "sha256": "5f5121ddb6145338726e1047586c903430d90793eb3d3880563f38701c214760"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-log-partition-moment-geometry-v3-bf2e289531.webp",
+      "sha256": "34256621cadcd8babc6ec020e9fbf1ad37579e49bd4893597349af52ba696d05"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lp-risk-tail-v3-b75283335b.webp",
+      "sha256": "a9326815cca35871dd32ccf2d0a0fb21a357680cc68b3eea3e7a65ddbf9f9ff8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-lyapunov-energy-landscape-v1-960cd34fdb.webp",
+      "sha256": "eefed10091c31d9c3d411fb47b686496f5deda308d4061307e448d1b36178756"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-marchenko-pastur-law-v5-21964f0329.webp",
+      "sha256": "7616653900d008aa2992aae6ea7cf9c48a8c2e705dd48566881c5e5dc2d72f8f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-margin-generalization-rate-v2-a2f7f14954.webp",
+      "sha256": "77aef7a9b3a4deb409c23aa2a536f182753dcd8b46c1f8b6b35837f263e62a20"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-margin-uniform-convergence-module-v2-44ae4f3a56.webp",
+      "sha256": "0557492f441ca3f35362d43855d13bfe26da512996d89814a0725d9fdcfd32cd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-markov-networks-graph-compatible-kernels-module-v4-b52b0db5f3.webp",
+      "sha256": "0c3b6b232ec818b053af6a55d5faefb01e418df5b1666705f1e9841785f8925c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-matrix-deviation-inequality-insight-v3-33b6b3d960.webp",
+      "sha256": "212520e4cd937ef6104dbdf18c182cbfaedaeb745f12b6487102a8a2ddbffddb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-matrix-equations-control-learning-insight-v2-642feabab1.webp",
+      "sha256": "fcf6af58cf7e9481cf691cdb6eccd0273701220fd562169a648b69aa6b286e97"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-matrix-equations-kronecker-lyapunov-insight-72a5135f27.webp",
+      "sha256": "d879947d669cabcfb6bfba1fc0bc2b85b0783d88a3c093ce29eb15893682a728"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-matrix-exponential-flow-insight-v3-8eac569110.webp",
+      "sha256": "cb5414c5a87276ce297715afeff24aa5440b9bc5d269faff7324578b0c5de475"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-01-procrustes-11b23796ff.webp",
+      "sha256": "69c67fefb168b2c9502126ed196d9c60f46d3798d708620bdf6e7dee5f79e932"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-01-procrustes-3ed0ebcd79.webp",
+      "sha256": "ffc9aed65a94ca99df5a9913d0feb8b5998c4ca06d17736a6529e8da4ee27a87"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-01-procrustes-e0f1118df2.webp",
+      "sha256": "d92e73282a12fa3d65ae16e81605381c952c48e4b506cdd206bcbc528b0cb832"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-02-differential-47f1aa6aa8.webp",
+      "sha256": "cf5bb491e1c96e87ef94d71b9dd556a415b52f26cbd2f33cff5c854285fb476e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-02-differential-4b359fe6d3.webp",
+      "sha256": "12dbdc552bb91e9842adbc175e70321aa4a2cff6c80927f1789bf26167050610"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-02-differential-6e96cd733d.webp",
+      "sha256": "aa5f18a124c0f3a269de111fee0a01a9afa7ea7611ccc1818438ead003ddc6d0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-cayley-05b9e6ecb6.webp",
+      "sha256": "8ac85c432b7e51235ed8a7362ae4bb98f4e582d68337a26703e6efd3dfdf2890"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-cayley-28dc4a7d25.webp",
+      "sha256": "56b95707fb2134951800e38ff5b54eb22d8a0182f068b0a9c7eafa482cec3465"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-cayley-dd4f98c6d1.webp",
+      "sha256": "f310602921fa18de3045ffb8f1c7fc43739133ef0f3be4e2cbd72f744f8cd6be"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-ellipsoid-9addbe6e35.webp",
+      "sha256": "a80ebd100390f2562629178431daa6002b84294ac750c4f6e93f625df812605d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-ellipsoid-b5fec5c637.webp",
+      "sha256": "ea11a9d23be2bc9c8438ba8df151a4c35cebb1a5acb694a9cf53c2016563f66e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-ellipsoid-fb126b7d98.webp",
+      "sha256": "cf7546c814fb61d9f12bab41a568dc40dfeb5b9e6d40baba8331366b423d3043"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-flow-5e9e7edf91.webp",
+      "sha256": "9305280a7d3ef7879497da893ccf5c9c4f782fea3f1ee6e641bb4f9165b0e724"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-flow-95119443f2.webp",
+      "sha256": "548a3be6eedded682bb9d777f2ba02871d3ae012493ef8bd8603a585e52d0800"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-flow-ee0d3474e4.webp",
+      "sha256": "2890bfa0dff6340938a6510a6df4931e59bee61ca8fe3794c5a1d786cb238942"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-geodesic-0e76f67ed0.webp",
+      "sha256": "e2288d7c2237baf62cde66daa2a55ccb2fa976a291268822520e9e67ef9f5514"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-geodesic-6f1b263d88.webp",
+      "sha256": "1438f9566e01270324510b9e04fbba0d222f8301b1a4a1e1b397a52bb71b050b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-geodesic-e38f417bb9.webp",
+      "sha256": "17a00b5b5ff605488c8441d5a67b855f758e9a27c606edf89b78e3744ee37cc9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-grassmann-7275971fdb.webp",
+      "sha256": "f9f079b5eaaca0127f4c3574ae7d6b8a0dc6a1bf12d6380b075650399cb8a193"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-grassmann-c3dbd052f1.webp",
+      "sha256": "a5d229adcad9162fce1955364ceb94092ec6e19e0f77de08e0f5fad1f403fa01"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-grassmann-fad5993fa7.webp",
+      "sha256": "9f0f6f5f404bbad587557ccc071adfb035d0c81a661372c34d9756bb83d0ae7c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-oblique-ddee02a601.webp",
+      "sha256": "ec8d4b31a65d7a51d226c02aa2fa8fde21ddf0ad4d2b98a26935f1b6e685af8b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-oblique-f1ef07231e.webp",
+      "sha256": "19e2fc0e44839f122fa04079667a39884452d096d233e6fe2ed7acac4ab8b13e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-oblique-fe154cc8ab.webp",
+      "sha256": "73985457acb775dd6d01cd1f57d99d1cd609ecb9199d5a06981d969994d8d31b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-stiefel-2a3a5a4072.webp",
+      "sha256": "eb22d23f62aa8f74b7f8bab9ecc67b10a2202eeefa6adc0dafd41e45e4cf7dc4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-stiefel-775db085a4-v2.webp",
+      "sha256": "0ade58e77af809ffc0918637a661c2cd5c957d61262e21a31e038eb8557504a2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-stiefel-775db085a4.webp",
+      "sha256": "463ba03a7341eb789570ae1b820db5b824b88a52ef476525780b52847202f1a2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-03-stiefel-d0df79136d.webp",
+      "sha256": "5d70aeb176187b559c263010b491808bc9d4b5ac59a4da5a81196cbed42279b3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-04-pca-rotation-08cdfa4286.webp",
+      "sha256": "ee89a6aa78148c7f9836802b0e3375aa63a73e16e6f4edc40d387383d77ede2f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-04-pca-rotation-0c29694e30-v2.webp",
+      "sha256": "9b5df96efbd2a27e0604cfeeb614bdd0aeb696b12b8e95e657db76ba3df297f7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-04-pca-rotation-0c29694e30.webp",
+      "sha256": "b27311ff8506eb82f4f5c7e4193d4e9016b2414393a9db4dfb276123c6622c3d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-04-pca-rotation-da0e9f7409.webp",
+      "sha256": "8d532c95cf0d0ac4de46d797d50f642ebe242f0370c1e3a7d5dccbe5d31cf9a5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-04-sparse-pca-3fc3d33910.webp",
+      "sha256": "23a345ed66c5e515f7407b6be8e3d7d92efb4ddaed97f3150fe7196cf2d1b848"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-04-sparse-pca-49d74aae30.webp",
+      "sha256": "94c4fc3c95b4448490cba90c1c06c9a50f3ac5799b40558159f23226d9a5d14f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-04-sparse-pca-7912fb00a8.webp",
+      "sha256": "1dd2d75e344bf7e99d2dc0609411d48e564a04ea930776eec52cd557dee8d1af"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-05-heywood-2191816a7e.webp",
+      "sha256": "6d226583c972749f888509a59297debb1a238957a07b9d42292a8e455fd7ce3f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-05-heywood-7b831b9361.webp",
+      "sha256": "0882ab2a7f4d2c57675e6edfdf0248c22caacb058f9163e9081069520b03b87f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-05-heywood-cd3e29f158.webp",
+      "sha256": "4c9c5d6935ae0f1d18fede219cb0335b8f54d2f23a561d3d7df472db1ef7c4eb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-06-procrustes-06c7d04fd1.webp",
+      "sha256": "973fcae48793e27c521a53a84d60ca68da0d57728228f34156003f8ffe21df3c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-06-procrustes-78475b7764.webp",
+      "sha256": "90e6f81d56c296c8d65dc977034c01708c118fb8581ee95ddd88b3e1e437db1b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-06-procrustes-b702740ba5.webp",
+      "sha256": "277a5f2e12e58873cf88e09fb3e9cd4ef7bd86fe84af4b4185a0a9af3e7c4459"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-07-lda-25491fb36c.webp",
+      "sha256": "f2536609e19a557652d4722732a78ce4dcc88c19d95f203a17eb4119e3647629"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-07-lda-8b36169d59.webp",
+      "sha256": "b3bdd3a18801f24b1525510be507b6486a873b00c3c97a3cd2437af9cb2d28b4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-07-lda-a0db187cd3.webp",
+      "sha256": "4bec55fb715857172413f6b78825d2c29037f93ead6c9b6d5451d3e4f1bfedd4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-08-cca-143f5d6727.webp",
+      "sha256": "2c47efd3eaa9a79eca7a7fca998774c74de9f915f6476dfd0b4ececb05c3d791"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-08-cca-c8d0ecf24f.webp",
+      "sha256": "b612833976908abcf60406c2d190cb8f8233fa379f1a695834f26e2f89c89c18"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-08-cca-ee22a47e1d.webp",
+      "sha256": "2e804b8c1e6bf10aeaee9c137ddb2e354ecfab42c9ca515826a2b2fbececd52e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-09-cpc-57f03f39fb.webp",
+      "sha256": "fdb014d2fbba92dbd4929a1415b949b87e43a141ec8cd9241c3b7fecefadaf6d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-09-cpc-8413ede73b.webp",
+      "sha256": "03993e907287737fd6d241d0a017aa3d29be4a896ef2aaeaf2508e686b67b369"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-09-cpc-daa433d8e7.webp",
+      "sha256": "dbd89172678f211a8f24bb4a555b5260169e0f3d158d33fcbf105e9b31e6edb6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-10-hosvd-85e8bcd8e3.webp",
+      "sha256": "90ed9e34c99e8ac1843c4817d4eab0c96ae10407d335850a9ba2bcb25bae0429"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-10-hosvd-adc50bcc2b.webp",
+      "sha256": "0ed917cffb207ae255018cde8b0fcf0dfca4785fc274a5ab65507963437321a3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-10-hosvd-cd7cdd4399.webp",
+      "sha256": "d88a44f17960b25156d2435a5c39dda0d289d3b07a276bba6ec23bba83c02730"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-10-mds-stress-00c2cf2017.webp",
+      "sha256": "fdf10c15709a54e91f20e0bc3e28a80608a4c714d5e08e109dfc581238e6b62f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-10-mds-stress-36976d7023.webp",
+      "sha256": "4ee3cd6a1cb2aa993a68ca84971d565fab9bc9afa065b603fd8687454048fb07"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-10-mds-stress-3920dd33c1.webp",
+      "sha256": "99073a7f69db3ade336996820feb3aafb895f131c15f35b1a10f739d65f3d666"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-11-archetypes-9f6bbe319e.webp",
+      "sha256": "6d7f6f0995a8f3926ee3354e2e952a4d237ca740bbd68318dff7d5a588d6bf8f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-11-archetypes-c2268fab7b.webp",
+      "sha256": "490d60570e08902b83f0f897e94038fbd029a83fe2d8e9ec9d0413ea123d7d3f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-11-archetypes-d04e940589.webp",
+      "sha256": "0f8792954a427b784736e86148d1f9472eb1530693148af60e795902bf0ea9c8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-11-simplex-metrics-1758648e73.webp",
+      "sha256": "d26014aa04e163883d1738476bccd926f29b0e4ec85321676ee128e13d378f56"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-11-simplex-metrics-61707a18d9.webp",
+      "sha256": "820df40088ae74585d1e30d1bbde9ed79e448935d1fe3e90b37d1ab3ba37fc12"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-mda-11-simplex-metrics-835c37652a.webp",
+      "sha256": "939d66081da9535942087b874bc35f049a808d2f14e5c8e068f250640616964a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-metrics-losses-geometry-v3-c1543982d6.webp",
+      "sha256": "6286c88720e78ab3246378a4f95d20c05ef6712b0a77a9c53d90623f768d1232"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-minkowski-convexity-v4-98847917db.webp",
+      "sha256": "bf4d87f6f0de67b7b83ebaf7dc358b69f058593bc89ee79c2b84526f8f48844f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-01-structures-v3-218a3eebc2.webp",
+      "sha256": "4c3a5f441806672111be69c4a28331c66649387eee510250015088aadcf8d366"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-02-norms-completeness-v3-c118adf019.webp",
+      "sha256": "3a453b66755cb46aeff1d646cda66b7dc53c38236d5e8ab579caa6065d3120da"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-03-measure-lp-v3-27ed7236dc.webp",
+      "sha256": "542332798ae6526a0227a3536dca0fbf97b9684511139ca3347f68be4ffb3ab0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-04-compactness-v3-84211c6511.webp",
+      "sha256": "dd95504bd8d12aa462b8a2c4ec74e3eb7c32853dde5f9abaa93e0a1d4177db47"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-05-topology-weak-v3-090010ba5d.webp",
+      "sha256": "50d53a081ebdeaa3f8b92cc2996aa1e24e0fe4c67b1f4a0b334bc48a1aabf605"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-06-linear-operators-v3-52c04a77cf.webp",
+      "sha256": "8b71e3076ad5ca081c20ae4d1402a80e64c9ee7724f4362548a378c81be62d9d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-07-hilbert-operators-v3-b8654247e0.webp",
+      "sha256": "da1b8dbd7aa460f937c5c12693ed2dde986a3cce6516cece2d45e09493224353"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-08-distributions-convolution-v3-dfbbe6f6f0.webp",
+      "sha256": "8ad1e60070170c96168c13046f767dfa8776575ccb83899af9419722c6cca7cf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-09-operator-equations-v3-f4f93e6dd9.webp",
+      "sha256": "46048b1e31a8293934b96e4fb1e5e4de05550966f4f223479ecae1f7ec888fbb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-10-spectral-theory-v3-f598bc50f5.webp",
+      "sha256": "80f941834939c9c509d5b55bde45106228df629986edeb07a71ac2c923c76f12"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-11-nonlinear-frechet-v3-ca4685e0a5.webp",
+      "sha256": "cc028e90db0ea55a31d85040aa85e411ee5823cfd18f93698a7335c537db15ce"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-12-positive-operators-v3-ddb1c7a826.webp",
+      "sha256": "29c465372c31f6ce436955e84f33e5cd98f94d001346eb9550803b3e77306347"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-module-13-dependency-map-v3-c9d0c60597.webp",
+      "sha256": "cff481a8330a40d519ba53bbe4a03518ae4034b1e74233fa08df67bdc2812272"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-moe-positive-weight-257074aceb.webp",
+      "sha256": "b078c49d4054b5f7ebed235bb39be36b04ed5a11af19034e1f3adeaf534ae9ca"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-monotone-compact-fixed-point-v4-0e51cf709e.webp",
+      "sha256": "156e1225f64b8752cd45b9a1ea085f4b77c6355adfc8360ee6f0080e7b4e10ca"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-monotone-fatou-layers-v4-3d77375178.webp",
+      "sha256": "b14323e803dba47294ed7fbfcd8ce56d04dea50869deddd911adc3e5e6627e25"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-moore-aronszajn-correspondence-v1-714b0a2f12.webp",
+      "sha256": "e0a4a18f4de782e19c389749f20630b6cfaeac6e5e7008d25aa69fdd1c2ef961"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-multigrid-v-cycle-convergence-v6-75681dd5a9.webp",
+      "sha256": "e5712af2fd8c769541eaae4e063d85285c20c9628c35b96162776cdb248de80e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-newton-quadratic-convergence-v6-536f03e975.webp",
+      "sha256": "4e7f9a8d6a03b869ca6c55c30ab571212248f95052cfcbf239d07fe686a51bca"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch17-newton-insight-7fba1681f2.webp",
+      "sha256": "fd3e9221184c42d29a8fdec35485bbaa09bfc95c42e9086c98f886e4a9f1db42"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch18-optimization-insight-f01ed8549d.webp",
+      "sha256": "f6af6a94b0979831835ab252ff7bc126ac1a60dff55b53b629a328836eb81a17"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch19-krylov-insight-c1aea1e101.webp",
+      "sha256": "5134f163859563a4234497e9c63175eea3ed4ced06251ab73f244b6ba21d905c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch20-gmres-insight-4cbf130c3a.webp",
+      "sha256": "5786e43933820c44a8784e2938eff49ab95e3c1cb5f21c47e0a5b6b1081ac521"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch21-cg-ritz-preconditioning-insight-2ae3915d21.webp",
+      "sha256": "7ad43ec5bfa408d917fa5f494410be21cef4202114d48b68666ca8ec49d8e3dc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch22-operator-galerkin-insight-459219d1b7.webp",
+      "sha256": "8f5f1efffac87b37e843162bba43f393fa199474c2aa661e959628d8609ace6d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch23-multigrid-insight-aa10677754.webp",
+      "sha256": "0744ca41d29f1b3dd2898be0aab6b07602f6788267b98eb38aa544fd297d0ed9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch24-toeplitz-fft-insight-8b161d1022.webp",
+      "sha256": "82fc6da659868d529204e57725023879f85c8080db02a6194deb186f6109a9fe"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-ch25-hierarchical-low-rank-insight-fd1cd826d1.webp",
+      "sha256": "17ca32323f9df5a8e08ae5d05f9d81a3fcce391d3bf0387d0bd290f0bf518ebc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-01-insight-4f0f770bcc.webp",
+      "sha256": "1f1318e8f0a780cd44dc3930189cbd261e9a6d96843751f6de0476f9959ac66a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-02-insight-336b534b34.webp",
+      "sha256": "ae0a904fc04688c42f5307cdddf9f655715ce7d483ba34ac8adfa626fb884af2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-03-insight-9f857105b9.webp",
+      "sha256": "8b4deb421b07d67814f0bea695ebe69cc129d02e1e97144e99408f4f3a76faa4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-04-insight-6f6975b71f.webp",
+      "sha256": "7204497ad4b04efedb23d1ad70ff41297698bfd5979155c00effe94aa1882856"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-05-insight-b5634287a7.webp",
+      "sha256": "dc816a9e0a3c4463588b77f733a12107800a486f1d949d27d3a8e5a3bfa9a515"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-06-insight-9a1a5bfbfb.webp",
+      "sha256": "e38fc7fb9bb1350370b6535527748012d24e0cf8eee3bd304922acd61af4c8c9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-07-insight-bccf687600.webp",
+      "sha256": "6379816cae2b5c154220c1ed2bc2e227e5833575221b48f17eb1ae22889497c3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-10-subspace-iteration-insight-3ea548c24a.webp",
+      "sha256": "1a77f20ccdd5c1aaa809c564eac8d3a3e6d11007fb57b19cbb515049b464b809"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-11-qr-eigenvalue-insight-5cba3a0518.webp",
+      "sha256": "9f9154c349e5f45913b3d39f61366f5b55ce21a5189ed3ef9bd8ecb1c3a930a5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-12-shifted-qr-svd-insight-fc6e3d1314.webp",
+      "sha256": "c40e4cece7b9aa077afbe101d9e548bf69bdfd5ed6a9f60ff77e04819e667e9f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-13-interpolation-insight-beb4560857.webp",
+      "sha256": "27fe965c19c3dc0c17cba44463edaaded67689b49edf57fe44aa0cbd48e7aa22"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-14-chebyshev-insight-2b2af8e63a.webp",
+      "sha256": "99e1431777149c1cf9cbf88256955c6221da4f756aa0c807d05a3118df1487d3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-15-splines-insight-e180bd4c31.webp",
+      "sha256": "1e9903acaf7f59e9239d4ee858495c3d23a21b0f4ba64dd7d71cadf58bc8b193"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-17-newton-geometry-v6-cc99285256.webp",
+      "sha256": "64ebff57c1447bc302f60a11dcd45b0193c45da02dab4b4305d4442ed53e7256"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-17-quadrature-insight-e2c0a48f54.webp",
+      "sha256": "ae12549cdc94de7ff455ce5ebfbc87d5d72f597338dcedd9037ce367de388e93"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nla-module-23-multigrid-frequency-v6-544fec9785.webp",
+      "sha256": "34ef1a8331aa2a670332b1c65ecf39614c1c4defaa30d5424ceaef51cd5b64d1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-noether-symmetry-conservation-v1-4b986d2cd3.webp",
+      "sha256": "fc2acac3d093ac1276588897f8a3b0867912b709620d02f2903f8832037a99f1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-nonnegative-simplex-87ce6ac484.webp",
+      "sha256": "c341260602abb0349af343cd7e2b2deeec37da8327a9b471bb6e73318962ef44"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-norm-majorization-9d6c366f58.webp",
+      "sha256": "7b4240996444cc5e8d94604d5daad9fba40d7b76c8fff99128edaf174bac2c99"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-one-class-svm-support-estimation-v1-4336d71a60.webp",
+      "sha256": "ea71c793be9552a5c0d33015ef92ce8585db3e7156ccb5bd49052db89b880d31"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-open-mapping-inner-ball-v3-d1d339c962.webp",
+      "sha256": "23b2bc8799eb92787387c50b1d952f70d7c38c92dc780107aee819d780add89a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-operator-coercivity-4179792de5.webp",
+      "sha256": "12e32bf478101e01263c11f041e661130df20cee08188f1a3a120be01254c9f6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-operator-equations-regularization-v3-b7c77c5218.webp",
+      "sha256": "d2ccdd2e7b6805f13cbfbbbe088b46e38687c5eec55c9c63360709e81bcd6c36"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-operators-spectrum-low-rank-v3-8962bbc2a6.webp",
+      "sha256": "a77a5238d967f3b855b07671a4c64b5eec92b7854f0435756d7cf65fad058a2c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-01-opl-01-pde-solution-operators-v1-76f1ce8484.webp",
+      "sha256": "28f060e02b9d81fb1c9c1fee58ad108b72b3c4f214fec26da0ea958daf63121d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-02-opl-02-weak-variational-formulations-v1-4cef27eafe.webp",
+      "sha256": "d70ac301c5957c1a00c3fae6d8bd3a246ee61971d7fae30c109d79a47e513c09"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-03-opl-03-inverse-problems-regularization-v1-2dc9f6244c.webp",
+      "sha256": "0bbedd899a3ce1df025b2ed6b46bf29d81db94dfb8aa0074d7694319341bd756"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-04-opl-04-deeponet-branch-trunk-v1-944a9ff1c3.webp",
+      "sha256": "03e18c149a4a87ddbd1dc4284d9f7e5f08ebd9ac597c80c3d7bfacdaa5319272"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-05-opl-05-fourier-neural-operator-v1-2f1f84f02b.webp",
+      "sha256": "45c11f6f8d798d12a045a9d2f9ec621cf949ac338d8333004ed5054f60ad9bdb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-06-opl-06-discretization-invariance-v1-829191c801.webp",
+      "sha256": "0b63daae24328192fe5b555c95ece8b85f57cc420f3b21411cc21ec3738cfaf9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-07-opl-07-losses-sobolev-physics-v1-e2bbcf2546.webp",
+      "sha256": "2d148aece6f7516a2740b017cbd12ecd7ec109aec0b8552a8721e6d5d1ec0a64"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-opl-08-opl-08-validation-generalization-v1-e142cdadae.webp",
+      "sha256": "de886dc14c3cff4e234c3227fdb67764b66fcf33ad427c53eb9056de21ff1be4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-01-problem-geometry-v1-85c6fb65f8.webp",
+      "sha256": "016c9407cf6fef364416d13e694cc09ddbfd29df7d8c336fc36aa003ba57a901"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-02-gradient-methods-ml-v1-2fbaa25216.webp",
+      "sha256": "066ec76f1156f0a1c6f4c93911bf7777f1b1a006f42b4722bd080a12d28b1586"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-03-constraints-structure-split-111cadba0c.webp",
+      "sha256": "55c83ac9a0aab0bec610e1f0148e4b7cb1f676d9cf4486a82404c8cf9747d107"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-04-duality-regularization-kkt--00797c8ada.webp",
+      "sha256": "da362dcd6589dfca12c981f940e201a3d5894976fdacc2b7d2c5e16146d2e44f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-05-stochastic-online-time-seri-4b5a7d16cb.webp",
+      "sha256": "90b3e5864ce0242ed85edfa4d4b28bf0a6855a66d50bee52b0c8b41f200399bc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-06-conic-sdp-kernel-v1-013a76d971.webp",
+      "sha256": "ac544d2b23a68ba00e49d52894005a31be02be1b4f6c89a864b4b7e5f71e023e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-07-derivative-free-bayesian-au-9042bccfc1.webp",
+      "sha256": "766f2893018157b7500673e1321073c73173bb149038b353d23c9fe10435fb2f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-08-linear-programming-discrete-06d6a52f7c.webp",
+      "sha256": "69694047abcc8eb0e40f4d3be9b242477a0e1ceed727229fb50aabd8279d619f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-09-second-order-curvature-v1-681939a0e5.webp",
+      "sha256": "f873c8654d0ff7dc4773316bbf492af43e089734cf9ba4c3291faabbcdb2a81d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-10-nonsmooth-proximal-v1-97e64d87a0.webp",
+      "sha256": "2555efa168ef051a08972e7b54350de320fed24f4274795f793397fc0d6d7f27"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-11-variance-reduction-finite-s-9daed75377.webp",
+      "sha256": "825bb5a3c7a8cbc976febb89889ebbc18c705c10a45f32ec6dea2608bf3cf68e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-12-primal-dual-minimax-robust--89d6e4404f.webp",
+      "sha256": "b6c1b4808a325b6d9780494e0bf784890e419ae90b9b6c973ec3231a49655de0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-optimization-module-13-optimization-experiment-pro-b5ecd00954.webp",
+      "sha256": "673eac8de62158ed4beee68af3ed19abfd7701dcaa58ce349a79c7070bd47c24"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-orthofuse-phases-7022405f5c.webp",
+      "sha256": "f9987fda27ab638e0316ee9cbdd10b206d0292d72f748e60fe1e7a0050213f7d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-orthogonal-arc-5057bced92.webp",
+      "sha256": "22bbfb441b73701ef7172f7a1b9c668531ce52de6f527b37378e22412b7f6574"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-orthogonal-coordinates-92008b0dc2.webp",
+      "sha256": "e929327d6732a48bdbead628f738588e3377d4868ecc20b6c281b670d2f8cd82"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-orthogonal-polynomial-interlacing-insight-c004b547a2.webp",
+      "sha256": "8a88702064706dabc226bb2ea258f91f61ef734622da6769447698865aaf790e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pac-excess-risk-2cc6d1f49c.webp",
+      "sha256": "3b1ca378c815d633391c906f4bf7a05f3853295ee981720143b097b467d33e14"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-01-operator-data-well-posedness-v1-a592eeed24.webp",
+      "sha256": "44cf4855054f15115f00cc41971c55e84d3c8f9a7618eec6725a7b1e63a09f4b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-02-harmonic-functions-maximum-green-v1-86864dd4a2.webp",
+      "sha256": "11593542d1d30bbdd4389bdf57eefe9c6a16465d0c78207692cbc070b266caac"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-03-sobolev-weak-compactness-v1-093f001e35.webp",
+      "sha256": "1689aa99cb80a9813aec37d7258bfc6f1e642667d8222910771dbd1b2f19203c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-04-elliptic-weak-lax-milgram-v1-5b477ce71b.webp",
+      "sha256": "8e32c3a9af0dcb7bb36657fa4d908c7c4fed6417ed5ef9a605abe2219484e996"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-05-elliptic-regularity-spectrum-v1-99e34082a7.webp",
+      "sha256": "c7664765c45484391b2a98f5363e7f99b183e0538ef8fadcb8e7822378295f03"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-06-heat-kernel-energy-smoothing-v1-e8f679cfad.webp",
+      "sha256": "14f0d9686a769cab8ff89df3819fa37dc798a237f88817691f942df83c95364b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-07-parabolic-weak-galerkin-v1-56949596e6.webp",
+      "sha256": "8386e2f230bc6641a50fc9b2db659a405106b3ea09d53c7c2db6cf26b97556e4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-08-wave-energy-domain-dependence-v1-839058dc09.webp",
+      "sha256": "0c44ec44ffcd3b52840e108acf7abf659645ea256b0161dca38198c6f3340042"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-09-direct-method-lower-semicontinuity-v1-bb2ab6c5c6.webp",
+      "sha256": "c46b944a4bc72a599c0177014c828d7e0844abd0d3de4df5da58b136b5527537"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-10-euler-lagrange-constraints-noether-v1-3ded93bd1a.webp",
+      "sha256": "6d2788f4a347b9185e02b0256a5835667fa1c64e4d277d384d82fa3f95f66320"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-11-galerkin-fem-cea-adaptivity-v1-f3633aaf1c.webp",
+      "sha256": "3177f151b90e8b0a7e2cdcccc42c396884733028c1d2e51b7c7569788688df02"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-12-ai-solver-validation-protocol-v1-1c8d707d39.webp",
+      "sha256": "3e87f6b0a9b7eb8e7c1c0525226d17e75375eda0d8651688d6b4fea37b197517"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-course-overview-v1-fbc7d4f366.webp",
+      "sha256": "57e0daaacaa9bf010ff0e37e628ff40fd446645d12bef4cd484902fb69405521"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pde-three-geometries-92987d34de.webp",
+      "sha256": "21016ff8c6adbd20013d7f6914c80af9ee197e0622542d2705d5e321f3c32559"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-perron-frobenius-positive-dynamics-insight-v3-8405c76c5f.webp",
+      "sha256": "14c884a802152bcd246e287e4e362bd55e36305b02344fe6fbf6f954de14faa1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pilot-schur-complement.webp",
+      "sha256": "f49061994f804235b924e6fffaf370973348c8985ae230ea3b398fef06d4df3e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-plancherel-theorem-v1-7abc057464.webp",
+      "sha256": "3f13f1b31974a0fd5401bb796cb465f20ba958490f9ed4a2441b8103f2c33a67"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-poincare-bendixson-trapping-v1-c59a1293b3.webp",
+      "sha256": "fe9f2a0d3a68b718afd41a26fd175f5485117d8a36948416c1269498bcc8b482"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-01-objective-mean-11536a6834.webp",
+      "sha256": "731debae404212ce8394241d9e41837dad3545553f2d3d960c0d3b4037e32f22"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-01-objective-mean-6ea2ad59c7.webp",
+      "sha256": "05aeb57933549a97f0aadcc7ab437f4d1ba40cbb709401d97d297b64581b66bd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-01-objective-mean-c53bcb5f8e.webp",
+      "sha256": "ebe7075539232bb030929a3464cc19cde1fb92aeb73c28edda24af07eb8ad98b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-02-holonomy-0bdf5c4f19.webp",
+      "sha256": "c1f0684798c35113e05dfd71abe6c1130eb11c627ccdae87e76cdc1b31b99d0d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-02-holonomy-51d5ddae7e.webp",
+      "sha256": "c075f30f3dcb0596247a76d875f4599239ecc7273c4813e8f77ddc8c4938c1a3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-02-holonomy-9e11863519.webp",
+      "sha256": "316cdad1a86710ce510052e014b054dc7cd476659077d6fefa418b0f46770fe2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-02-normal-chart-0d93592000.webp",
+      "sha256": "b350d40c61d73fb26d01e1900dd3730e93f6be3549850130a62df55ae8389582"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-02-normal-chart-f8f7c4f0ba.webp",
+      "sha256": "189f938abfd5676eeae30683bb5b968384e9e218ffda14126b8d149046a62a18"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-03-dual-paths-5e7f185c50.webp",
+      "sha256": "3cfabb26f6d25c90101e63a3404f4afdae923da5e511eaf9971e58080649bf67"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-03-dual-paths-976d249b77.webp",
+      "sha256": "908bea4e316ffa5a1b98870ac14da3c5713738dc1c361154bca70fe50d866b13"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-03-dual-paths-98ae11b840.webp",
+      "sha256": "9fb2418ad511cf60146983dd7bb5d7c5f0025746c12dc498883a682ebc1538c6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-04-area-14d775b57e.webp",
+      "sha256": "f270be803cad4e6e86e36acc638a8f9b11648658e97daaf2299de5d07bd87bef"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-04-area-1c0ded159e.webp",
+      "sha256": "34a189e00e60d25ba8de44ba056c865efeeb224908f4aae01263c29a552dff2d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-04-area-3d6004136e.webp",
+      "sha256": "dc7535aece14fbc152fe7787b4824df8082e5d81caf7ddf42e8ccdde7be01bf5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-05-pushforward-2cf4ec3f02.webp",
+      "sha256": "5423c0e38719c88f618139626615b6caba761405bc10ee0ae930b1951fd57441"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-05-pushforward-829752e613.webp",
+      "sha256": "9882c154c6ff04b59313417f9e4746e9708643c7c92baa89b41948deb32f670f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-05-pushforward-be6fde9355.webp",
+      "sha256": "df24f4759db012ef2397f375648eaa7bfd9018423b15f06daf62cb0548ae0932"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-06-overlap-0062875e39.webp",
+      "sha256": "239bb161a15a11b3e36b865a05b62eb95e5d9e7ad29e4ad6af93b5909a612f44"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-06-overlap-a0f77ba2d5.webp",
+      "sha256": "8e19203b5d5e3b5013f0a9edc142f18d5e0cf3e29d6c17bdc4f86ac7e737a364"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-06-overlap-d4c131a7e5.webp",
+      "sha256": "99009bd61cc1a161542553daa52c2ddc6b097674cff8ca740b2644e8a50d9ee8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-07-covariance-039ecb42cb.webp",
+      "sha256": "a9b0ca3f60f45057ea2dbbb2b30d803951ed3bec1aa10e9b3e9d18339c0bb09b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-07-covariance-a3794670e5.webp",
+      "sha256": "9db0773961e1cc4b21fb3dec0ed52f968bc85611376fc66a7c5ee92f426a0495"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-07-covariance-fd3a4d1a9f.webp",
+      "sha256": "f79cfb8fff8c59b62932c807effa73f4d890deebc95895e983cfd41605958361"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-07-rpso-2788f9c6a1.webp",
+      "sha256": "ef566e2a6c7f3e69c55c5348f256e7d1e0a6d969f31f4ebf4d790629b926e786"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-07-rpso-35cc390f69.webp",
+      "sha256": "67d07f0530ef9666271a6d31c03994e799cb228fcbd778467c9b74512136fe0e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-07-rpso-dc9969414c.webp",
+      "sha256": "b7a3012c0b84890f0ebcffb1a6fe55e675c1265dcd001171fcdaf603eb19911d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-frontier-1ec754b35d.webp",
+      "sha256": "25445d62965174a38ae4c28f103c2fcd9b7aeb605fb076201b92479c61f885cb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-frontier-20d69a9f43.webp",
+      "sha256": "070be0af0b103af2b0596f30c4c133e07b83ad7f62d3a2db33232df8935d414b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-frontier-9ff3e76548.webp",
+      "sha256": "c3a473830cc506d99e4f4309db779ee95d7a242d3b66760f7bc597f67bbed1a5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-local-4a460eda90.webp",
+      "sha256": "85636bc6a8e6ff17c54ce051114af45ec5b549efd65721d6d38c045ec709c212"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-local-70b945584e.webp",
+      "sha256": "d52802bd83517ac0f000cc0018f896d812f1679afcdba0c93f2230dd9e4852c0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-local-e95f85d686.webp",
+      "sha256": "be99f73b08bff90bd39cb98b3aeffb152b36a1f199e45e11cd69c8c24604e435"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-monotonicity-7a17e6e41d.webp",
+      "sha256": "bdbd1e4b4684d8731e7634430fb5742b4716e315128861447c27b1eff2e886ea"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-monotonicity-d0cab16679.webp",
+      "sha256": "17d671e45d3406fce98b982bb4a3ad4596520fe93651d173c0ae0eb48348f677"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-monotonicity-d19d624f64.webp",
+      "sha256": "b82af31c538901ea1975f8a7ab6acda065d6be5870a8b87eb6b8934e85029c38"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-population-0fb00942cf.webp",
+      "sha256": "c293bddc7f3a1c7f3558bcda1e294017fe4c9a853f53229d67b0cf86d3c3dc5d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-population-1658e30276.webp",
+      "sha256": "4a4447d08dbd2a3f7ebad190157a82a1999091259d22081ff3b07ee82f3e84ee"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-population-3faf259669.webp",
+      "sha256": "05f43a92e7ae9f78317c1122c0e18473c45739f125eb2238a922355633ff351d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-simplex-3a4631da93.webp",
+      "sha256": "ad5c4ce9c8574cb395377f23e574a16e2b8b5e20a553d2b97f72a7d025f905aa"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-simplex-4612ffc5db.webp",
+      "sha256": "a3d36e20f3b6622df10818163e8afe5c17b227d935b6c46aacc7b846a4b0acd2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-08-simplex-a34c116a90.webp",
+      "sha256": "76a04a1db53cc241eff5429ddc645a65948b9893096baa1fe316a97f44ac61e4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-09-grassmann-688bda8b4d.webp",
+      "sha256": "6c6d8b085fa8ff5c7410a6a0f837b480db0a0b0b04eabce454ba25c037486c02"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-09-grassmann-7731added6.webp",
+      "sha256": "7dabf5df1d2c342f5f186c1c12813bbf7f326cec230ec41a5e71284dc3bdfc65"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-09-grassmann-f05de470bd.webp",
+      "sha256": "d732e8f7a52551fa20c301c5470944a1fbb681b628bc8a8953c91c3f8db8caf2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-09-ladder-60351d6fe9.webp",
+      "sha256": "434b1f7f2c9333e8b2426f84a2d49200a445ae456254a693e3e638c2fdb78e34"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-09-ladder-a49002bf9c.webp",
+      "sha256": "b653ea514f358a059c9e1cc6ddd980f82f6faf5132c5cb4fe7e72f71767fdeb5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-09-ladder-a94583fb11.webp",
+      "sha256": "6096825cb87c643f51a9d36ddd6db5a629eb9e36d3d768c99136871c648f518f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-10-frechet-4b72ffb242.webp",
+      "sha256": "732bd80660b4172f8a62f103e84a3f83c952575d413b3a9867a681f5476a3598"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-10-frechet-8aedebde0f.webp",
+      "sha256": "8fd0508f0f9dccdc034136d1dfc42077ba720a17fef460d548934b951eb1c0bc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-pom-10-frechet-be660edee9.webp",
+      "sha256": "fc9a769d524929398275e3d2d10a4924427cb8c2667c93c9553ab0efcec9d5f2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-positive-definite-kernel-insight-v1-71b83856e3.webp",
+      "sha256": "fff74401530b916ef884deaab8bb8dab27732d7aa4f69a15cc45aa30b7942c30"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-positive-operators-cone-v3-feb3fba2bb.webp",
+      "sha256": "34fd58e86784cf792e60682a2b94f6c75071a2627717c3bcf0f5cc5ff389ec7a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-power-means-monotonicity-v1-1a1cad9494.webp",
+      "sha256": "1ad68050dd60f54e11b534aacca10bbf7b6327a6dc493a1478a406ed238ea629"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-principle-certificate-bf4766228e.webp",
+      "sha256": "bbb4ae3236463b57cc37ef540e8c275c29c13e92d423fb4390e289b212b01fea"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-principle-conditioning-61fe16abc2.webp",
+      "sha256": "f307f64088a227cd9b717896c413a6ef1ba2c00eb270147f1908ca48e78d11b6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-principle-isometry-96f66913a2.webp",
+      "sha256": "eeea9ed3531e2159d7c2ca20872a4293671557e307799c4a4313e76b6e107635"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-principle-locality-e4a1d247e6.webp",
+      "sha256": "dd58256dd722f33c9d0af35bf8bf70e25587224f7e2b11803a7d302c91bf5398"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-principle-random-5a26fca6aa.webp",
+      "sha256": "cab2dc352277b85252b7223c8d03ac50c31e9dcc5f77356e25914d62df1f7c24"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-01-randomness-pipeline-insight--5372538cb9.webp",
+      "sha256": "9131c52e3665364f6057f0ffd2e2485939a31b5bd075adf1bd29cb2cebb7af02"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-02-concentration-sums-insight-v-8c32aa9453.webp",
+      "sha256": "ada99472efc3ea1f1063a08daba827c92d6ee46fe9f8bdfdebeaa7970366fd04"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-03-random-vectors-insight-v1-15edc1b03d.webp",
+      "sha256": "3c6099b0a16b79dcf1a76b52bf165135a8f6b636d879b85ec0b96b477e1445d7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-04-random-matrices-insight-v2-2376cb336c.webp",
+      "sha256": "d52ea85dfbc1c790a1a691398280f876608a8d504e1d3f55ae5d0e7dcb1599eb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-05-concentration-without-indepe-4b5d84baf7.webp",
+      "sha256": "17b46577f92045937736acf7600e2bf7d98710f14cca00012578170893c9c02b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-06-quadratic-forms-symmetrizati-d9189cb54d.webp",
+      "sha256": "b7e801cc83d6a2acaccdec647526eeab37fa3e774ce2cff9c694748a1251a2ca"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-07-random-processes-gaussian-wi-c1ca9ce0cd.webp",
+      "sha256": "f08d77b44f821dca4f3dc42acd46e405fcbccf2fe33d83567c7fa2469d8259c9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-08-chaining-empirical-processes-2a8bd3737c.webp",
+      "sha256": "bc4a28e4bf5e1913d1302c7c395b0281f44ef37407143aa39223fbda0261751e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-09-matrix-deviations-sparse-rec-c51611792d.webp",
+      "sha256": "151de43af80ed837ff21ec297177604b8f62a203ab49a7223c0319f812e8d556"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-probability-module-10-martingales-v4-004e5ce0a2.webp",
+      "sha256": "655fea8cae1fb5a340f400418db282432758e88c4cc08972eb8c73ae544ace76"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-procrustes-kron-30d5074e71.webp",
+      "sha256": "33b47470e629da31619eb13791d4d2ded52ea8c1f3a0786836f4602111bc90dd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-procrustes-kron-30ef23a55d.webp",
+      "sha256": "39249108af8ea6409ad9cc21f2720d79c2ac6b3f251211362fa6ba39741cc3ec"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-procrustes-kron-aabb5dbfd3.webp",
+      "sha256": "8d40f012a575a3cf4fd3cf7b8200a9078f45a78bce158f0e8da4b35bce44ed97"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-proximal-firm-nonexpansiveness-v1-262df9e3da.webp",
+      "sha256": "b53354f0b4deca19839e8eb17cb41d3c84744dc5391624f497881629b270afa0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-qr-algorithm-convergence-insight-9ecd5be85c.webp",
+      "sha256": "8863afcbb14a6a0fcb4574e7c9331b68db59a11243d563faa7b5cffbe6c3205d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-qr-factorization-insight-3c19dee50b.webp",
+      "sha256": "2038370a33772674667c36c372938d9bdd48ae68ef89c48621e6b80d1c02e276"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-qtt-binary-ranks-4a9725c482.webp",
+      "sha256": "46f754d4aa759def05d7d8de95f34a6b5ea92aeb0cbcb548d803a63a8c478d74"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-qtt-bit-order-81c806bcd4.webp",
+      "sha256": "86f6c0e33047e279e49a4e6de8fada89d12cda873c20da49d63ccec486832234"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-qtt-error-budget-34b92d62d7.webp",
+      "sha256": "45341fdd6f1c9bc6893670666831bd912f26762e84cb4444cf9d956dd2b485cc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-quadratic-forms-covariance-anomaly-insight-v2-cfb758d60e.webp",
+      "sha256": "e0ff76ef90d66be783316931ea9c3817e1b05250f7a5bdb41495b086dbdf68a6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rademacher-uniform-convergence-v2-df4ea8352b.webp",
+      "sha256": "81e3456947df2501b51af47a0c9e213da1aa203429b0acbf353cd8ae9974086f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-radon-nikodym-v1-931404d64c.webp",
+      "sha256": "4e60584fc9d88ff0b0e1e589a827ffe42fdc3f15de05832a2ddc655becb20100"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-random-feature-gram-insight-v3-f33070b900.webp",
+      "sha256": "a20a36f14a5c145291325f174525491ee8499500e67cffcc708e6e6d03384311"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-random-feature-network-insight-v2-2ece8a6342.webp",
+      "sha256": "1b472663f83886d40b7f703a318f29ef87727128f6ec02792f9e90981bccad3a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-random-kernel-scaling-insight-v3-6e31b2be31.webp",
+      "sha256": "2b7f153571f27b381cc98069235a4337eb711e9a62ccb315e39391c90f0f6a6b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-random-projections-retrieval-insight-v2-7c00a659eb.webp",
+      "sha256": "fe08311d5a6971aa54533b3870294cac448b46b395c0c28b88c5e2a266f066bf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-random-tensor-contractions-insight-v2-a79e5bcd94.webp",
+      "sha256": "98843016105bd43f05da374551ae83730835bc16604565cd429a30550a759409"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rational-separation-e0a9d1dc52.webp",
+      "sha256": "3b9538afaacd177f557b629266d93a81419951797f3ac8908dd607c170644d64"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rayleigh-shift-quadratic-insight-abf8b0a76a.webp",
+      "sha256": "26552a4884c1f75cd2a8b48d723d85e4cc4a65dfec74fde1cb3966b41e51c2bf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-real-analysis-module-01-measures-radon-nikodym-v1-978af7b5fe.webp",
+      "sha256": "808d4d80aaf4c5cb24737b6d8095fab4ab6a443a4646bb3ad0532a4c519c8b82"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-real-analysis-module-02-lp-hilbert-duality-v1-6df034fe11.webp",
+      "sha256": "0640d9bfa124e7c29db3ba37878be460188a305f69f15be18aadb0ea8c0ca92d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-real-analysis-module-03-topology-baire-weak-compac-9eec72cd44.webp",
+      "sha256": "96d9f3d97dcb406aa261e04bf6ff872cd810e363a151be62f3f04a59c070fd23"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-real-analysis-module-04-locally-compact-interpolat-7df71e82ae.webp",
+      "sha256": "90b7ccddb4828b6fb403a8927880086daf443222dadeced61b9e188c6d1641d7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-real-analysis-module-05-fourier-distributions-v1-fe174d7f10.webp",
+      "sha256": "60838da8b149921fb162404184b55841da65e5e10554ee1bf73cc6495daef880"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-real-analysis-module-06-sobolev-hausdorff-dimensio-89858658bf.webp",
+      "sha256": "45719cac86949f3a3ca9c16aa42472b51d5888c3269487bc7ef0b1d004776ebc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-representer-theorem-insight-v1-ecaf01fb02.webp",
+      "sha256": "d6f700e66543e4b4feb5b066e5e94065e5834a41da2de81ce9fc037e9f8346bc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-residue-theorem-insight-bfebcfb483.webp",
+      "sha256": "6f444d8ffc7a5983be3b727477412af4d683a7233299d87429106648690dc47c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-resolvent-stieltjes-v5-1866b05b74.webp",
+      "sha256": "165733c1a1f0d1d03a2cb7ebaeee887e27dbf2c60b1ba73e046964dea206ac58"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-riesz-functional-vector-v3-ba0e5972ac.webp",
+      "sha256": "6258219cb994e99adb588f81bacc503a697516e036e97b38c694c4b47a2f4793"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-riesz-thorin-interpolation-v1-72933c4b4a.webp",
+      "sha256": "ab6897e9e5b13de6c37551072a80ce0c3ff192b5a4309f1160c6e381ab1008f1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rigidity-budget-74f6df8c25.webp",
+      "sha256": "343ece2526212aa2d6593f84298943580132b4ce019e965027812bb8c0bd2f67"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ritz-deflation-acceleration-v8-f80d3826cd.webp",
+      "sha256": "aa549c2df7009b0fab69e337a87cbbcd36152b4ab59529cfebd9cc7d74a8129b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rkhs-cross-covariance-independence-v5-d22feb58f8.webp",
+      "sha256": "c6f86525f1950e1561e680ad2a172b8a3f2ea568be0e1d0e331a7b71340c3be0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rkhs-rademacher-complexity-v2-131fa21a2e.webp",
+      "sha256": "ec66b59242aba6bae2e6ad253f53ed3972efdfb2bc00fca81c8619befde69a42"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-kernel-scale-78a15b3a58.webp",
+      "sha256": "2174964b1f002f41723c711bad59606d4854d5a5c37d90fd7aaec9cdd0ab45a4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-01-high-dimensional-spectra-v5-108e8359b2.webp",
+      "sha256": "f0cc2b2017c756a9859dfad3c15c6b36991eb42032affa856604ab895767efd4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-02-resolvents-v5-73dca499df.webp",
+      "sha256": "b7f07557f9940948a464fc650c90f186af0cab669953446dd2c4099e96ea7c56"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-03-covariance-inference-v5-8bf6c4b895.webp",
+      "sha256": "167f46bfa1fae42107565aed852539a9c7668b4657529344ec44e175ba8ff174"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-04-random-kernels-v5-2c1a2a40d0.webp",
+      "sha256": "8b7b59e606ba07c50dd7ead24cb959b6a5bcd9d3df6a9b6d710844e2a559f7d3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-05-random-networks-v5-5008678c2b.webp",
+      "sha256": "462e95e20b338ef9d15b1d8348c997c32346215c732a747c84ea5e97beb2372f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-06-convex-classifiers-v5-f64be7a93d.webp",
+      "sha256": "98ec47b362516456922afb91055fa55dbea484d97f5919d2bbe21ce5e6a55f85"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-07-graph-spectra-v5-4ce15907f1.webp",
+      "sha256": "dab10cb36078c79990402cc7a6419ca82b1d3bfe07e5a1893bb2ba3ae694e1c2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-module-08-universality-v5-a7b8a0d2fe.webp",
+      "sha256": "41e5093e668ad8f2698c95798d5f5168b1d89f7d7f3e4eea040dfe8002bc0c1d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-moe-execution-plan-v1-2c44a45950.webp",
+      "sha256": "62c11fe5ae4022b9dbc54110f5dee3251e269b61897c532ad2c0afbef59f0496"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-moe-layerwise-representations-v1-1b69ddcd15.webp",
+      "sha256": "84396b9e6feca6a705138778bef7f973a4ef70e670b49a040088e384caa42b6a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-moe-remap-for-beginners-v1-7965e33939.webp",
+      "sha256": "e919d01d88717b55a6c5d066a66d3e9c01ecc8469c086084fbbb008a47317252"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-moe-representation-regimes-v1-ae33118050.webp",
+      "sha256": "8d086c1d64d833c7f191866f62596974d9e4eac26e94b2d54ea8befb4b2b6f3f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-moe-speedup-map-v1-83b4e75400.webp",
+      "sha256": "93f83d7b49fb432ea6ca0c162567a0e4f4676be375e48526c1cc7f735a19949a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-spectral-diagnostics-v5-111c9c59c3.webp",
+      "sha256": "26325144b286fcce68d8962cfd7df481aa1c41a4b92c824e688b4cfdfba2209d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-support-5a52572b7a-v2.webp",
+      "sha256": "8cbbc64dbef4e0d6e7b50ec03e4dbdbe16701e5f5f7b951dc2678c374592b6ac"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-rmt-support-5a52572b7a.webp",
+      "sha256": "76b1c3acf19eb0e95813140f5333a5081cea75f9056f062451e627e73c0bc6b5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-schauder-compactness-fixed-point-v3-0b941ce55b.webp",
+      "sha256": "ff09f34c3dbecbb24755dc09e2851346577e2b9270c551330e41adc19dd580c8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-schottky-disks-39b7f9b8e1.webp",
+      "sha256": "c28613c18308f46ae272635ad3f9f076915250d7ca5b2a8fde161efd59be71b5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-schottky-mobius-variation-0dcf4a5982.webp",
+      "sha256": "af591d3cc1037a3c2d001626a5fc0c26b69a37fcbc37a579a0b8463089a77acc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-second-variation-jacobi-insight-v1-378da2f6ee.webp",
+      "sha256": "431a69f5ea28b120aa6bdf520bc3fa5cb2814198a7fbe097cdac8cacbb126b5f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-seifert-van-kampen-v1-4b8ddb93b8.webp",
+      "sha256": "b2f217beb2e545ebcc57aafa072ce3097c540627e7fc3d9b1569456ab1bbf10c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sf-retraction-91d07e2c3c.webp",
+      "sha256": "14bba66de54dab370f5ec9e1035f32a82fe0894948b55fd0a27a4b11767901da"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sf-shared-rank-f1592c0e83.webp",
+      "sha256": "0d65cef2e7756f079710013605ffa0c02ccce23ac8d88aab6406b16961e4ec8f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sf-shared-space-8ffcef90f1.webp",
+      "sha256": "3f5ce25fd5efcccd2817ec51b3590cb584fba40ce96a69b6ad0b308ddbb02466"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sf-tangent-a0d82f8e0c.webp",
+      "sha256": "415f4b96fe7aa90def14dd8d16d963f450a0e0de789ad4b0145dbfdae2289d83"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sfett-rank-audit-703241db3d.webp",
+      "sha256": "cc1bdb85b262b3c4b390962b2d0eef706b3734bf203a1ede0c0388482e5ef0a4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sfett-rank-audit-d3d0cb5962.webp",
+      "sha256": "2f1b421c20414b68c22af946d56884752cf5b1bfdf30b3401e17b5fa51f0c8f5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sfett-rank-audit-e7becd40c1.webp",
+      "sha256": "cb3b5069987d6da08f0769150bb72cbe42978b57b7cef67ba1393ff80abba2f8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sfett-tangent-dimension-0239d9e2c5.webp",
+      "sha256": "64b82d0c3ee11f6209fc46928454bccda3387bc04b57f42d8267d0539c4fd893"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sfett-tangent-dimension-5214d7e9d7.webp",
+      "sha256": "0cbd45ef27e6674345d9a87b5642098c6dbbddd76107347b0a8f8c6add12edd3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sfett-tangent-dimension-76386f75ae.webp",
+      "sha256": "1df7fc0f07ea1012f7ccb138d0e8ec7317f927dff831e12dd1f995b339a68bba"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sign-rank-threshold-43fcf3d6c6.webp",
+      "sha256": "51b595758644e117cd40267ed9a74c3af1cd56c3cdf1afc454c99ac546c7fd4e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slater-strong-duality-v1-836ba4debf.webp",
+      "sha256": "aee3016c5280a9c636edab788f5ef12cc979ab83624c20826ecb821a3048633e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-01-slt-01-risk-erm-pac-v1-cabe491c72.webp",
+      "sha256": "4489d5d40d36cc177eeba7b614940cf34eb0e7a59d80d12ee6574b8517af8464"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-02-slt-02-concentration-finite-classes-v1-0ad4b8fd5c.webp",
+      "sha256": "7cdd32ac32c2d22dc55475d56ef231f3370cb65ddd0cb2a9490c82e611e780fb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-03-slt-03-vc-dimension-sauer-v1-80cc0ca8a9.webp",
+      "sha256": "33a610f3fda30fbd5d2929f97e284be605bb6b4c8632f50346b5845fcc971e01"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-04-slt-04-symmetrization-double-sampling-v1-d805cb1e08.webp",
+      "sha256": "6c146fc2221f9802cb953ed12b83cc9ea49caf1296ee5f499f360c1012055dd4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-05-slt-05-relative-entropy-maxent-v1-12e8f8c606.webp",
+      "sha256": "b6692fc105e96e8585ac6480bdca4e223436652cb77e125f93194de285b50b3d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-06-slt-06-entropy-mutual-information-v1-580c6d7a9a.webp",
+      "sha256": "d1a588de0ba0a8029f61233be8e63612e6488bd64a697a648d8c70b24194d704"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-07-slt-07-coding-channel-capacity-v1-d863447503.webp",
+      "sha256": "a2fabe2e770e12eff833d1317d933d27d72864183f3b8ec7ab57a75c301822ed"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-slt-08-slt-08-rate-distortion-generalization-v1-ef9704c5f0.webp",
+      "sha256": "4376d8bfdac1a21755fd78de43f5b65b9c67bf309457a522d8c32282d8f09d91"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sobolev-embedding-v1-7c75d53219.webp",
+      "sha256": "4a8ad616d9dbef357d18c68d110f9199cf4b85f4208efd964a40e4cf63b417b4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sokhotski-plemelj-jump-v1-a4f888b6be.webp",
+      "sha256": "935d48ab61bdfb09baee298e0c8e6f392a7a774af69f93a7faa644c72e17ecb3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-spectral-compact-selfadjoint-v3-27bddb9197.webp",
+      "sha256": "cebce8f6ea418eeb811c94338c24a224e2e871ba33b1a6312c8b86089b5b9eac"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-spectral-localization-395867912d.webp",
+      "sha256": "98d97bf169120a8b7ba1f896e1e925079a1ace9aa06142a7ec48fcf5f3a311de"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sphere-lipschitz-concentration-insight-v2-940be9a288.webp",
+      "sha256": "ce58d68ddca72d2ebdaaafcb3ea70d1924ce8c343f2ac9145bd141ccc0b44de3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-spike-outlier-overlap-v1-60ca8c9978.webp",
+      "sha256": "d7c220532c19551ce85cdc9d354b9fe29f043e3b460528b76d667fcb0e7d1c4b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-spike-values-overlap-a78c9cb454.webp",
+      "sha256": "9a7b3afa9c054e7e60e909daf78e076f8776e57b5dc3f5865ebe3d5293188acb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-spiked-covariance-transition-v5-a439609436.webp",
+      "sha256": "51fbf16aca23f5571e875e809e33b5cc5fc33440f335b50a607d5ff9fa89c422"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-statistic-and-law-e454a64734.webp",
+      "sha256": "c60e9fd23d59ad4a0a0d7d376be5d119ee5dd7f2837614216dc68e1fb0034942"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-stokes-theorem-insight-03667351b1.webp",
+      "sha256": "06bfbf670cdaae760d248b582db8c232e15ce41efad085f998eb09d809417697"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-strong-convexity-unique-minimum-v8-c4c35c7d4b.webp",
+      "sha256": "bf0a11599bc96ab66a75669aa94df94a4f2fd3863f8e856afc18f3f2a656134a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-structured-margin-loss-bound-v1-9ed727f842.webp",
+      "sha256": "89c0263969c6cab543377c97d90db91a56f987de5c314983e6c053a20130f93e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-structured-recovery-low-rank-adaptation-insight-v3-1264f17751.webp",
+      "sha256": "ce16414fd0d98e65e08c0bc1892aba0446ab53086e6fc17f0108a7c588ce381d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-structured-soft-margin-duality-v3-a83c7088fb.webp",
+      "sha256": "485ddc2b69d536223dfa66dfc2f796a5e9ade343509c970bb3b4e209289ecf9e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-subgaussian-matrix-operator-norm-insight-v2-0f00606d43.webp",
+      "sha256": "f953cda7c83d48968ab089a2ee2db7801f6c682253c0e3dde3d5b4d2ae722a08"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-subgaussian-norm-concentration-insight-v1-1aa4ce4322.webp",
+      "sha256": "a07a33806dec8fcfbb02524d81d4bcfe10bff99f27532054df4787a4d2b258aa"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-subspace-correction-conditioning-v8-0f4df4ae80.webp",
+      "sha256": "44067b1a5f1dc7ea2960af4ddef6b4152e87d92adb3736f7d17611bdf2d06a04"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-subspace-gap-43a9e1b905.webp",
+      "sha256": "641f1e1a5f383b4fbee5dacba9470d7a8e7e10b8841cf01c63c5301c43419d14"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-subspace-iteration-convergence-insight-e37e810638.webp",
+      "sha256": "31fc35c1d0df33ec0424c5fb6e8a6b14b20ffe39de55ba8de4e126b773d3debb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-subspace-projector-distance-insight-c40fe53c8f.webp",
+      "sha256": "18421a1bb9eb04c41116f7ff84cc4d3c8e9f0e75589a8da43f730ab768ff07c2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-support-vector-estimation-module-v1-2c4572a6c0.webp",
+      "sha256": "7e3d67d23481df8b0c3e7f626309681d0f74a6361a0f984b47a29b7838a6b07c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-support-vector-margins-robust-ai-v1-465a230838.webp",
+      "sha256": "bbfe5264c3e7a9994cf8053e24be8753dddfc20cea723c135693d5582b3b62cc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-surrogate-excess-risk-transfer-v2-d4fdc417b3.webp",
+      "sha256": "a90bf3b8705d0733af9f9e3c829589266aaa0b9573e681ec2a497ed56b86c5c1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-svm-duality-nu-bounds-v1-82b244702f.webp",
+      "sha256": "b0216aad18860eeca4be56299395cf88df6349ccd48cb14f043719c4f828871c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sylvester-equation-uniqueness-insight-404f770f18.webp",
+      "sha256": "35b3bed7d594a5b5f9072a4bcc65e070e3ec1584b39143a3be0faee1031d61e5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-sylvester-law-inertia-insight-8c997c5033.webp",
+      "sha256": "ade9a78fcb32c86598323ef7c6cf7df1160cab39619299626ed589f2aca23961"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-symmetric-kernel-spectrum-v1-5cd7ba4924.webp",
+      "sha256": "40af64d0dc0ffd5c635f9ef654ca8368bbf86d9c155ee3ebba1ea8cba628ef9f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-01-tda-01-simplicial-homology-v1-129a880e55.webp",
+      "sha256": "7f779a5291fb945cd5133dc145ad745031b0a3eaffeee1fa94d9c80a81dd584e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-02-tda-02-filtrations-vietoris-rips-v1-da30e038a7.webp",
+      "sha256": "39e3b41ad85ba8a122753afa4ba6ba8c5f71456c5920050a7ed23f02d2820fde"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-03-tda-03-persistence-modules-barcodes-v1-43e44cd940.webp",
+      "sha256": "f5f70eb7b07f5de7656af8400a2a7ed3aa350e391cac7d60d7346ba83c412935"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-04-tda-04-boundary-reduction-v1-90fc46bee1.webp",
+      "sha256": "5f6dc62ef1b70f94dde7b77aa06b85027faf1e91e4cd9bceb6972451c101db5a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-05-tda-05-stability-bottleneck-v1-ce8fc7809b.webp",
+      "sha256": "439a2385135876baee14da944b36ea4d161f09e3281cee150f965296bc1832d9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-06-tda-06-vectorization-statistics-v1-1a259d0c1b.webp",
+      "sha256": "b646fa3b55226218afccb95d5a17ddd66463deedc01d2a17b1a8f706828b9a8c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-07-tda-07-manifold-learning-v1-c4ceaf7f70.webp",
+      "sha256": "99b155271238fedfce7e622c5b0a4429cc8ef6e68ffcb6420376c507a6498761"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tda-08-tda-08-topological-ml-protocol-v1-d2547be986.webp",
+      "sha256": "92ba0fb8ab08224c29ed7bec7713840d3a56c690eae3427ead6562b892f27bc3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-01-ten-01-multilinear-objects-v1-ef097ac407.webp",
+      "sha256": "f414b010a95f936908cb49c8100a09f02e24d010f97d98c824f3fb628874ba2c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-02-ten-02-cp-rank-v1-afe6429bec.webp",
+      "sha256": "05e7fe5e12ee4e79137526208c2abf1cb990e3ec151a162ebd60eaf829cfffdf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-03-ten-03-tucker-hosvd-v1-0763c5d49f.webp",
+      "sha256": "c763044f813f5ab0bf1159936dca123c06091469f5296f0158006f56dbae31a3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-04-ten-04-tensor-networks-v1-dfe72d9523.webp",
+      "sha256": "db839b58c8add0a3cce0f2ff207fe22863421a68c6b696520615a8f09733f569"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-04-tt-cut-energy-v1-633e18e1f4.webp",
+      "sha256": "97f2c70a333226e6e1c686b14939d6cef2aac22a8909ce2c853730c8cac7ee5f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-05-cp-border-rank-v1-22ed928738.webp",
+      "sha256": "4114fd6f483949beeb7f5fc2dc238f7a89bee815b449834149a62a022a11ca79"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-05-ten-05-identifiability-degeneracy-v1-8830f2ad47.webp",
+      "sha256": "b87fd13c5a53da34805387cd85d3205fd1a5c302eaad11381166bf07cb77dcc7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-06-ten-06-randomized-range-finding-v1-e0864f4fd5.webp",
+      "sha256": "4da7d2dad3febdecc6deb95b348288bfdccfca728f61f77bf3a78eb57cb8fa2c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-07-ten-07-completion-cur-sampling-v1-87e76320ba.webp",
+      "sha256": "c58b977b170bfc5706f077d416a77586063234b23583e07d38828893c16409e1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-ten-08-ten-08-low-rank-ai-protocol-v1-7263279ebd.webp",
+      "sha256": "65f59ed2e8187f5846f3c3436d43ca4dcbef03dc85916ea356c5ddcc5966bcaa"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensor-calculus-coordinate-covariance-insight-6a38b537c6.webp",
+      "sha256": "6c9a00e6a7ca43e7f056010f37a3c0f5fdb975d11f952bfb9c05a807eb7317ca"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensor-cut-order-1bda7838ed.webp",
+      "sha256": "a7af42a8ee06ec1ac1a6534814ad8a3046ebb8c6c45b89c162914b5cf1cdbf12"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensor-cut-order-9ff3ba008d.webp",
+      "sha256": "47695cf148d0c4a446b2a0807311951ca6ee88c53d63de1d9d194069d926c153"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensor-cut-order-f1fb13b3cb.webp",
+      "sha256": "491c9a0f7203616b28bee4bce015051cc988312b24d9644c83aa5f739f381a93"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensor-order-example-259b2b9fe0.webp",
+      "sha256": "301a4216b899ddf04340a9c95b5b578e4316cab550dcb52e25d8ab675d1f0b9c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensor-unfolding-bb3ace806f-v2.webp",
+      "sha256": "96c7001a2dcfef176135202702e58757333af8a6a2fb9eed31f7967d0167538c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensor-unfolding-bb3ace806f.webp",
+      "sha256": "967ddc9b3880fbc579b8bec79a739bc7b6506c0e31ff34c02d36054f30a797a8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tensors-geometric-deep-learning-insight-d9463829b3.webp",
+      "sha256": "7f0de8bb517ca4c7dcd79d19366c4bc1302087439b773e5c97ea35b64310a70c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-01-346e41900b.webp",
+      "sha256": "cad95687747920e4c48cacb852e5c8a205ad87f320903f8b1155e162541b7049"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-01-dcc8b6c4ee.webp",
+      "sha256": "6632e490f29e8d969f4332c807b1773148b068a51752a89d9901c633898dd97e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-01-e6634b0341.webp",
+      "sha256": "ea39e923ff09a482c3961e5aba1be1cef91830877ecc3863e47a9a34b2245007"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-02-76af0a3d5d.webp",
+      "sha256": "5bf64e1df876ec6dc447ba02a806d75661b70199caed0bdac9fae4e5f558c722"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-02-b3e3c75e37.webp",
+      "sha256": "662f1647351121151d57a5bc875dc59bce3f028a1d141d80a5149c0f4df9b427"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-02-e2328538a4.webp",
+      "sha256": "44cdd12f65d4843426ddaa57dae777bed65565f95dc727a31b9fbf4b70e05f27"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-03-df5e828b0b.webp",
+      "sha256": "6120b550677a5f40d65179520abc0165e397929b205197998d5333e65838f9d0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-03-f624d86e96.webp",
+      "sha256": "409d1e0e249bf1c48d4a7a7075662c603301f19e41dcb2873caa1e9ca0d5266b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-03-f71172c62f.webp",
+      "sha256": "68850b903f394a6e10058d3e44a6bdc304c736b53399361e94bdc0abbabe7bea"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-04-45c7eaf32b.webp",
+      "sha256": "2741bc841882604551bd42fb616b5509546bd8f87cbc590177b95e1f4f293ea3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-04-8faf2afd36.webp",
+      "sha256": "0c64a28179a689009ab29b57dd17ce8b0f44edbdf01f2c65f2931efa6d42bfa9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-04-9743e9c206.webp",
+      "sha256": "31da3b8771998a002729d1aebf8037c91f05416043d54ec59c9053503f034b54"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-05-2d9abc7187.webp",
+      "sha256": "eb171cbecf6486ca69f9ef7909570417d783f328c0f35a4f7328de55fab146ec"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-05-7a6e84d27a.webp",
+      "sha256": "605e7a304cd2a760a518d7fcc2e654b577b1246a4f924667a9ee7ed961973304"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-05-b5b925e151.webp",
+      "sha256": "34c8dc5f1bf9323b02b555aa5cb4f92674f5191a1132d6b546dd463d19c5a4ca"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-06-20fa7504f5.webp",
+      "sha256": "b7d27ca45ad9d49481d2671d1231450894398727ca0216358d0e7e970944c056"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-06-52238ed376.webp",
+      "sha256": "7ed01f74ba02884c319d835d995bbc8e4e70c256497e16ce632d51d0eda5b505"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-06-71e3da572c.webp",
+      "sha256": "1409fb9c89fbe8d030063edc940987faec187fa4cd2b214029bfe25ef01c40c1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-07-30e8480212.webp",
+      "sha256": "98f54730f2095bd4cb5e3c6cff506871a496188d4a9e5218cef3f230ffefb909"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-07-b5f782a985.webp",
+      "sha256": "eee95ccc73afabadb9822cf491d0e283c843cfb7aa7523ac7e1eac7db5aa75db"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-07-fe1860cc95.webp",
+      "sha256": "33b40df1382651dc45d1cc4dd6d803fdbd30ddd2040aca3b4b1ef59f1596b4ee"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-08-116fc8e722.webp",
+      "sha256": "c4561e49a8fbc66eec6b6d4e4339c14b870d48b19d14e72e7888894d7230480f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-08-b593cb6566.webp",
+      "sha256": "528807c814807b90c152bcf296f8bbd3442e5463b535357f0a344272ad785410"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-08-ee90e74bea.webp",
+      "sha256": "139a42171d5c259c1e09980dfc68a39afef96ea489494c2086b162c0e152de3d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-09-3d1ccfaeb9.webp",
+      "sha256": "6e2f79157472a71a496405867ffca1a280fc9b84eabc6a9af356f3941816ee97"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-09-47a90817bb.webp",
+      "sha256": "4120d3713f90448a12fe540e79368eb239183f9515b0db6586466491aaf2268c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-09-5fc9976952.webp",
+      "sha256": "78b5ec8d2eb8068c7f98365cfadf060b81448c1dc5ce372c4d7e06fcd00681eb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-10-40e607c70e.webp",
+      "sha256": "a9534f19a447b25fa768e0a254bce40d49f6903bea6266521da72e54e43d0aad"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-10-469c7392e8.webp",
+      "sha256": "364e0bfc00fe00161b4784a1ef4bf6cbf1ef6a5fa75edf4e0bec8cee695669a3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-10-als-4a7cb3087e.webp",
+      "sha256": "655fd91dfad99779a95f9afb5c107228b187af673560065a1ae5880cbdc05c55"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-10-als-9ac7edc66f.webp",
+      "sha256": "7745e7567c28c1847f13b15678eb881b24c3e0d14a5f7bba521f8b7337ecb96a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-10-als-e9ae760b04.webp",
+      "sha256": "f608d6a70b5364c69063d3f270763e83d0722b91d2fe8bba38ada25b6637bbc8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-10-c6e155308c.webp",
+      "sha256": "b185810782e4e8e2d0351a2bcf7f91eaed1014a4e83e3d7b453eb12cec7d9924"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-11-03ca3de46b.webp",
+      "sha256": "fd006149e3728f42705426c889d8ea751ea9810d0f38e6c6807d8a390b3f6f6b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-11-b2b98e640d.webp",
+      "sha256": "f5259a9c2240be4dfca4226a7bacb7e9ab6ca5b412e72638249d96332a2bac0e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-11-d009198aa9.webp",
+      "sha256": "bbcb84ae03db9b0e344e9eaed418690b7cd18ed89917c370d9edc26978a5d906"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-12-05926ca60b.webp",
+      "sha256": "8f6f3084f0229c5dbea7a24d5c7c6474956bedb9ee577c3821119d903be144a7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-12-43b61564fd.webp",
+      "sha256": "bfe2c1bec02c8da4b14d2fc9992b75d19779b8d31e48206094c207c8e7979aec"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-12-dd11dd3217.webp",
+      "sha256": "98a4ccc9c9629d1c97de065acbf0a4dbc70586d13213c6364327624572fbffd8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-13-11a06d595c.webp",
+      "sha256": "1908a6334e9cc01e69766dcbf88e3965d0bfb902c8c4893b7ec905efdd94cd7f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-13-f315156b52.webp",
+      "sha256": "d6b02fc63ea7b24224fad2b5e087097c059fb253d9070874ed2d612a7053c83e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-13-feb886e5f8.webp",
+      "sha256": "331616d9fb6915b7d97e9ae237b4e385f0bd634c554d8eb35937ac16ef451cb1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-14-127d470ec1.webp",
+      "sha256": "b1969017ee1b07579633d2e38e2328b7092f3d0cdc8b6935ee0341b56c56137f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-14-553629ccfc.webp",
+      "sha256": "01966ec05a72a4b2fa3ac8933f7b47cccb6cdd4ea36399c25f8bddd45c9df6e7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-14-603f0660f0.webp",
+      "sha256": "01dae6e55538200f7df0d849f9e60090e8c2fc4e0faff7d9a49207d6767c9edd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-15-07b81bf623.webp",
+      "sha256": "02a31ee13cbee2b1c9a315cc1c4439bff16dc408f3243ee9d488ab9900918e73"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-15-70dff8e023.webp",
+      "sha256": "391b94c801c2deaa195b31bbea47a335e20d53285f6d88d57badb9ae2ee1d0e6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-15-d6393296a0.webp",
+      "sha256": "a9dc067c34742442e863dc7a8ce1a2ab3fff19170f914beee8a1ddea899ce0cb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-16-12c810c331.webp",
+      "sha256": "ac0ab2910b7b6d6cd517cb47b15053a8bbc262a374876f6708ac0f5d45dd528a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-16-a17d41d158.webp",
+      "sha256": "b83f578a0a5e55669e72f1b32e6c846850bd529b9f1e7fe3f0380c4016ac2c4b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-16-cdaef8adcd.webp",
+      "sha256": "d03dd80c907a60312662e84d3cb6ded0e021416b66666d8d3dc8380a0ecddd7e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-16-triangle-2c17e25fdc.webp",
+      "sha256": "987dfaab17a0c66b8b7959c71c3c1a8222ffd297831c4e9dec9394b5a8d6692c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-16-triangle-baff02ffb7.webp",
+      "sha256": "6820af140fc81bad6a9efb9defc7882fb2123930017de3ec3476220e6e3628a5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-16-triangle-c156b5bd69.webp",
+      "sha256": "2c7323b1be2dd40888b34ddb02db02185e7332a092e6f25ac982bbb93bc92de4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-17-25a9041649.webp",
+      "sha256": "14447a0c8616af88c1684ad848ed5a2e83c9a20d92d33698fb6deb6021c4dd8a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-17-9bdda9a2bd.webp",
+      "sha256": "04a27b975ddbff3af0c32e97363de5d90548c82851b5d14b0963649d54f3177f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-17-b1db7814fe.webp",
+      "sha256": "2bb4d4c011426451317d03e582ccc1e4131800c71d72f07146afcd1b5b5ef137"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-18-491cddbdc2.webp",
+      "sha256": "bb343908bf2752cc513af5c4dc1f2076d2b23b738aa07d64a01eab258a4e7118"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-18-759e9cf7c0.webp",
+      "sha256": "f9352fe1756262183be6a54099a074bcb0781cbb4d74f12c64b97718cc14b16a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-18-7a5e19ea6e.webp",
+      "sha256": "b2e1381c52a6bb3fdb45b0de93e73a2e3525929f54d9bbb045c84cfca24dda81"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-01-14f2517352.webp",
+      "sha256": "8b91691c6de84b32efb1c7d045d908cd2997355ef6d84a29b33e3f31c03f10c4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-01-22f0f44029.webp",
+      "sha256": "c36e58f899c2403fb6334b471d023523a4e9ede34c8af02a3257e7eab82ad00a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-01-b6005822d2.webp",
+      "sha256": "98bf5c4d3b8dd168b5a4c4b53930951273aa1ef4ab49bf6d104215c2f37d98a1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-02-323d66b3eb.webp",
+      "sha256": "79666afc69601c3a6c6fb34f1360f2386cc05f6d10ce8f1b13692a75c52dcbb2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-02-3cce7fc20f.webp",
+      "sha256": "ab246b37bc7c95659638b3fdac63bbf65fa8ab344c247d792bb6af86f3d64e96"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-02-feb84a30e8.webp",
+      "sha256": "26309da9c6539c9d003d65b5c5a7445a4212d73a30c6b03a8a1d6b4b41506c03"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-03-183af6d9ad.webp",
+      "sha256": "81dca10a3e5f1f482d088657aa80b6855a3f55faa48ede7aaf771fa850ea5de6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-03-7a0e279033.webp",
+      "sha256": "7f1b2972850efa16827ee3e2ac06afae872b86f928206af927d6a67f3db22d0b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tga-ml-03-bc7fa9b52d.webp",
+      "sha256": "d42190617c731c3483bd4b07592f48e57eb2acd008a07c092605a84792f138f3"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-baker-campbell-hausdorff-local-theorem-v1-1ade019f2e.webp",
+      "sha256": "fc3e1face8091253bb0e5fcadc7e254429e9d8e3b08dc8512ee87a6a60a2e912"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-boundary-squared-zero-v1-0a52d83859.webp",
+      "sha256": "38b31092505f710e817c051dd9f0d7e4e76e41dd32025e0d3a142020d200ab21"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-bregman-pythagorean-v1-eace73c0aa.webp",
+      "sha256": "cec02de30592eb244cb4deadaa9c9769318a8e5b404fc670a7f14515cb80394b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-cea-quasioptimality-lemma-v1-8120da47a9.webp",
+      "sha256": "3b6cdff15489248d4b9938edca9a6159feb3199e610749e27461f088ebe9f842"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-compact-representation-complete-reducibili-1c17808cc2.webp",
+      "sha256": "127721c822eabc4d749ad616f9d2f6a8e25e7c4a82d49fea6465b2e273d71b1b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-convex-integral-weak-lsc-v1-31891a4718.webp",
+      "sha256": "cd277576a169f34f5078fd4186935c5897c2441cecb81dfc6eaa788e1fb529e5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-daubechies-compact-wavelet-existence-v1-4daec238c2.webp",
+      "sha256": "87a583b014ca563666788b98b178ad609f104b8a38a98a6ee7aafa06de53e2ce"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-deep-sets-representation-v1-b2964d5f7a.webp",
+      "sha256": "0c09026e3ee0132b60341cb929556e37a5b6e98b4ee550b4cc04903e14fe21df"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-deeponet-universal-operator-approximation--bef7fd6637.webp",
+      "sha256": "c8de071231a9780a02babd353edf13c4eced11cf2a8378c48c55026ca9f664f2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-direct-method-calculus-variations-v1-1c0553249b.webp",
+      "sha256": "4cbd47f6cdc981da6a86cb3b1580a50e5a09ceb8c7969f0cfc614512005bba1b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-elliptic-compact-resolvent-spectrum-theore-5397888605.webp",
+      "sha256": "5b77fdbc27b1804ae4fb677b3e9c2065b2bd99602a08aa795d33ff5741b568ea"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-elliptic-weak-maximum-principle-v1-ffa939e3cc.webp",
+      "sha256": "da5a528f801f5176aeeee2ff32c11c82833b379a0ebadf10d8dc54d067626912"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-finite-class-uniform-generalization-v1-1a0a1bef01.webp",
+      "sha256": "051fa6325c505dcb72816cfedec79d1fcb4ab54262f45a34047d697086da06a5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-fisher-reparameterization-invariance-v1-29052b30cb.webp",
+      "sha256": "6bd4171d312e519f8430a165e2237eefa5b6ee3525f4bbaa06124009cb15de4c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-fourier-convolution-theorem-v1-2973ca287d.webp",
+      "sha256": "355c68ed88bb65180e8ce8636d4c02e2923de5c1d044e78c307eef7e851d23cd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-fourier-inversion-theorem-v1-027d9b7622.webp",
+      "sha256": "abf6fc7be9a385a9894c06f68bd8673fc60d55d0807a858ba6727a6ea667d29d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-frobenius-integrability-theorem-v1-ed657f021c.webp",
+      "sha256": "08b77907174b4ff8b76a0eca61fdf378aa68e9ad7271cc946ca019b2f467032f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-gdl-equivariant-composition-v1-ccf43e3c21.webp",
+      "sha256": "ef3cadb538ed0e7bf76b13f740281fcce61eed0c1eb4cd949fe96674f532b32e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-geodesic-local-minimizing-theorem-v1-f4d8d51576.webp",
+      "sha256": "2ae8a0b3b63c091b2f8fa6e47e05830e79c52db5d3216a519c8775b3a12582b1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-haar-measure-compact-groups-v1-46f11222e6.webp",
+      "sha256": "2bac94c5412d167798450b95e26b89ff218a37e162006ad9640fde1e2bb76734"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-harmonic-mean-value-theorem-v1-1e9b8fceec.webp",
+      "sha256": "55f7a3a23bf30d35470182f26cc84839a4237412fbcb8fe6d6aa63f8818ac781"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-heat-energy-uniqueness-theorem-v1-266af62caf.webp",
+      "sha256": "ed4c51b63301d8c5978d7fcc499efbc872374059dccea6f6cbd30a52ea768866"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-heisenberg-uncertainty-principle-v1-2d7ce1f8e1.webp",
+      "sha256": "22612b1704d9a756073ebebd5173d41ec97d9a004a8f2bdd45466bcf68ca4d63"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-hosvd-quasioptimality-v1-1615dfe917.webp",
+      "sha256": "52c4766035fb19a4025c4a9da94d898b08881bee0259ad7b4ae6b9810273f618"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-ito-formula-v1-630698a1f6.webp",
+      "sha256": "4e914b98c6f5eb597d8ca113f791cfda960fe6c326ff524569a5ae2a5b60f99e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-levi-civita-existence-uniqueness-v1-dceb77cb5e.webp",
+      "sha256": "4c6964f84331fe2e8d8dc71bc33d9f8ee6ebabd5e44e0e72cb38a637030de5f9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-lie-homomorphism-differential-exponential--d65021cdff.webp",
+      "sha256": "9c588c20d9aa8baa58d57ed0017269a27adad8fb5c3a94d46d6381780b31f8b7"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-lie-quotient-manifold-theorem-v1-4835449d6e.webp",
+      "sha256": "73ca07a083426a4826ffcdbc7267a1e1ef83a93e608eb8cd70433b71b23bd1ba"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-mallat-mra-wavelet-basis-v1-75eaf2bbbe.webp",
+      "sha256": "b8c8aadc6a0b982b291d219b4475d7bf91859e431e30727ea14b07b57b5ed80f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-message-passing-one-wl-bound-v1-142820b109.webp",
+      "sha256": "9a1a7971590feee32c8f0b2f70b6f10f85167b5568f1096c42d052b1717b063a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-operator-rollout-error-v1-62273bf048.webp",
+      "sha256": "689be473b1593619b41f1824dcba648d5be76d7143589062f9e1bcceb0003637"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-parabolic-galerkin-existence-theorem-v1-9871ea4515.webp",
+      "sha256": "99c244ff3651189ce7daeb17874f5e803f2ae10fcd02eca265ab9d107a976e8c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-perfect-reconstruction-filter-bank-v1-07437b9800.webp",
+      "sha256": "b9f9c3ca793a1bab5a1c5e6567b19c5567e6b8141d5d54b35f664d0b141a15b9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-persistence-stability-v1-b64b30f658.webp",
+      "sha256": "0b02d0de66c12cbc988d8557debd6a48b289f8504d7eec35d22e10d3015048b1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-peter-weyl-compact-groups-v1-b64011e442.webp",
+      "sha256": "072ead1e06c9275d4e886842a0dd652cf0baf791898601f5496538678d3aa18e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-poincare-inequality-h01-v1-f0633a1b71.webp",
+      "sha256": "c424589f448ff24485abd0de0008e2a29794a98007b2dd6a8f75f4b5bac606b8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-poisson-summation-formula-v1-b791033e59.webp",
+      "sha256": "aeeff1082cffb3d35899a06a654ddaf1fd63a8232584d466fc6a6d579538a85e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-randomized-power-iteration-v1-c0a117ca18.webp",
+      "sha256": "c66179f44d3b60847778334460d91cd2a329fd94d82ea23511d426cb5aadb1c5"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-regular-value-submanifold-theorem-v1-06d6d66d88.webp",
+      "sha256": "82d4235c7eb2065b7db7026d6ffb2412ef99353d0a202a86a1eb431be74888cb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-rellich-kondrachov-compactness-v1-9399fb6c6a.webp",
+      "sha256": "fe18aaf641c215e8eee9f29349dfd60d784c1909a85d906cc6b486a24e0fbd06"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-reverse-time-sde-v1-bf6e6c0693.webp",
+      "sha256": "3782320a7e1a2f6f73f118f85c43f03997ee7281c32dc893b87476853d679895"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-reynolds-invariant-projection-v1-e9b84fe854.webp",
+      "sha256": "9e776142d4361388be09f612296b8a9b62e0d160bdee1b34ba30ab0be8aef913"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-riemann-lebesgue-lemma-v1-696b157404.webp",
+      "sha256": "81a09d6dfaaac4e1ec83abba89fefa12bbfa75676d89cfe0769be06e5dc4f23d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-sauer-shelah-growth-v1-cfd6921b0b.webp",
+      "sha256": "e954bdd1c309f7d471e492a8173aab35a048737f632584e567668bcfc4bc1714"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-scattering-nonexpansiveness-stability-v1-5cc77074e0.webp",
+      "sha256": "24e1ccbccd13e46722a412c22801dd39170df094c71019553ca9c77dcb1d7bda"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-schur-lemma-complex-representations-v1-11e0f96412.webp",
+      "sha256": "48a915386eb65da88e0fc22e0fd18f4591aaaf84c49132397aaf8eb45cc229b0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-theorem-wave-energy-finite-propagation-theorem-v1-a4d331d751.webp",
+      "sha256": "60ad21e6b7c2cedf06eb09b210ec867b812268d4f06aa4f09b5f67c3e5fe4e0a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-thin-shell-embedding-geometry-insight-v1-fdcee4cb9f.webp",
+      "sha256": "cc1fb7638cb27226a3d46bd53871206613379f947dbd82a47c4ce353aecd345b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-thm-euler-formula-geometric-06f3a3ba7f.webp",
+      "sha256": "be73dfac3bb180d90785836ab67614b52d378b10b6f7da5a8653e245df7fb98e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-thm-identity-theorem-analytic-functions-f4b0dfaa2d.webp",
+      "sha256": "eaf2013610038c26b8f9dc7ef79d4ef085e5604422b6710a42f2b5c5c6b7f192"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-thm-mobius-generalized-circle-preservation-3a2813ddd6.webp",
+      "sha256": "6a76c891fc456d1522e0f69ad380dd64381366ef3e73446ad7c57cbb5ffa4c03"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-thm-mobius-three-point-determination-93129225ab.webp",
+      "sha256": "455048d3756ff176ef9d505624035b75bbae7f17cf52cac4738e69a1b4d9e65c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-toeplitz-circulant-spectral-cluster-v8-2c70c8118e.webp",
+      "sha256": "2c389724e99840196e74b3d1d4435959f6e3b60144341ced300aebcb47a83236"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-toeplitz-displacement-05dbff5538.webp",
+      "sha256": "b646e052eb53e38712865ecc9c9481bedef0577b5ec4db423d99d13c300d05bb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-01-sets-logic-orders-v1-8a0a923fad.webp",
+      "sha256": "544586e44db22b11959d83f0a9842d5311eba0983bf782f74949ee3972e38716"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-02-topological-spaces-continuity-v-cae0b23b53.webp",
+      "sha256": "cd3747639c3e663895f7b03c2e6f9caffbcb9a71fe2414d778344dd442dd97a6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-03-connectedness-compactness-v1-8e762cd206.webp",
+      "sha256": "0a5380ecbaa480359fce49fa3e33254ce9f0cdb3f275904dbd1631b42877857b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-04-countability-separation-v1-0b0827c63d.webp",
+      "sha256": "a7a98e302c879b397506bb966440016335c561a0dd6f1e0167112d1aa294bd4e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-05-tychonoff-product-compactness-v-0d3be0ebdd.webp",
+      "sha256": "c882f2a32318de771eba8ff76db629ef1b1362f89f52679d0298ce90d67a2be4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-06-metrization-paracompactness-v1-898775d587.webp",
+      "sha256": "dd258a659ff19bc8f74fe97a9bfb9024dd093120a2f4348698ef0bc9f0b33774"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-07-complete-metric-function-spaces-b69872affc.webp",
+      "sha256": "f63fc3bcc3f49335ce6255e9e6143af7999722c664f51a0b47542a8b44a58d53"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-08-baire-dimension-v1-bb99b9a5d9.webp",
+      "sha256": "769c4ee8f5821c4892a41640cfc02801d915462773e4b8bba07d4cac3974f2bd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-09-fundamental-group-v1-88e135ad2e.webp",
+      "sha256": "a968974dca56a33e252051f366b1ede4a65798a776e35099ad64bbc04f8a9365"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-10-separation-plane-v1-30f714986c.webp",
+      "sha256": "ba0efce96085fe173a8a9391de1ddd11db3ae3b95f5a5982867811cb15b57780"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-11-seifert-van-kampen-v1-d3e469bdeb.webp",
+      "sha256": "949f9876528fab660d279af369bb5622bd80cd55de27ef3d4d9f369e81861c6f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-12-classification-surfaces-v1-a9ca0ac6b0.webp",
+      "sha256": "e0d45738063f26243add58e7efbafb8d594a062766ea8e360b8942bee38de971"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-topology-module-13-covering-spaces-v1-865531ee6a.webp",
+      "sha256": "153510c355df103bedbc96e9cc2e8869391e3c0a07c85304685fb7fa9f556df9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tsybakov-noise-localization-v2-d196caa857.webp",
+      "sha256": "f9e30b3d20908770aa296c7c6b7c82eb5f3131958fae3d6cbc7364c732ff7083"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tt-axis-order-ranks-error-v1-544c881304.webp",
+      "sha256": "9ab7902e05e2ff5bf6cf99c2066449cfeb00afe679db0f69470ce56745706916"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tt-error-budget-56de757803.webp",
+      "sha256": "a3712cdad45d404d9000bfbed7b35d8cc13a6eb5891ababd4e4ac34082a86150"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tt-order-68f8f2eba6.webp",
+      "sha256": "03ba5379ccda23e18e63f11c9655a34fa8b8abf02993a24cbe64e95b83581f38"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-01-insight-1f5e26cab2.webp",
+      "sha256": "3dc634d273e26d7ea64877cd8ef8f4b731d1b3ef30f737fc72d2c61f3753f1fc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-01-mechanism-93ca00ab8c.webp",
+      "sha256": "a6f47172073894235b12cccd261357e46989f11127065e750827d88c1ebdb32c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-01-polynomial-sensitivity-b0db0cef7a.webp",
+      "sha256": "517afea2f5504dd6ff261d5b07d24a9c3dbde0303bc53d2b9950750326f732d2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-02-insight-797430813b.webp",
+      "sha256": "c361dbba0f4b473dd9752eff4bba41c84b8816ab058c27e0453d1aa6ff0d1cfc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-02-mechanism-08f34fa658.webp",
+      "sha256": "e51f0620f0bac2c3405c64c3819ccfb38c7df2a2d6e3b971e6da961d7fa9347f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-02-toeplitz-14c14f83fe.webp",
+      "sha256": "a5ae3f4533007807e860e2eeea507efb6a824cc9d06a86b2f623ba609a20f774"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-03-insight-palette-v2-507964a90f.webp",
+      "sha256": "0ab77b5ae337def0b1ee8126cd98c1b85fc0e04dd8e644cbda4930d67334a317"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-03-mechanism-53148f1e94.webp",
+      "sha256": "ec5003d37e6712c76ba9da933944af5a51067d8ab9a2c5e9f6269e2c68a1b6e9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-03-unit-balls-2e45fa34a2.webp",
+      "sha256": "52d73b00f8f135a5299eac35c30e463874d043c2c0d5f68e49f1b40c4e1c0bde"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-04-insight-3b60028bde.webp",
+      "sha256": "c515dd1766b513de148de46b3042ae875f39703745a797a8aa399108bfc373ac"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-04-mechanism-52276446a2.webp",
+      "sha256": "639f1e98e5bc588370d6978f6590cc9f4b8293c689dbe4f2b5a58f3009f69736"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-04-secular-interlacing-9129ec3e86.webp",
+      "sha256": "65ef3c9bf7a86c2325ff8528763f6d72b4b946252a889054bb6a3a4f6187ffd0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-05-bidiagonal-step-4c21f0727b.webp",
+      "sha256": "3aca0efa9a1732c0012c7ff75e217740f78d3f2d77bb4e4d0c309ab6a78b559a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-05-bidiagonal-step-6d1ccce28d.webp",
+      "sha256": "7f12bf19548974957808b5a8ed94e9429189ba1e6512667a23de9ab92a262cb2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-05-bidiagonal-step-7aacc21a31.webp",
+      "sha256": "c0f78eabe83d862ae513ccd5aed914c4d52a7a4c1895190d3747c804708ee3d9"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-05-insight-ebd70a1049.webp",
+      "sha256": "2756f939a58ce6bac23e0cd1fbe2f42e623f88a8d0acb1f5cd7c7abd5f4b30fb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-05-mechanism-15fba109fd.webp",
+      "sha256": "32e47c3d8187c6cb2e155938c97fb54b09d940482375d3a2ee19e20f7554371d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-06-insight-9103c6d6de.webp",
+      "sha256": "c7ce23b3d2f048ada7122fa00b7b23ac8e076d47216e64d6cce0e615b952e98e"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-06-interpolation-760725395f.webp",
+      "sha256": "356ff9c3f3fcd01b267d781e7e17c68b9e56f570fa816d98435d34e67b5777c0"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-06-mechanism-176a04cb7c.webp",
+      "sha256": "5def7b99d6a47f0a444267800e5996793799230c83c7c96b0478d26bb1fba806"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-07-insight-palette-v2-17c1e6418d.webp",
+      "sha256": "dca21d2083da542b0423519921858b68167a4875a992acff7fd19a535483d51a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-07-mechanism-41cd964c3e.webp",
+      "sha256": "eac1e4cc43dc31bb5ab7813c466ba2ac683b4e763436fbf2a1a3d141ff615f66"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-08-insight-palette-v2-24a7493f67.webp",
+      "sha256": "e83e7218b596f7da80159c8f24e253871923132aeccfe53ed1d629451a37f3e1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-08-insight-palette-v2-a1d07911e1.webp",
+      "sha256": "5f5f1e4a24d73243e20c1db83a43984c1c9fe789fc5a7583128d1be03ac02d37"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-08-insight-palette-v2-feb1b02300.webp",
+      "sha256": "269b78f641f1ab317830e934bb552c8e678801600ea8b5d417e26e0ee23c243b"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-08-mechanism-89f46bb67b.webp",
+      "sha256": "32fc47875840cddc2db84605f036163ac4d77a039d4006c9d56475cc24a8ba11"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-09-insight-e1e9af1500.webp",
+      "sha256": "3f50d87e27179f6006aa040d9326a197646ad6688a2a7024755dc953ea98982d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-09-left-inverse-1e7ed7aa41.webp",
+      "sha256": "3e903d69daca5b56db33c486036410595cf33986d4aaf5082b06fe47b963e905"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-09-left-inverse-9ac6e0042f.webp",
+      "sha256": "6fa482267639a741d1634ad9add9b2c5c8fed435fcfb0eb1d4b796ffb5486c0a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-09-left-inverse-c8eecbbaf9.webp",
+      "sha256": "99a77f57f79b6d22721209597dbd69830652a84513200d9684ebe2492156d479"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-09-mechanism-e9ef01e018.webp",
+      "sha256": "ed6e89a97c0dea60721e86ff955ffacc0bfc4a56b84239fc65d4b685810d8dde"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-10-input-models-c00cf4c74a.webp",
+      "sha256": "fd419286c5a18154787340726c4aca12eff3a58b5e444dd451f5cb48a1d3a7cf"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-10-input-models-f55388c7f1.webp",
+      "sha256": "15d6a35383e4194ac09c628301f241b9fbe4d6b12b9cb7e75c93746a56810e78"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-10-input-models-f557e8e65f.webp",
+      "sha256": "0f2199a6640f4ffb994f70b245c63d3db167d295fea3453aa35e60c42240f151"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-10-insight-96c0114500.webp",
+      "sha256": "f79516cdc958442e4e6b8b799958eaea28d19303c9375782d5aff42da7ff5e77"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tva-10-mechanism-1c2bd8b64c.webp",
+      "sha256": "748be46b92cdf31f3e32d671b0a54389804ea9e41ad24e8277f83812c825e2ea"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-tychonoff-theorem-v1-2205a08d06.webp",
+      "sha256": "572a3bf595c11c0541ecf9d684e99785ce13e429f233ed9b2af4bb79a1fdc5dc"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-uniform-boundedness-local-to-global-v3-41dc4f8d8f.webp",
+      "sha256": "aec043c735e403dab9cbdd6d3a5bf441bf68d131c07656a4db5d36ec3d29afb8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-unsupervised-kernel-methods-module-v5-11c5bbb4f4.webp",
+      "sha256": "448b8a6e564eded62d8d912fdbfcad0b4b8c813aea67df39ca84ad36bad582d1"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-urysohn-lemma-v1-3ea45d7eb2.webp",
+      "sha256": "97f4d7926e606ec3e1fe33a2271358b3d64c9c097fd4a43316e81b48f6dff622"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-urysohn-metrization-v1-b7266ce14b.webp",
+      "sha256": "7b4ac2331f0fe7ee9a23937914a0cc3d380b183ded1dfe19fd919b4106b101eb"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vandermonde-conditioning-insight-86f0ddbee0.webp",
+      "sha256": "adf74ce959b37fb8a71d404a1f959d6bc2571dba6f89d355839889afe1d4b2f6"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-variational-principles-ai-bridge-v1-20479d0079.webp",
+      "sha256": "b1bb82150d33b78ad06ea99c087a526904458ab2d666f531ba624b0024a89392"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vc-uniform-law-large-numbers-insight-v3-5e13e6faf2.webp",
+      "sha256": "ec1930c8cda4c941a47428b17d134116d66f16e9ab062fdf8b6defb14e0ca045"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-01-complex-geometry-f458c3c565.webp",
+      "sha256": "266f5be3aced740414b85f634cc6d44cf085436df564d2ffb3cbe0ef1629f676"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-02-functions-transformations-ef512d3431.webp",
+      "sha256": "042aa025e24490b56857a8fc8617c9ef971f9d9c61dff9ed0ff3c266f101ab7d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-03-mobius-inversion-d6dd2909a8-v2.webp",
+      "sha256": "ae1a957901e940222ee12168e086f24c45db229c8979de3450fe7d7ecff71353"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-03-mobius-inversion-d6dd2909a8.webp",
+      "sha256": "ab4217eaf12b76c43631d84827a4d7a48b6427544bc7cabe85cfc4487a58719d"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-04-amplitwist-derivative-c34f66e04d.webp",
+      "sha256": "dd45ae32bf6922d29d67423baa1939c60ae87d6ae09eb7717affeb1d0d86384a"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-05-differentiation-geometry-9d2b05f5d8.webp",
+      "sha256": "c1cb9d9238540ab1b04504b594ea5c2a8610b8a04a657e5f29897bc1edeecd29"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-06-hyperbolic-geometry-v2-72c34c6211.webp",
+      "sha256": "e12b34a64f86018557659a9bc7e82dcbd50231db305a0e30b6d8e0a915447ac4"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-07-winding-number-topology-v2-d1f0805414.webp",
+      "sha256": "7c84f2a37fe7002bcbf0f398d6c46d69637cceb54bdba3131f48aaaee8ac30d2"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-08-complex-integration-cauchy-v2-bcce2163be.webp",
+      "sha256": "41ec9310cd38299257f596b13a992beeedd35bf5fc38a6a29eefc1b90a3b4238"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-09-cauchy-formula-applications-v2-b11580c018.webp",
+      "sha256": "258e6393982ff4f176a9fa046413fb610ed2d4eb9449fe56f59734f7db9577dd"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-10-vector-fields-physics-topology-v2-e898be29d0.webp",
+      "sha256": "2eb6fa4333484c75e18f66e70aa03b258508c61046ba973e429347de16c0d7e8"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-11-vector-fields-complex-integrals-v2-e01f8dd68a.webp",
+      "sha256": "9338a3ed54b0c02da5f234662f3f244809f2938efefbbdc13a7affa2f327475f"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-vca-12-flows-harmonic-functions-v2-3ea67683b2.webp",
+      "sha256": "82fefe79e593cbb97130e2b8a1de24a1507208cdbf10f08eaf5edd4e19ff6d4c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-weyl-perturbation-insight-94a6b30946.webp",
+      "sha256": "09eb4533090aaa446576f851284784e30febb4db530c3c188a503c17035ca037"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-wielandt-hoffman-insight-449ce517fb.webp",
+      "sha256": "7e924908cc38dfbb1a833fe987d8106e9d4b571bd077c8c02e4d58215aa39a8c"
+    },
+    {
+      "path": "80_assets/sunburst-2026-11-30/webp/sunburst-wigner-semicircle-law-insight-v5-c5cf3337d8.webp",
+      "sha256": "e81948de8819abecf88793db62668f44ccc16cb4335ad268d599450f6bf3ca11"
+    },
+    {
       "path": "80_assets/tensor-analysis/gpt-image-v1/covariant-derivative-tensoriality-insight.webp",
       "sha256": "1a09cd91e1063186fc0381abf6cd73cbc8f2409c4ce288555ad088e28a0329df"
     },
@@ -8992,5 +12560,5 @@
       "sha256": "8be458a495badd5423655bf130597f92ac58a33019efb59e8532b54d06449838"
     }
   ],
-  "asset_count": 1103
+  "asset_count": 1995
 }

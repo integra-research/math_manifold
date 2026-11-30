@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: ru-RU
-  baseUrl: data-satanism.github.io/math_manifold
+  baseUrl: integra-research.github.io/math_manifold
   ignorePatterns:
     - .obsidian
     - 00_inbox
