@@ -21,7 +21,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-08-12
-updated: 2026-09-03
+updated: 2026-12-02
 ---
 
 # Уравнения в частных производных, обратные задачи и операторное обучение
@@ -47,3 +47,7 @@ updated: 2026-09-03
 
 - [[30_mathematics/operator-learning/opl-source-map|Постраничная карта источников]].
 - Правила устранения дубликатов заданы в административном документе `90_admin/content-integration-policy.md`.
+
+## От оператора решения к переносу между задачами
+
+[[30_mathematics/automated-physics-informed-ml/modules/apiml-05-meta-search-and-neural-operators|Подъём, общий остов и проекция в семействе физических задач]].

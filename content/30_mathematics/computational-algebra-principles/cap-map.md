@@ -17,7 +17,7 @@ ai_domains:
 - scientific-ml
 level: advanced
 created: '2026-11-03'
-updated: '2026-11-27'
+updated: 2026-12-02
 type: map
 source_refs:
 - id: maxvol-principles-primary-sources
@@ -81,3 +81,7 @@ source_refs:
 - [[70_labs/computational-algebra-principles/cap-orthogonal-lab|Общая вычислительная лаборатория]]
 
 [[30_mathematics/computational-algebra-principles/cap-publication-plan|Полный маршрут из восьми веток]]
+
+## От численного ранга к поиску уравнений
+
+[[30_mathematics/automated-physics-informed-ml/theorems/apiml-claim-identifiability|Как пересечение ядер выявляет закон по нескольким траекториям]].

@@ -18,7 +18,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-08-12
-updated: 2026-09-03
+updated: 2026-12-02
 ---
 
 # Динамические и стохастические системы
@@ -44,3 +44,7 @@ updated: 2026-09-03
 
 - [[30_mathematics/stochastic-dynamics/dyn-source-map|Постраничная карта источников]].
 - Правила устранения дубликатов заданы в административном документе `90_admin/content-integration-policy.md`.
+
+## От ансамбля ОДУ к модели со случайными приращениями
+
+[[30_mathematics/automated-physics-informed-ml/modules/apiml-04-ensembles-and-stochastic-limit|Случайные наклоны, броуновская связь и поправка Ито]].

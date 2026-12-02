@@ -48,6 +48,66 @@
       "sha256": "9a673ee1f3a8a1bae5e6e7ff546f7f81e6365a0d286e03c338e3ee399befd9a6"
     },
     {
+      "id": "apiml-01-problem-types",
+      "path": "30_mathematics/automated-physics-informed-ml/modules/apiml-01-problem-types.md",
+      "sha256": "1b77e88a7eda20f4cadffd0607c67dc020dba5ff1c41e784e745f77cd852ea69"
+    },
+    {
+      "id": "apiml-02-equation-discovery",
+      "path": "30_mathematics/automated-physics-informed-ml/modules/apiml-02-equation-discovery.md",
+      "sha256": "5a8b7a07affacf4659c1c34ad9e1c78227b695f40faf885579f999182f5aa3e3"
+    },
+    {
+      "id": "apiml-03-pinn-residual-and-optimization",
+      "path": "30_mathematics/automated-physics-informed-ml/modules/apiml-03-pinn-residual-and-optimization.md",
+      "sha256": "18e91f81028e7dd5d16ef63235f4ceb43f31b493027a22b8b01a4dfab49f92c8"
+    },
+    {
+      "id": "apiml-04-ensembles-and-stochastic-limit",
+      "path": "30_mathematics/automated-physics-informed-ml/modules/apiml-04-ensembles-and-stochastic-limit.md",
+      "sha256": "c51b11152d51ee301dcf94cf81b313c95b53b35bf0d7b58e3c2134d32cdfc441"
+    },
+    {
+      "id": "apiml-05-meta-search-and-neural-operators",
+      "path": "30_mathematics/automated-physics-informed-ml/modules/apiml-05-meta-search-and-neural-operators.md",
+      "sha256": "b67eeef24f2071bd79dacded7ec5740bd5b9c7c9eb63807f2b293d4f49fff931"
+    },
+    {
+      "id": "apiml-06-applied-validation",
+      "path": "30_mathematics/automated-physics-informed-ml/modules/apiml-06-applied-validation.md",
+      "sha256": "520d1ebaebccb8e035576df203030658b131f102e40cec8e12d8817c318e919d"
+    },
+    {
+      "id": "apiml-claim-brownian-coupling",
+      "path": "30_mathematics/automated-physics-informed-ml/theorems/apiml-claim-brownian-coupling.md",
+      "sha256": "fd5594f387237147bd520bd32d3b1f720d9e94e377cafa812adf66a352a8c0d0"
+    },
+    {
+      "id": "apiml-claim-identifiability",
+      "path": "30_mathematics/automated-physics-informed-ml/theorems/apiml-claim-identifiability.md",
+      "sha256": "66d338be4126c4e24ced0fc01d025cb2fb41ada6fb162ba4ee67e61af1885e14"
+    },
+    {
+      "id": "apiml-claim-residual-error",
+      "path": "30_mathematics/automated-physics-informed-ml/theorems/apiml-claim-residual-error.md",
+      "sha256": "d1d0c2f30b377077557eabb6b3e345a1bef8c770c4eb27adbb2799c15aa838ad"
+    },
+    {
+      "id": "apiml-lab",
+      "path": "70_labs/automated-physics-informed-ml/apiml-lab.md",
+      "sha256": "5d45c61f1515c8470cf36d3230302d36e2c518faa34a212c7ae06a8c042681d3"
+    },
+    {
+      "id": "apiml-map",
+      "path": "30_mathematics/automated-physics-informed-ml/apiml-map.md",
+      "sha256": "bbb8e9d5afd26e80d89e6da63a9ed782b7520ad597988d34a53432d4823af648"
+    },
+    {
+      "id": "apiml-source-map",
+      "path": "30_mathematics/automated-physics-informed-ml/apiml-source-map.md",
+      "sha256": "bc897877a587a9caf21f7f2b70441803510c3f4bba51b338d1f9632a183979a6"
+    },
+    {
       "id": "apm-01-field-theory",
       "path": "30_mathematics/applied-mathematics/modules/01-field-theory.md",
       "sha256": "6cb956fa44eddde79876db27405ae12ccf4942154c0e9760f540fef3a808b5e5"
@@ -735,7 +795,7 @@
     {
       "id": "cap-map",
       "path": "30_mathematics/computational-algebra-principles/cap-map.md",
-      "sha256": "19765eed5d18556aeb8a00e8d36c1afe65a1ae1165319943d6b17e250e14c14c"
+      "sha256": "9988cd67d450a0fa82467d66247a09912c26d16c7c4716c17ed9bdac384d609e"
     },
     {
       "id": "cap-mobius-infinitesimal-theorem",
@@ -1025,7 +1085,7 @@
     {
       "id": "classical-pde-variational-map",
       "path": "30_mathematics/classical-pde-variational/classical-pde-variational-map.md",
-      "sha256": "c2076eb5d596a4076c9778756f96ee10143fe42207a6140fc1ffedd1b25742ea"
+      "sha256": "f38ccbfc3445f6c324038ab27b7f0a7f29f72b4bf8f0eb6bb03e253b823dc57d"
     },
     {
       "id": "coala-2025",
@@ -1205,7 +1265,7 @@
     {
       "id": "dyn-course-map",
       "path": "30_mathematics/stochastic-dynamics/dyn-map.md",
-      "sha256": "c5629cc6997a79cf0dd5255d25103d2808e5b4e0ad5ffa099c242aec47374be7"
+      "sha256": "e55aff9c5229470b1581cb5c433c3b03133093445d20bf66fd482277e3b0fb3b"
     },
     {
       "id": "dyn-source-map",
@@ -2230,7 +2290,7 @@
     {
       "id": "math-ai-home",
       "path": "index.md",
-      "sha256": "3658b1e7eea125f792718a41c77f315223cb4bfeeaf57a8daf1830f0fdbffd6d"
+      "sha256": "7d96b7b88808cdac9aa0d2e690dba7e9d83ef5f6b57873f534d85d3decac9109"
     },
     {
       "id": "mathematics-integration-map",
@@ -2635,7 +2695,7 @@
     {
       "id": "opl-course-map",
       "path": "30_mathematics/operator-learning/opl-map.md",
-      "sha256": "d0f60418d26c363cda852dc709a22111c88b7ff785dbaa6c1398f8d4cad8baa2"
+      "sha256": "2c7f0fd44185c4d093183fdc0ab255b261632f68daebf8c4f0c23120c7bc75b1"
     },
     {
       "id": "opl-source-map",
@@ -3406,6 +3466,11 @@
       "id": "source-kazeev-qtt-fem-multiscale",
       "path": "60_sources/source-kazeev-qtt-fem-multiscale.md",
       "sha256": "2c3ad87844811ddc745b25b78356b9b6971ef8b7776b3cd29f05920f8b1760cc"
+    },
+    {
+      "id": "source-khvatov-automated-physics-informed-ml",
+      "path": "60_sources/source-khvatov-automated-physics-informed-ml.md",
+      "sha256": "28be4c84774c3a7e08661cdb7dda24b14a68ff22ecfe7f15fa5050cf99eeafa8"
     },
     {
       "id": "source-kirillov-introduction-lie-groups-2008",
@@ -4702,6 +4767,62 @@
     {
       "path": "80_assets/atlas-content-improvements/gpt-image-v1/tensor-unfolding.png",
       "sha256": "0ecff6196b085276ccbe3142944e09c2761c797f2458a8ce18bd3955cafaea89"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-automation-v1.png",
+      "sha256": "172a6b9c25b0c5f24a9277c8c9f8e6a4797c52a91edd532e0ba9005553e7ccb7"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-candidate-checks-v1.png",
+      "sha256": "9d7b4deee00911fcf6f6137a936d808b0b732c7be9c6b3c9216a93c9b02fb3e1"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-collocation-v2.png",
+      "sha256": "1af605fed4ed4f5cb9a22f318ac16f35309f79cb78ffe04e2f8d60b96484084f"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-diffusion-v2.png",
+      "sha256": "2ab07b2f19ecc2df15045978a8a5ce952d3be03d3f93318b42eaf4b33e764acd"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-ensemble-v1.png",
+      "sha256": "feea5c2e44216640b4e5013eb3d96f48c8470037e5143916d1e8b4570fadd09a"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-error-sources-v2.png",
+      "sha256": "5f510a61904cc6e7fe5498aa538f54bb79648bb40ca2347702640235c2a67409"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-hybrid-model-v2.png",
+      "sha256": "7aa7fbe0e39f0d7782a5e3feeb8cdd6a7ba2fd31641081e637398a3fd3e3cb91"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-jet-library-v2.png",
+      "sha256": "9feb37d1041e2ad56bfa6a6425b58c8613937578dd980c00a8c4b08cf3c9f323"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-measurement-check-v3.png",
+      "sha256": "c31016aee21586a41cf8b738472122a7525f8d2a15a88698d997b2956ec423fe"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-meta-search-v2.png",
+      "sha256": "a4c13f75aa90c26e64ac23e1e31d67b84bdcccbe1b0e99046d8e48e678f8e6dd"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-nullspaces-v5.png",
+      "sha256": "1961dfb1bf96be767455d630d0788e9b716bcd868da3e1e2722aeef5c23d7462"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-routes-v2.png",
+      "sha256": "c514e84896266540e4073d0b5e35712a89b6f3e6875895b6580c64b44ff48a20"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-shared-operator-v2.png",
+      "sha256": "8112f3aae67b6f278977f54cd08fbd8903108cf16e55780e58b18f65a0419af0"
+    },
+    {
+      "path": "80_assets/automated-physics-informed-ml/gpt-image/apiml-spectral-v2.png",
+      "sha256": "f9267c0d26da734d960326b0ee0acff6d727cec616741f4c5a4335c40d3814d1"
     },
     {
       "path": "80_assets/big-data-algorithms/gpt-image-stage5-v1/batch-information-v1.png",
@@ -12560,5 +12681,5 @@
       "sha256": "8be458a495badd5423655bf130597f92ac58a33019efb59e8532b54d06449838"
     }
   ],
-  "asset_count": 1995
+  "asset_count": 2009
 }
