@@ -17,7 +17,7 @@ ai_domains:
 - scientific-ml
 level: advanced
 created: '2026-11-03'
-updated: 2026-12-02
+updated: 2026-12-07
 type: map
 source_refs:
 - id: maxvol-principles-primary-sources
@@ -85,3 +85,7 @@ source_refs:
 ## От численного ранга к поиску уравнений
 
 [[30_mathematics/automated-physics-informed-ml/theorems/apiml-claim-identifiability|Как пересечение ядер выявляет закон по нескольким траекториям]].
+
+## Связь с курсом Акслера
+
+[[30_mathematics/axler-linear-algebra/theorems/ladr-claim-best-low-rank|Оптимальная ошибка малорангового приближения]].

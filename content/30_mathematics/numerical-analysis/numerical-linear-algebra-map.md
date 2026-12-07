@@ -18,7 +18,7 @@ source_refs:
     role: intuition
 level: advanced
 created: 2026-07-13
-updated: 2026-09-03
+updated: 2026-12-07
 ---
 
 # Методы численного анализа для ИИ
@@ -159,3 +159,7 @@ $$
 - [[30_mathematics/numerical-analysis/tyrtyshnikov-source-map|Карта покрытия всех подразделов 1.1–25.9]].
 
 Страницы курса утверждены владельцем и публикуются со статусом `canonical`. Редакционные уточнения включены в выпуск от 3 сентября 2026 года.
+
+## Связь с курсом Акслера
+
+[[30_mathematics/axler-linear-algebra/modules/ladr-07-structured-operators|Спектральная теорема, QR и SVD у Акслера]].

@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: intermediate
 created: 2026-07-10
-updated: 2026-07-27
+updated: 2026-12-07
 description: "Полный маршрут по функциональному анализу с доказательствами и связями с ИИ."
 tags: [functional-analysis, course, map]
 ---
@@ -73,3 +73,7 @@ flowchart LR
 ## Источник и покрытие
 
 Полное соответствие подразделов и страниц находится в [[30_mathematics/functional-analysis/source-map|карте источника]]. Библиографическая карточка: [[60_sources/boss-functional-analysis|В. Босс — Функциональный анализ]].
+
+## Связь с курсом Акслера
+
+[[30_mathematics/axler-linear-algebra/modules/ladr-06-inner-products|Конечномерные проекции и псевдообратное]].

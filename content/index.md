@@ -12,7 +12,7 @@ ai_domains: [llm, computer-vision, time-series, model-compression, graph-ml, ind
 source_refs: []
 level: foundation
 created: 2026-07-10
-updated: 2026-12-02
+updated: 2026-12-07
 description: "Два входа в единую систему: через математические абстракции и через задачи AI."
 tags: [map, math-for-ai]
 ---
@@ -22,6 +22,8 @@ tags: [map, math-for-ai]
 Эта база устроена не как полка с независимыми учебниками. Её основной объект — **математическая абстракция**, которая проявляется в нескольких областях и получает вычислительную реализацию в AI.
 
 ## Два входа
+
+- [[30_mathematics/axler-linear-algebra/ladr-map|Линейная алгебра по Акслеру]].
 
 - **Диссертация Хватова. Автоматические методы физически обоснованного машинного обучения.** [[30_mathematics/automated-physics-informed-ml/apiml-map|Исследование уравнений по данным, оценка ошибок PINN и перенос нейронных операторов]].
 

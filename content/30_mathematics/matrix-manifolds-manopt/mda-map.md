@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 # Многомерный анализ на матричных многообразиях
@@ -54,3 +54,7 @@ updated: 2026-11-16
 - Для факторизованных адаптеров полезно сопоставить выбор представителя и независимость от параметризации в [разборе Riemannion](30_mathematics/computational-algebra-principles/modules/cap-g02-riemannion).
 - Задачу совмещения базисов можно сравнить с [ортогональным Прокрустом в вычислительной алгебре](30_mathematics/computational-algebra-principles/modules/cap-a06-orthogonal-procrustes).
 - Тензорный раздел главы 10 продолжает [курс «Алгебра и геометрия тензоров»](30_mathematics/tyrtyshnikov-tensors-2023-2024/tga-map). В нём подробно разобраны CP, Такер и усечение HOSVD.
+
+## Связь с курсом Акслера
+
+[[30_mathematics/axler-linear-algebra/modules/ladr-07-structured-operators|Изометрии и полярное разложение]].

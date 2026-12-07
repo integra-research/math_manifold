@@ -11,7 +11,7 @@ prerequisites: ["classical-pde-variational-map","opl-course-map"]
 ai_domains: ["scientific-machine-learning","physics-informed-learning"]
 level: "advanced"
 created: "2026-12-02"
-updated: "2026-12-02"
+updated: 2026-12-07
 source_refs:
   - id: source-khvatov-automated-physics-informed-ml
     pages: "92–290"
@@ -57,3 +57,7 @@ source_refs:
 ## Как читать результаты
 
 Определения и выводы автора привязаны к страницам. Пометка **«Доказательство в атласе»** означает самостоятельный вывод с указанными предпосылками. **«Результат эксперимента»** относится к протоколу диссертации. **«Исследовательская гипотеза»** задаёт проверяемое продолжение. На схемах показаны геометрические отношения, а численные примеры вычисляются в лаборатории.
+
+## Связь с курсом Акслера
+
+[[30_mathematics/axler-linear-algebra/theorems/ladr-claim-quotient-duality|Почему измерения факторизуются через ядро]].

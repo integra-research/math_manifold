@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: intermediate
 created: 2026-07-16
-updated: 2026-09-03
+updated: 2026-12-07
 ---
 
 # Линейная алгебра Босса: интеграционный маршрут
@@ -60,3 +60,7 @@ updated: 2026-09-03
 - спектральный критерий: [[30_mathematics/linear-algebra/theorems/sylvester-equation-uniqueness|единственность решения уравнения Сильвестра]];
 - перенос в ИИ: [[50_bridges/matrix-equations-control-learning|устойчивость, стационарные ковариации и неявное обучение]];
 - глава 9: [[30_mathematics/linear-algebra/modules/09-positive-stochastic-matrices|положительная и марковская динамика]], [[30_mathematics/linear-algebra/theorems/perron-frobenius-theorem|теорема Перрона—Фробениуса]].
+
+## Связь с курсом Акслера
+
+[[30_mathematics/axler-linear-algebra/theorems/ladr-claim-spectrum-without-determinants|К спектру через аннулирующий многочлен]].
