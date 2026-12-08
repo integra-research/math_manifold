@@ -18,7 +18,7 @@ source_refs:
     role: intuition
 level: advanced
 created: 2026-07-13
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Методы численного анализа для ИИ
@@ -163,3 +163,7 @@ $$
 ## Связь с курсом Акслера
 
 [[30_mathematics/axler-linear-algebra/modules/ladr-07-structured-operators|Спектральная теорема, QR и SVD у Акслера]].
+
+## Связь с курсом Савова
+
+[[30_mathematics/savov-linear-algebra/theorems/sav-claim-least-squares|QR и численная потеря ранга в нормальных уравнениях]].

@@ -21,7 +21,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-10-01
-updated: 2026-10-05
+updated: 2026-12-08
 ---
 
 # Алгоритмы для больших данных: вычислительная линейная алгебра
@@ -67,3 +67,7 @@ updated: 2026-10-05
 Четвёртый блок сопровождают [[70_labs/big-data-algorithms/stage-5/bda-stage-5-streaming-lab|лаборатория потоковых решений]] и [[50_bridges/streaming-regression-fixed-features|перенос в линейный слой при фиксированных признаках]]. Этот перенос сохраняет квадратичную задачу и не распространяет точное обновление на обучение произвольной сети признаков.
 
 Пятый блок сопровождают [[30_mathematics/big-data-algorithms/theorems/bda-matrix-completion-identifiability|доказанный критерий для ранга один]], [[70_labs/big-data-algorithms/stage-6/bda-stage-6-completion-lab|лаборатория заполнения]] и [[50_bridges/matrix-completion-held-out-observations|проверка рекомендаций на скрытых наблюдениях]]. Гарантия для фиксированного графа ненулевых наблюдений отделена от вероятностных условий и качества предсказаний.
+
+## Связь с курсом Савова
+
+[[30_mathematics/savov-linear-algebra/theorems/sav-claim-least-squares|Геометрия регрессии в пространстве измерений]].

@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-11-11
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Алгебра и геометрия тензоров. Спецкурс Е. Е. Тыртышникова
@@ -98,3 +98,7 @@ updated: 2026-12-07
 ## Связь с курсом Акслера
 
 [[30_mathematics/axler-linear-algebra/modules/ladr-09-multilinear|Тензорное произведение и двойственные базисы]].
+
+## Связь с курсом Савова
+
+[[30_mathematics/savov-linear-algebra/theorems/sav-claim-quantum-projection|Развёртка тензора двух кубитов и совместные вероятности]].

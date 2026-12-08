@@ -100,7 +100,7 @@
     {
       "id": "apiml-map",
       "path": "30_mathematics/automated-physics-informed-ml/apiml-map.md",
-      "sha256": "1dc9bd7ef9ccd21615c52e29be358c288a13efa12191f76a7bf44e9d50ce2d6e"
+      "sha256": "d062c7192838e6133b5cf87df295c317d4415331565fdf304bc36cdfdc63270e"
     },
     {
       "id": "apiml-source-map",
@@ -240,7 +240,7 @@
     {
       "id": "bda-course-map",
       "path": "30_mathematics/big-data-algorithms/bda-map.md",
-      "sha256": "28be4811d28518b68d8893eb62bf49ede24bc430133f448c0c49c760917b7c66"
+      "sha256": "334ae6452b74e7f9763287e3f8c1ffde0e7d055106200d42422b4cd6e92ff6aa"
     },
     {
       "id": "bda-hals-coordinate-descent",
@@ -300,7 +300,7 @@
     {
       "id": "boss-linear-algebra-map",
       "path": "30_mathematics/linear-algebra/boss-linear-algebra-map.md",
-      "sha256": "8a7c83500a1bc5542ad20c14fb5a05031651ae8794fac100c282f06040effc07"
+      "sha256": "91dab68e934d248061236a2f879c18260e51a07c7fac0535bae760cc1d846cd3"
     },
     {
       "id": "boss-linear-algebra-source-map",
@@ -800,7 +800,7 @@
     {
       "id": "cap-map",
       "path": "30_mathematics/computational-algebra-principles/cap-map.md",
-      "sha256": "c5b0dfd5d93a5df271ecb664dabdda9a0cf4b7f2d15cddabf92a89a04830b5ac"
+      "sha256": "3d18d2d20f1991621b4cd35d56a55340efec6e3f4ed5aff441b42b2db75461a3"
     },
     {
       "id": "cap-mobius-infinitesimal-theorem",
@@ -1425,7 +1425,7 @@
     {
       "id": "functional-analysis-map",
       "path": "10_maps/functional-analysis.md",
-      "sha256": "4a6799fbc30676b4a222200a313969b621592fc747b88fc444c51f586fd1815b"
+      "sha256": "32bbd7ccba50750398cae9c05060c5096148fc62226f790e6b980dd42f1d1d58"
     },
     {
       "id": "functional-analysis-theorems-gpt-image-v3",
@@ -1660,7 +1660,7 @@
     {
       "id": "harmonic-analysis-wavelets-map",
       "path": "30_mathematics/harmonic-analysis-wavelets/harmonic-analysis-wavelets-map.md",
-      "sha256": "5312c448a2b208f89040c995f9ac336441a1763134a41b8abc63b0b3da42d59b"
+      "sha256": "61d44608bf44a583e7ac01955bfeaa6154139c14d5df5d32a6be8715bd6026be"
     },
     {
       "id": "harmonic-mean-value-theorem",
@@ -2160,7 +2160,7 @@
     {
       "id": "ladr-map",
       "path": "30_mathematics/axler-linear-algebra/ladr-map.md",
-      "sha256": "55386321c3c38c55f34f592f7c40c39bcdaf66f96d1b4cb8c2d6052770d100a4"
+      "sha256": "9130f1656ad57cc8f620db9a56a8d7ad5e6670dfee65a0da58033de96846edf7"
     },
     {
       "id": "ladr-source-map",
@@ -2375,7 +2375,7 @@
     {
       "id": "math-ai-home",
       "path": "index.md",
-      "sha256": "cc6860a5e244523619ac157537ad70dbb105262aed0ec9966cf17d71b31f64e3"
+      "sha256": "c9b7cae7a6cd030d472578500698fccdf2bbfe6429c94fd4da7cbf8d7fbbf69d"
     },
     {
       "id": "mathematics-integration-map",
@@ -2730,7 +2730,7 @@
     {
       "id": "numerical-linear-algebra-map",
       "path": "30_mathematics/numerical-analysis/numerical-linear-algebra-map.md",
-      "sha256": "213847265fc55ae5a663f176f09c9adeb2fcc26980c97552fd51bdadce368469"
+      "sha256": "94537bbd4557af67badef791ce93e21167dbd1de818bc727c74e2c01c6d43e56"
     },
     {
       "id": "operator-equation",
@@ -3110,7 +3110,7 @@
     {
       "id": "probability-concentration-map",
       "path": "30_mathematics/probability/probability-concentration-map.md",
-      "sha256": "e91da2d3506d606db50ffc581bf06a574f5be79dcd4126f9ca4277b032aab6d7"
+      "sha256": "8f0510c5b617ae6e1d487442bb58008f7493c6042e29ca9153d4b49e35a95c48"
     },
     {
       "id": "probability-source-map",
@@ -3316,6 +3316,111 @@
       "id": "sample-covariance-spectral-support",
       "path": "30_mathematics/random-matrix-theory/theorems/sample-covariance-spectral-support.md",
       "sha256": "ef6cc2fcec9c14422fc49dfe0df6fae93d7138764fd16bd29c60a73a7dc5790a"
+    },
+    {
+      "id": "sav-01-math-fundamentals",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-01-math-fundamentals.md",
+      "sha256": "4e0a4ff94a2ac79e97fcb9c59357c06a9e4c0a40bd2498ce85b06e35623e0453"
+    },
+    {
+      "id": "sav-02-vectors",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-02-vectors.md",
+      "sha256": "dcf98e3b09951fe4639ece079eac25fe0c95e9f1bf32601e8433b2c6884072d5"
+    },
+    {
+      "id": "sav-03-introduction",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-03-introduction.md",
+      "sha256": "3966ddccc690949b2d26210e5f19a984cd086372cecf55bd3e9faa2f48ac9d04"
+    },
+    {
+      "id": "sav-04-computational",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-04-computational.md",
+      "sha256": "3248a126c71b4b395ceabb2c1a0fa49a50941ec23a2b0be4dfbe46603c025b62"
+    },
+    {
+      "id": "sav-05-geometry",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-05-geometry.md",
+      "sha256": "52d3659517fac9712dc1641612089154d201c07f7324e3b6f6d3d8c444b03a2c"
+    },
+    {
+      "id": "sav-06-transformations",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-06-transformations.md",
+      "sha256": "ff6dc3c4f4c4bd215019eaadc59e32ef3507f8a01942746ceeaf7d73dad6f55a"
+    },
+    {
+      "id": "sav-07-theory",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-07-theory.md",
+      "sha256": "624f1fc8a127e79397c65ed882ba0cba716db46ec49b1e7374b6af58576eda0b"
+    },
+    {
+      "id": "sav-08-applications",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-08-applications.md",
+      "sha256": "96b0fe634665d2d977fa1f022c8f702cbb79e56cd4e27cbe8aa224c9b332c931"
+    },
+    {
+      "id": "sav-09-probability",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-09-probability.md",
+      "sha256": "0a37c670d574305c3dd864915e66d8b0f97d0232c08f3e255535b98f8c620c05"
+    },
+    {
+      "id": "sav-10-quantum",
+      "path": "30_mathematics/savov-linear-algebra/modules/sav-10-quantum.md",
+      "sha256": "7de0b2e57e3eb5748ea23b31726c7309113f8482783198d05cc209e18b97da27"
+    },
+    {
+      "id": "sav-appendices",
+      "path": "30_mathematics/savov-linear-algebra/sav-appendices.md",
+      "sha256": "cb4304708c0ec2082811cf795b84bcfb067475b71e4116d315524821783d1927"
+    },
+    {
+      "id": "sav-claim-least-squares",
+      "path": "30_mathematics/savov-linear-algebra/theorems/sav-claim-least-squares.md",
+      "sha256": "7e73c0f66d13834854948685216a670f17d3afc5207a7511df36e42ba80f863e"
+    },
+    {
+      "id": "sav-claim-pagerank",
+      "path": "30_mathematics/savov-linear-algebra/theorems/sav-claim-pagerank.md",
+      "sha256": "1c90852d36984f3d10b907520f9652a307f7dbb80ca89aa2fbe746efd9655fb3"
+    },
+    {
+      "id": "sav-claim-quantum-projection",
+      "path": "30_mathematics/savov-linear-algebra/theorems/sav-claim-quantum-projection.md",
+      "sha256": "ea0d2427ad6a9d83005ce85083c4292d884ecb997c5e5f8f9d4fbc2ffa2cbc70"
+    },
+    {
+      "id": "sav-claim-rref",
+      "path": "30_mathematics/savov-linear-algebra/theorems/sav-claim-rref.md",
+      "sha256": "5a4456fd7b004cc908e4de40bf104006dd7ff5dff8d9778e7b55fec5c5d2b1cd"
+    },
+    {
+      "id": "sav-lab",
+      "path": "70_labs/savov-linear-algebra/sav-lab.md",
+      "sha256": "df86cc5da78f18f285f0ec596263d9e84422b3612de82cfb1ab87e144fc99c55"
+    },
+    {
+      "id": "sav-map",
+      "path": "30_mathematics/savov-linear-algebra/sav-map.md",
+      "sha256": "f5a58f86dae166dfc1debcedcc2ac2813548b16f73ae6dab6b533f11aace9627"
+    },
+    {
+      "id": "sav-saveliev-examples",
+      "path": "30_mathematics/savov-linear-algebra/sav-saveliev-examples.md",
+      "sha256": "0ac9f048a61d45b8c2fcf751d8985ae4203e3bb884ec08ffa585684003e24414"
+    },
+    {
+      "id": "sav-source-map",
+      "path": "30_mathematics/savov-linear-algebra/sav-source-map.md",
+      "sha256": "269c54012adf36cd924cbe956f2bb7ef3635cd30985dd7db0926cfa61e994cd1"
+    },
+    {
+      "id": "saveliev-linear-algebra-illustrated",
+      "path": "60_sources/saveliev-linear-algebra-illustrated.md",
+      "sha256": "4789cfcd377d7a3d9c3a050b71debf3208a6ed3961c7dc9a1c83cb9ed0171564"
+    },
+    {
+      "id": "savov-no-bullshit-linear-algebra-2016",
+      "path": "60_sources/savov-no-bullshit-linear-algebra-2016.md",
+      "sha256": "1a0b29ce411e77bd3fa32f264a2d8ecd7ec8e9cc67cf7fe7c5a33f37fbac4daa"
     },
     {
       "id": "scattering-nonexpansiveness-stability",
@@ -4050,7 +4155,7 @@
     {
       "id": "tga-map",
       "path": "30_mathematics/tyrtyshnikov-tensors-2023-2024/tga-map.md",
-      "sha256": "b77c4d2a4b3997a3e90e4167fb93f1564145f8923525857d8cff55b5d7d45051"
+      "sha256": "1ec79dd415b04bd6442150a25a3af56f3d88945b9d4c8fa7e2d7a2291c2f6097"
     },
     {
       "id": "tga-ml-01-groebner-cp",
@@ -8526,6 +8631,182 @@
       "sha256": "17a4057de7e03c910814d70bf149bf3a67070b263b8326257ff4314ab1cb9a94"
     },
     {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-affine-graphics-v3.png",
+      "sha256": "5b9d596a0372c0170aa18d88f7de1870a48a424532be4831c48c48bee2f735eb"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-bell-tables-v4.png",
+      "sha256": "b750e52eed075fe16c86f58caf674173ffcfa54870596e5bedefb7161bd61fe9"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-bloch-sphere-v3.png",
+      "sha256": "21d2f58eb818c7be64e926c0c1db61ff36aa4a1bb5048a2a760ecfeb114c0e0e"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-complex-plane-v2.png",
+      "sha256": "84c75886d16de2729776540a336dde2b0524b3d7aa991852a9ca8b8b90d8c03f"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-coordinate-similarity-v2.png",
+      "sha256": "cc404cd5d49d5f26f4ddac24631a6ad1fdb084677b4f308cc3927e540ddf9cd2"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-effect-on-basis-v3.png",
+      "sha256": "9a61500f6c23461e086e4b8b66f60fe05c1825fd0175d606ef270334a5359695"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-equation-domain-v4.png",
+      "sha256": "1a9a96600e81ba192ac6ac76188a85bc879f525468bea17de758ffae3d3cb268"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-four-subspaces-v3.png",
+      "sha256": "0bcd6baaa864a26975c835bfe824c09826a7858061f1c11812bfbf38e4e1fb46"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-fourier-basis-v2.png",
+      "sha256": "b9f3996d568576dc869f4d114a0df89b5b29c7f4f6cb1fd5602fea0025826246"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-gaussian-elimination-v3.png",
+      "sha256": "1b0d4b493be6caff4bbf24acf1b28205871ec51643340da27934e606a87a42b1"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-gram-schmidt-v4.png",
+      "sha256": "e7d55b0d3b2e385a925467aac74f3096225417c4d391a61e1e3aac7f72ce0eff"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-graph-incidence-v2.png",
+      "sha256": "58d91e9ca6c300c766671cec0fede51c04d2c46db8c4db46442550f556f47759"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-least-squares-v4.png",
+      "sha256": "e990f963e8b315cf25bafa045e71f34b4979b3e8f9b03740eccec9e156e90bac"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-linear-program-v3.png",
+      "sha256": "78e68bdae25cd529d0f4c3070e107edfef8020ed659aade9c29f9e784f54603e"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-linearity-test-v3.png",
+      "sha256": "00f7fb8dcac509f8764d895009eddee9da7e007772d262126c889aeff4de736c"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-markov-simplex-v4.png",
+      "sha256": "4e0181d192cc66f03579e3f9c943776a9cdd29c9c9c26fb255a896873f38dec3"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-orthogonal-oblique-v2.png",
+      "sha256": "ffb578f525b328f68bcb3c2ce67b6b2b8e554c1a4af51471fdc93826119d7c0f"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-pagerank-flow-v2.png",
+      "sha256": "7021f076d808ca477c74fe6fbbc4c41e3139b70275d525ce942df6bea3a78cfb"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-plane-intersection-v3.png",
+      "sha256": "f2fa7c4703d25c79b944e02af987ca410cf97fd85684ca9f0cedbf4763ce6e54"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-polarization-v3.png",
+      "sha256": "88152fb253839f058adc417d4bbe56a70bf40b0071d0b2358dafca30026b4f6c"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-rank-collapse-v2.png",
+      "sha256": "00c8e371ba68b309a78843186a754414998944f99e3c2ad5c2e6b42b0a144d3a"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-rows-columns-v2.png",
+      "sha256": "cd53ffe3e0e640153e824991dc6bfe32554574cb7dd0c7ad8bbd2441e74b3a93"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-spectral-svd-v3.png",
+      "sha256": "471ce966eff924f9169e96489a298c9d287f4c99977dfbb00e9a45aa117f1698"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-vector-products-v2.png",
+      "sha256": "3f243d45cb9632e5d335c7e844f2c6a2b94339c99c88b67ceb61445410db91dd"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-vectors-basis-v2.png",
+      "sha256": "566fd55e2f244259e5d51683aeda5abde5d6a43ac8f74b5892919abcb845fa85"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/gpt-image-v1/sav-volume-inverse-v3.png",
+      "sha256": "cb8032e46a7f5129913563394fd74e1935655898cae9305cbb875996ed19fc02"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-090-range-v1.png",
+      "sha256": "77156752f6f5ee935f1cb70d7c02d8ebf40ef2832683936f26c2342fa4bf8866"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-111-composition-v1.png",
+      "sha256": "b19282c0690d5996cf3e76e9a5280d565f5a2c8b7c1fb71d3341e4503c3c7a71"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-138-fold-v1.png",
+      "sha256": "075886bf5caebd908cc232650844d0a8215493f475012eb8791c54a67b0275bd"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-179-coordinate-axes-v1.png",
+      "sha256": "ec88cb580f86deef33f314b21f4842d7fbb9d4693412d861ade55b11ea2e802a"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-235-complex-spiral-v1.png",
+      "sha256": "3ee058308dc37c9b284833f47a6dbc20fb2d39d5ef0034e6db54a67a7b9e79dc"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-266-displacements-v1.png",
+      "sha256": "cc0b4ae3552899623b58fda8e9c65fa826495e8487d1f846380de6d1fa66188e"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-295-hulls-v1.png",
+      "sha256": "45cf3d4bd723bf5265496bedc5a3401e2b621350f37fb5946f76caf57e295cf9"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-323-projection-v1.png",
+      "sha256": "e501e407d6dc820de23eadb1e03cc52d8faa261086c56e433c77f183303cdc98"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-334-matrix-variables-v1.png",
+      "sha256": "6ab7c0d70b44b36fbea882fca10b8662fc81dc3e742a0389e25a918bdb7f61a5"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-347-rotation-addition-v1.png",
+      "sha256": "430da168de3692994e93b221ba3475f62f7fe6f626b80912deec193033da85c5"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-367-determinant-injectivity-v1.png",
+      "sha256": "4112e4429bb0b1b4003b43bb3e86e2af38697f2c2acec5530f01058fd47dd07d"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-374-oblique-eigenvectors-v1.png",
+      "sha256": "2ace3245a4d633f3f5f6678a47eaf734555335f19386b0e36cbeb18179e4d088"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-386-kernel-v1.png",
+      "sha256": "770acc0422dfb5984e28ee4fad7526819d7bf06e3c3c7e3ed336443f663a6a26"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-393-nonbasis-v1.png",
+      "sha256": "9f36a57a3816d98c667ae12d04295c285b99d848ab42fddc1507ee2ef428f299"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-394-two-lines-part-v1.png",
+      "sha256": "4112f276820b53de7ec38cef9cb838a1ce8a92d42a909e7631d9b6f0c1f9342a"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-396-basis-matrix-part-v1.png",
+      "sha256": "efa09c84f170873e8db11f5501a98d5053a18e127cbfb77be4b91458e32ff539"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-411-operator-order-v1.png",
+      "sha256": "7967e981a830c9fe1eb65b54a7062a5ebc8069e20b7456d61af761117e273d31"
+    },
+    {
+      "path": "80_assets/savov-linear-algebra/saveliev-original-v1/saveliev-432-differences-v1.png",
+      "sha256": "5118a7799f13267f34bbb86cb4db1f466f74314da1840d6cc3d6727c5638b57f"
+    },
+    {
       "path": "80_assets/sunburst-2026-11-30/sunburst-gallery.html",
       "sha256": "679d78a42f98b3f2756d67c1412212f2e36c92f38facb1481b3fbe7b5b35fb6b"
     },
@@ -12854,5 +13135,5 @@
       "sha256": "8be458a495badd5423655bf130597f92ac58a33019efb59e8532b54d06449838"
     }
   ],
-  "asset_count": 2031
+  "asset_count": 2075
 }

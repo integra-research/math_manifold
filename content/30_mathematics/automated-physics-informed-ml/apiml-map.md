@@ -11,7 +11,7 @@ prerequisites: ["classical-pde-variational-map","opl-course-map"]
 ai_domains: ["scientific-machine-learning","physics-informed-learning"]
 level: "advanced"
 created: "2026-12-02"
-updated: 2026-12-07
+updated: 2026-12-08
 source_refs:
   - id: source-khvatov-automated-physics-informed-ml
     pages: "92–290"
@@ -61,3 +61,7 @@ source_refs:
 ## Связь с курсом Акслера
 
 [[30_mathematics/axler-linear-algebra/theorems/ladr-claim-quotient-duality|Почему измерения факторизуются через ядро]].
+
+## Связь с курсом Савова
+
+[[30_mathematics/savov-linear-algebra/theorems/sav-claim-rref|Исключение и проверка совместности линейных условий]].

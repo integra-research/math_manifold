@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-07-27
-updated: 2026-08-12
+updated: 2026-12-08
 description: "Маршрут от вероятностного минимума к концентрации, случайным матрицам и теории обобщения."
 ---
 
@@ -95,3 +95,7 @@ flowchart LR
 - [[60_sources/vershynin-high-dimensional-probability|Роман Вершинин — High-Dimensional Probability, 2-е издание]].
 - [[60_sources/tao-epsilon-of-room|Теренс Тао — контекст мартингальной концентрации]].
 - [[30_mathematics/probability/probability-source-map|Карта всех разделов источника]].
+
+## Связь с курсом Савова
+
+[[30_mathematics/savov-linear-algebra/modules/sav-09-probability|Вероятностный симплекс и цепи Маркова]].

@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: intermediate
 created: 2026-07-16
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Линейная алгебра Босса: интеграционный маршрут
@@ -64,3 +64,7 @@ updated: 2026-12-07
 ## Связь с курсом Акслера
 
 [[30_mathematics/axler-linear-algebra/theorems/ladr-claim-spectrum-without-determinants|К спектру через аннулирующий многочлен]].
+
+## Связь с курсом Савова
+
+[[30_mathematics/savov-linear-algebra/theorems/sav-claim-pagerank|Цепи Маркова и сходимость PageRank]].

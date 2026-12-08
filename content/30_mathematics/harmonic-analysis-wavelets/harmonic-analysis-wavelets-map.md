@@ -30,7 +30,7 @@ source_refs:
     role: bridge
 level: research
 created: 2026-08-31
-updated: 2026-09-03
+updated: 2026-12-08
 ---
 # Гармонический анализ и вейвлеты
 
@@ -83,3 +83,7 @@ updated: 2026-09-03
 ## Статус выпуска
 
 Материалы утверждены владельцем 3 сентября 2026 года и включены в публичный выпуск со статусом `canonical` и `publish: true`.
+
+## Связь с курсом Савова
+
+[[30_mathematics/savov-linear-algebra/modules/sav-08-applications|Линейная алгебра дискретного преобразования Фурье]].
