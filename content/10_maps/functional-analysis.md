@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: intermediate
 created: 2026-07-10
-updated: 2026-12-08
+updated: 2026-12-17
 description: "Полный маршрут по функциональному анализу с доказательствами и связями с ИИ."
 tags: [functional-analysis, course, map]
 ---
@@ -81,3 +81,7 @@ flowchart LR
 ## Связь с курсом Савова
 
 [[30_mathematics/savov-linear-algebra/modules/sav-05-geometry|Конечномерные подпространства и ортогональные проекторы]].
+
+## Связь с курсом Кранца
+
+[[30_mathematics/krantz-functional-analysis/kfa-map|От базовых теорем Босса к приложениям и контрпримерам Кранца]].

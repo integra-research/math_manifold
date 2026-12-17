@@ -85,3 +85,58 @@ article .callout-content img[src*="/course-gif-pca-v2/"] {
     box-sizing: border-box;
   }
 }
+
+/* Krantz course — scoped reading width for Quartz. */
+body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) .center:has(.article-title) article .markdown-preview-view > h1:first-child {
+  display: none;
+}
+body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) article img[src*="krantz-functional-analysis"] {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem auto;
+}
+body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) article :is(.table-container, .katex-display, pre) {
+  max-width: 100%;
+  overflow-x: auto;
+}
+@media (max-width: 800px) {
+  body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) .page > #quartz-body {
+    box-sizing: border-box;
+  }
+  body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) article :is(p, li, th, td) {
+    overflow-wrap: anywhere;
+  }
+  body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) article .table-container table {
+    font-size: .94rem;
+  }
+  body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) article :is(p, li) > .katex {
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: middle;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+}
+body:is([data-slug^="30_mathematics/krantz-functional-analysis/"], [data-slug="60_sources/krantz-guide-functional-analysis-2013"], [data-slug="70_labs/krantz-functional-analysis/kfa-lab"]) article .katex-display > .katex {
+  min-width: max-content;
+}
+@media (max-width: 600px) {
+  body:is([data-slug="30_mathematics/krantz-functional-analysis/kfa-source-map"], [data-slug="30_mathematics/krantz-functional-analysis/kfa-map"]) article .table-container table {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin-inline: 0;
+  }
+  body:is([data-slug="30_mathematics/krantz-functional-analysis/kfa-source-map"], [data-slug="30_mathematics/krantz-functional-analysis/kfa-map"]) article table :is(th, td) {
+    padding: .55rem .28rem;
+    line-height: 1.48;
+    vertical-align: top;
+    white-space: normal;
+    hyphens: auto;
+  }
+  body[data-slug="30_mathematics/krantz-functional-analysis/kfa-source-map"] article table :is(th,td):nth-child(1) { width: 15%; }
+  body[data-slug="30_mathematics/krantz-functional-analysis/kfa-source-map"] article table :is(th,td):nth-child(2) { width: 17%; }
+  body[data-slug="30_mathematics/krantz-functional-analysis/kfa-source-map"] article table :is(th,td):nth-child(3) { width: 18%; }
+  body[data-slug="30_mathematics/krantz-functional-analysis/kfa-source-map"] article table :is(th,td):not(:last-child) { font-size: .83rem; }
+}

@@ -30,7 +30,7 @@ source_refs:
     role: bridge
 level: research
 created: 2026-08-31
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 # Гармонический анализ и вейвлеты
 
@@ -87,3 +87,7 @@ updated: 2026-12-08
 ## Связь с курсом Савова
 
 [[30_mathematics/savov-linear-algebra/modules/sav-08-applications|Линейная алгебра дискретного преобразования Фурье]].
+
+## Связь с курсом Кранца
+
+[[30_mathematics/krantz-functional-analysis/theorems/kfa-fourier-divergence|От ядра Дирихле к расходимости ряда непрерывной функции]].

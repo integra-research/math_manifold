@@ -21,7 +21,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-08-12
-updated: 2026-12-02
+updated: 2026-12-17
 ---
 
 # Уравнения в частных производных, обратные задачи и операторное обучение
@@ -51,3 +51,7 @@ updated: 2026-12-02
 ## От оператора решения к переносу между задачами
 
 [[30_mathematics/automated-physics-informed-ml/modules/apiml-05-meta-search-and-neural-operators|Подъём, общий остов и проекция в семействе физических задач]].
+
+## Связь с курсом Кранца
+
+[[30_mathematics/krantz-functional-analysis/applications/kfa-inverse|Почему обращение компактного оператора усиливает шум]].

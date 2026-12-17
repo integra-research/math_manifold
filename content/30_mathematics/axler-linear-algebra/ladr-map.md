@@ -11,7 +11,7 @@ prerequisites: []
 ai_domains: ["scientific-machine-learning"]
 level: "intermediate"
 created: "2026-12-07"
-updated: 2026-12-08
+updated: 2026-12-17
 source_refs:
   - id: axler-linear-algebra-done-right-4e
     pages: "xii–xvi, 1–382"
@@ -65,3 +65,7 @@ source_refs:
 ## Связь с курсом Савова
 
 [[30_mathematics/savov-linear-algebra/modules/sav-06-transformations|Операторы и смена базиса на вычислительных примерах Савова]].
+
+## Связь с курсом Кранца
+
+[[30_mathematics/krantz-functional-analysis/modules/kfa-08-spectrum|Как заменить собственный базис спектральной мерой]].

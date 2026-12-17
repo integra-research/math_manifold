@@ -100,7 +100,7 @@
     {
       "id": "apiml-map",
       "path": "30_mathematics/automated-physics-informed-ml/apiml-map.md",
-      "sha256": "d062c7192838e6133b5cf87df295c317d4415331565fdf304bc36cdfdc63270e"
+      "sha256": "ba9043de1ae4c34fac230580261b3840b66835fba154a24f24b385accaff9924"
     },
     {
       "id": "apiml-source-map",
@@ -1425,7 +1425,7 @@
     {
       "id": "functional-analysis-map",
       "path": "10_maps/functional-analysis.md",
-      "sha256": "32bbd7ccba50750398cae9c05060c5096148fc62226f790e6b980dd42f1d1d58"
+      "sha256": "d98012f76aaa8b024cc6c97cb902d405dae0be740aef315433bf16fb3ecdb689"
     },
     {
       "id": "functional-analysis-theorems-gpt-image-v3",
@@ -1660,7 +1660,7 @@
     {
       "id": "harmonic-analysis-wavelets-map",
       "path": "30_mathematics/harmonic-analysis-wavelets/harmonic-analysis-wavelets-map.md",
-      "sha256": "61d44608bf44a583e7ac01955bfeaa6154139c14d5df5d32a6be8715bd6026be"
+      "sha256": "413fa12e2132b0b99a27168501d22750c187632bef7489cabab9b4277b3a3c49"
     },
     {
       "id": "harmonic-mean-value-theorem",
@@ -1820,12 +1820,112 @@
     {
       "id": "kernel-methods-map",
       "path": "30_mathematics/kernel-methods/kernel-methods-map.md",
-      "sha256": "71d836b35f0f716993f5806316ed8a575f1b55aaee21314c9292a34c24b96a6f"
+      "sha256": "da1567a39d53206dbe8ddd9d92a640ce21be1e6962e28dd5fb4b0e616b215e76"
     },
     {
       "id": "kernel-methods-source-map",
       "path": "30_mathematics/kernel-methods/kernel-methods-source-map.md",
       "sha256": "d56c7b297f866e31a146d4cb8c47ba3526b1357f6eee6c5a37855ed2f9738b84"
+    },
+    {
+      "id": "kfa-01-basics",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-01-basics.md",
+      "sha256": "e684966115e302c51b189a64bccf86439c2160df305ab97a6827fd8898deb79f"
+    },
+    {
+      "id": "kfa-02-dual",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-02-dual.md",
+      "sha256": "8d00c8fc732d18b2e455d16a1385f47a304a79ba844da8d94f3f261100754aba"
+    },
+    {
+      "id": "kfa-03-hilbert",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-03-hilbert.md",
+      "sha256": "6ae2019aae9f4261d466c662e25a998bad5fdb75a2e67473eb1b1641c4ce0bff"
+    },
+    {
+      "id": "kfa-04-operators",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-04-operators.md",
+      "sha256": "67f2f98fed09c1aeb6b1cd24bb7d61719ba124c0500ae2346a3ea4308c690898"
+    },
+    {
+      "id": "kfa-05-algebras",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-05-algebras.md",
+      "sha256": "c304f91a51819899bd1405606b7c10b74ab7cc95dfb43ba9ac9ef024dcb9fc55"
+    },
+    {
+      "id": "kfa-06-frechet",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-06-frechet.md",
+      "sha256": "8c449e9f436b159a8b7fd66fb03a2e9d33d0803cc2197a746b86bb889c42aac6"
+    },
+    {
+      "id": "kfa-07-distributions",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-07-distributions.md",
+      "sha256": "8bbde5f79c209adae6e8e496a9ad9c365ccba3274132fe9bb9b3e64859c8e6ce"
+    },
+    {
+      "id": "kfa-08-spectrum",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-08-spectrum.md",
+      "sha256": "b05e229f2234babaa840edf74653f3c706d2df51c7b44e84e23dd9d2d02dadc2"
+    },
+    {
+      "id": "kfa-09-convexity",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-09-convexity.md",
+      "sha256": "3e01c943f7227443f78fa7f4782cf3d3d37012065c57702509d91abc7205b46f"
+    },
+    {
+      "id": "kfa-10-fixed",
+      "path": "30_mathematics/krantz-functional-analysis/modules/kfa-10-fixed.md",
+      "sha256": "ab9af57708ee7f23e81492e94af3922b3995632c647c45edafea07608a34b8a1"
+    },
+    {
+      "id": "kfa-fourier-divergence",
+      "path": "30_mathematics/krantz-functional-analysis/theorems/kfa-fourier-divergence.md",
+      "sha256": "8539b6be9cdc6f33abfa2c3525fbe6f82f2372d2b4e84050aa64c87b16948f15"
+    },
+    {
+      "id": "kfa-fredholm",
+      "path": "30_mathematics/krantz-functional-analysis/theorems/kfa-fredholm.md",
+      "sha256": "5143d1ba33b613747bcac1ac71cedec7c149ae5e8592d5b2c3920d6d767433e7"
+    },
+    {
+      "id": "kfa-inverse",
+      "path": "30_mathematics/krantz-functional-analysis/applications/kfa-inverse.md",
+      "sha256": "aec64b5fb96fcc87a5e29e236737e704a164cb4a6279ae7d8aa1ff6946302e32"
+    },
+    {
+      "id": "kfa-lab",
+      "path": "70_labs/krantz-functional-analysis/kfa-lab.md",
+      "sha256": "5bc6412a675e4a4ca85a3ab7f67e44b18449f8e1e1f4e75e3e8fd89f9c60614a"
+    },
+    {
+      "id": "kfa-map",
+      "path": "30_mathematics/krantz-functional-analysis/kfa-map.md",
+      "sha256": "10a3dcc2948afacdc7f81f27ea17bba96b9c0c66c4af6a9ec6e22c1179fb8b6a"
+    },
+    {
+      "id": "kfa-notation",
+      "path": "30_mathematics/krantz-functional-analysis/kfa-notation.md",
+      "sha256": "4e5e29e57e0b4f17e90c135656ac97ea8f8c2575c0a59308d19ff665fb401067"
+    },
+    {
+      "id": "kfa-point-evaluation",
+      "path": "30_mathematics/krantz-functional-analysis/applications/kfa-point-evaluation.md",
+      "sha256": "92c14ea280161cc48e54975ad182b5754360d79ddc64b152be9034b49d5a0580"
+    },
+    {
+      "id": "kfa-source-map",
+      "path": "30_mathematics/krantz-functional-analysis/kfa-source-map.md",
+      "sha256": "243b8aad87fb207fbbd25bb7db970b6005fb2dd1a1e004d42bebbb930d2c6e20"
+    },
+    {
+      "id": "kfa-spectral-theorem",
+      "path": "30_mathematics/krantz-functional-analysis/theorems/kfa-spectral-theorem.md",
+      "sha256": "e41fed1911b617fbb12cca7c2753ea2f2de897a45263640287c0a3a11764ed04"
+    },
+    {
+      "id": "kfa-wiener",
+      "path": "30_mathematics/krantz-functional-analysis/theorems/kfa-wiener.md",
+      "sha256": "719958db6eeda965a6d8c2312c09143f9d85bfa5ee46d68c1f68bb5ce27e1aed"
     },
     {
       "id": "km-01-positive-definite-kernels-rkhs",
@@ -1856,6 +1956,11 @@
       "id": "km-06-unsupervised-kernel-methods",
       "path": "30_mathematics/kernel-methods/modules/06-unsupervised-kernel-methods.md",
       "sha256": "37b1ba071b85d12327c479b0b333551934f6e960a3d0b7e1350a7a323c9df22d"
+    },
+    {
+      "id": "krantz-guide-functional-analysis-2013",
+      "path": "60_sources/krantz-guide-functional-analysis-2013.md",
+      "sha256": "cfe6be759602b072e7e264a69aef356406ddcb3bef890e096b097d479f60ceed"
     },
     {
       "id": "krylov-near-optimality-theorem",
@@ -2160,7 +2265,7 @@
     {
       "id": "ladr-map",
       "path": "30_mathematics/axler-linear-algebra/ladr-map.md",
-      "sha256": "9130f1656ad57cc8f620db9a56a8d7ad5e6670dfee65a0da58033de96846edf7"
+      "sha256": "49bdd9adec649c9cdee0841c78f2869adc0496050fb2fdb6b8540297b6eef80e"
     },
     {
       "id": "ladr-source-map",
@@ -2375,7 +2480,7 @@
     {
       "id": "math-ai-home",
       "path": "index.md",
-      "sha256": "c9b7cae7a6cd030d472578500698fccdf2bbfe6429c94fd4da7cbf8d7fbbf69d"
+      "sha256": "2b9e19daee4d7225a1fdb49d216a9a3f85d81e0a6dfdaebe34b25e6eadb287a9"
     },
     {
       "id": "mathematics-integration-map",
@@ -2730,7 +2835,7 @@
     {
       "id": "numerical-linear-algebra-map",
       "path": "30_mathematics/numerical-analysis/numerical-linear-algebra-map.md",
-      "sha256": "94537bbd4557af67badef791ce93e21167dbd1de818bc727c74e2c01c6d43e56"
+      "sha256": "8f86ab84ab22ae539fefb738e54d262ac5ef765decb8df0feecacb94a10bca90"
     },
     {
       "id": "operator-equation",
@@ -2780,7 +2885,7 @@
     {
       "id": "opl-course-map",
       "path": "30_mathematics/operator-learning/opl-map.md",
-      "sha256": "2c7f0fd44185c4d093183fdc0ab255b261632f68daebf8c4f0c23120c7bc75b1"
+      "sha256": "5ec2cb018b7fa60c5d55cb2a1a7efaff15ec0e17c027b423c265408f2225d278"
     },
     {
       "id": "opl-source-map",
@@ -3400,7 +3505,7 @@
     {
       "id": "sav-map",
       "path": "30_mathematics/savov-linear-algebra/sav-map.md",
-      "sha256": "f5a58f86dae166dfc1debcedcc2ac2813548b16f73ae6dab6b533f11aace9627"
+      "sha256": "4bb0eb50f7249dac2a337ef4ccd3e9b1003774f4c3267975393332da783b69a3"
     },
     {
       "id": "sav-saveliev-examples",
@@ -6737,6 +6842,90 @@
     {
       "path": "80_assets/kernel-methods/gpt-image-v5/unsupervised-kernel-methods-module-v5.webp",
       "sha256": "e0746eb1679ce9a0e86f1fa3df0e452e80a04c2534f9f21ad7f43b96a0e8560a"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-baire-v3.png",
+      "sha256": "c873f7bf48910fdeb4f8e828329fdddfad282c597fbad1ad8e6589573ee3f843"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-banach-v2.png",
+      "sha256": "2c8e9bfdeb498cd803bb266afeedd848488ded0b7603f1a3d891c3e56e08f7ac"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-compact-v2.png",
+      "sha256": "5f2bc46699ffc292e91445cfa417a90cdd20c407b4fe15623e9f790ddc7e51b4"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-continuous-v3.png",
+      "sha256": "0f7134ae3b07e8e150eace63cbee6a68d4e2adee561b52bf622c59389fd5cea5"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-delta-v3.png",
+      "sha256": "76037c61dbfc04051dbc61d371f9803c0839abd0b7ba18dfca3a551e75a63587"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-distance-v2.png",
+      "sha256": "466da3079f1c4f57f5bf8b1d4963813f4c7d3109d6fa79aa2058efd9f3ac9170"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-dual-v2.png",
+      "sha256": "7ab34f9366bbcac642aeb1a9c3232d776d56737ee6f6bae2ea835ae66eebd6b0"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-extreme-v2.png",
+      "sha256": "86af4f2fcb8feacc47053ca2c6cfd85e2906dbcdad386094282b97316b2d5a37"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-fourier-v2.png",
+      "sha256": "b3849535b1a8b502fa0eff4e70d4ccfe88b58e7a539b08e83a9b58e44969e807"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-frechet-v3.png",
+      "sha256": "90e53dd3b39c2e21957d9ec29e0c2343efe85054b8d92b2ac4b058d79f6b9574"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-kernel-v3.png",
+      "sha256": "644b5b9d3ea6e63303fef164fa78d24dc324c16e58e551d39cf6f0b8df78c769"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-mollifier-v3.png",
+      "sha256": "f9747c808a77c72b4746ffb66bf3714908cd0aaa3f8bc1037ee7c24fdd3e5224"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-neumann-v2.png",
+      "sha256": "97b0b2545639765a1dc4d290de9d809c195725699959dbe0636c8ab6cf0f8c0e"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-norms-v2.png",
+      "sha256": "72c6af3e294539637907a7d2df1687349aa5d9529ac35013765d5b418a298bd7"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-projection-v2.png",
+      "sha256": "761b7e805cd967602c5ba7e1b7be2e18d762f4df235f6653d07ffecb4622998a"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-regularize-v3.png",
+      "sha256": "c41cb34188d5052ef9b183a49e0e1615483d3c3f6048fc88c1c0cedec5873504"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-schauder-v2.png",
+      "sha256": "8e06e20cbabe61936dbc33f934d66b47843b07f3efc1fc8751359348916f7e93"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-separate-v3.png",
+      "sha256": "27c4a68a7211d45b3d8e5e8f556ca8e40e8325cbdadd70f0d2e5ac808fde8be9"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-spectral-v2.png",
+      "sha256": "b242eb32cde8c1ca82c4e36c11216b85ed6de3cb6f618b004a9d9f7d424d0de8"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-weak-v2.png",
+      "sha256": "dd4b3501aba728017292a124cf6dcf2fb62b96a9a92bc5750e31ba3e60ae1801"
+    },
+    {
+      "path": "80_assets/krantz-functional-analysis/gpt-image-v1/kfa-wiener-v2.png",
+      "sha256": "1d3e8b29935b4a35a378ad021866dd2d9f2cf69a9c1a9afb38426b41123e25ea"
     },
     {
       "path": "80_assets/lie-geometry/gpt-image-v1/bridge-lie-symmetry-geometry-ai-v1.webp",
@@ -13135,5 +13324,5 @@
       "sha256": "8be458a495badd5423655bf130597f92ac58a33019efb59e8532b54d06449838"
     }
   ],
-  "asset_count": 2075
+  "asset_count": 2096
 }

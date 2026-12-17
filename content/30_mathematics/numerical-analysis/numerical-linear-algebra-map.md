@@ -18,7 +18,7 @@ source_refs:
     role: intuition
 level: advanced
 created: 2026-07-13
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 # Методы численного анализа для ИИ
@@ -167,3 +167,7 @@ $$
 ## Связь с курсом Савова
 
 [[30_mathematics/savov-linear-algebra/theorems/sav-claim-least-squares|QR и численная потеря ранга в нормальных уравнениях]].
+
+## Связь с курсом Кранца
+
+[[30_mathematics/krantz-functional-analysis/theorems/kfa-fredholm|Обратимость и число условий совместности за пределами матриц]].

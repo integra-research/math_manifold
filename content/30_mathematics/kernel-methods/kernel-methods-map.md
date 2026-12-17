@@ -15,7 +15,7 @@ source_refs:
     role: primary
 level: advanced
 created: 2026-07-16
-updated: 2026-07-27
+updated: 2026-12-17
 ---
 
 # Ядерные методы в машинном обучении
@@ -56,3 +56,7 @@ $$
 - [[50_bridges/kernel-independence-representation-learning|Ядерные меры зависимости]] разделяют четыре задачи: нелинейную вариацию, согласование парных представлений, проверку независимости и сравнение распределений; это даёт маршрут к многомодальному обучению и мониторингу сдвига.
 
 Карта покрытия: [[30_mathematics/kernel-methods/kernel-methods-source-map|все разделы обзора]]. Карточка источника: [[60_sources/hofmann-scholkopf-smola-kernel-methods|Hofmann, Schölkopf, Smola]].
+
+## Связь с курсом Кранца
+
+[[30_mathematics/krantz-functional-analysis/applications/kfa-point-evaluation|Как из непрерывного измерения в точке возникает ядро]].

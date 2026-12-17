@@ -11,7 +11,7 @@ prerequisites: ["classical-pde-variational-map","opl-course-map"]
 ai_domains: ["scientific-machine-learning","physics-informed-learning"]
 level: "advanced"
 created: "2026-12-02"
-updated: 2026-12-08
+updated: 2026-12-17
 source_refs:
   - id: source-khvatov-automated-physics-informed-ml
     pages: "92–290"
@@ -65,3 +65,7 @@ source_refs:
 ## Связь с курсом Савова
 
 [[30_mathematics/savov-linear-algebra/theorems/sav-claim-rref|Исключение и проверка совместности линейных условий]].
+
+## Связь с курсом Кранца
+
+[[30_mathematics/krantz-functional-analysis/modules/kfa-07-distributions|Точечный источник и слабая проверка уравнения]].
